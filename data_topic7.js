@@ -1255,113 +1255,169 @@ const EXAM_DATA_TOPIC7 = {
   },
   "listeningPartA": [
     {
+      "id": "t7_l1",
       "number": 1,
       "question": "Which T-shirt does the boy decide to buy?",
+      "vietnameseTranslation": "Cậu bé quyết định mua chiếc áo phông nào?",
+      "image": "images/listening_topic7/q1.jpg",
       "options": [
-        "A: Striped T-shirt",
-        "B: Plain T-shirt",
-        "C: Printed T-shirt"
+        { "key": "A", "text": "A plain round-neck T-shirt", "vietnameseSub": "Áo phông cổ tròn trơn" },
+        { "key": "B", "text": "A V-neck polo shirt", "vietnameseSub": "Áo polo cổ chữ V" },
+        { "key": "C", "text": "A long-sleeve sweater", "vietnameseSub": "Áo len dài tay" }
       ],
-      "answer": "B",
-      "note": "Dựa trên ngữ cảnh hội thoại chọn áo phông"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Boy: Mum, I need a new T-shirt. Can I have that one with the V-neck?\nMum: I think a round-neck one would be better for school. What about a long-sleeved one? It's getting cold.\nBoy: No, I don't want a sweater. OK, I'll take the plain round-neck one.",
+      "vietnameseTranscript": "Cậu bé: Mẹ ơi, con cần một chiếc áo phông mới. Con lấy cái cổ chữ V được không?\nMẹ: Mẹ nghĩ cái cổ tròn sẽ tốt hơn để đi học. Hay là lấy cái dài tay? Trời đang lạnh rồi.\nCậu bé: Không ạ, con không muốn áo len. Thôi, con lấy cái cổ tròn trơn vậy.",
+      "explanation": "Đáp án đúng là A. Mặc dù cậu bé ban đầu muốn áo cổ chữ V (B), nhưng cuối cùng cậu đồng ý lấy chiếc áo phông cổ tròn trơn (A) theo gợi ý của mẹ. Áo len dài tay (C) bị từ chối."
     },
     {
+      "id": "t7_l2",
       "number": 2,
       "question": "Who will be on the stage next?",
+      "vietnameseTranslation": "Ai sẽ lên sân khấu tiếp theo?",
+      "image": "images/listening_topic7/q2.jpg",
       "options": [
-        "A: A dancer",
-        "B: A guitarist",
-        "C: A singer"
+        { "key": "A", "text": "Piano player & guitarist", "vietnameseSub": "Người chơi piano và guitar" },
+        { "key": "B", "text": "Guitarist, keyboard player & drummer", "vietnameseSub": "Guitar, keyboard và trống" },
+        { "key": "C", "text": "Drummer, trumpet player & saxophone player", "vietnameseSub": "Trống, kèn trumpet và saxophone" }
       ],
-      "answer": "C",
-      "note": "Phán đoán theo tình huống sân khấu"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Girl: What's happening next at the concert?\nBoy: Well, the guitar group has just finished. Next it's the drums with the trumpet and saxophone players.\nGirl: Oh good, I love the brass instruments!",
+      "vietnameseTranscript": "Cô gái: Tiết mục tiếp theo là gì?\nCậu bé: Nhóm guitar vừa xong rồi. Tiếp theo là trống cùng với kèn trumpet và saxophone.\nCô gái: Ồ tuyệt, tớ rất thích nhạc cụ bằng đồng!",
+      "explanation": "Đáp án đúng là C. Người chơi trống (drummer), kèn trumpet và saxophone sẽ biểu diễn tiếp theo sau nhóm guitar."
     },
     {
+      "id": "t7_l3",
       "number": 3,
       "question": "What time will the pie be ready?",
+      "vietnameseTranslation": "Mấy giờ thì bánh nướng sẽ chín?",
+      "image": "images/listening_topic7/q3.jpg",
       "options": [
-        "A: 4:15",
-        "B: 4:30",
-        "C: 4:45"
+        { "key": "A", "text": "3:00 (Three o'clock)", "vietnameseSub": "3 giờ" },
+        { "key": "B", "text": "12:00 (Twelve o'clock / noon)", "vietnameseSub": "12 giờ trưa" },
+        { "key": "C", "text": "4:20 (Twenty past four)", "vietnameseSub": "4 giờ 20 phút" }
       ],
-      "answer": "B",
-      "note": "Phán đoán mốc thời gian nướng bánh"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Woman: When did you put the pie in the oven?\nMan: I put it in at about three o'clock. It needs an hour and twenty minutes.\nWoman: So it'll be ready at around twenty past four then.",
+      "vietnameseTranscript": "Người phụ nữ: Anh cho bánh vào lò lúc mấy giờ?\nNgười đàn ông: Tôi cho vào khoảng 3 giờ. Nó cần 1 tiếng 20 phút.\nNgười phụ nữ: Vậy khoảng 4 giờ 20 là chín nhỉ.",
+      "explanation": "Đáp án đúng là C. Bánh cho vào lò lúc 3 giờ, cần 1 tiếng 20 phút nên sẽ chín lúc 4 giờ 20 phút (4:20)."
     },
     {
+      "id": "t7_l4",
       "number": 4,
       "question": "Which photo does the girl dislike?",
+      "vietnameseTranslation": "Cô gái không thích bức ảnh nào?",
+      "image": "images/listening_topic7/q4.jpg",
       "options": [
-        "A: Photo of the mountain",
-        "B: Photo of the river",
-        "C: Photo of the forest"
+        { "key": "A", "text": "Two people on a beach", "vietnameseSub": "Hai người trên bãi biển" },
+        { "key": "B", "text": "People at a fountain / water feature", "vietnameseSub": "Mọi người ở đài phun nước" },
+        { "key": "C", "text": "A sailing boat", "vietnameseSub": "Thuyền buồm" }
       ],
-      "answer": "A",
-      "note": "Phán đoán bức ảnh cô gái không thích"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Boy: Which of these holiday photos do you like best?\nGirl: The one of the beach is lovely. And I quite like the boat. But the one at the fountain – I don't like that one at all.\nBoy: Why not?\nGirl: I look terrible in it!",
+      "vietnameseTranscript": "Cậu bé: Bạn thích bức ảnh kỳ nghỉ nào nhất?\nCô gái: Bức ảnh bãi biển rất đẹp. Và tớ cũng khá thích bức thuyền buồm. Nhưng bức ở đài phun nước – tớ không thích chút nào.\nCậu bé: Sao vậy?\nCô gái: Tớ trông rất tệ trong đó!",
+      "explanation": "Đáp án đúng là B. Cô gái nói rõ cô không thích bức ảnh chụp ở đài phun nước (B) vì trông cô rất tệ trong đó."
     },
     {
+      "id": "t7_l5",
       "number": 5,
       "question": "What should the students take on the school trip?",
+      "vietnameseTranslation": "Học sinh nên mang theo gì trong chuyến dã ngoại?",
+      "image": "images/listening_topic7/q5.jpg",
       "options": [
-        "A: Camera",
-        "B: Umbrella",
-        "C: Notebook"
+        { "key": "A", "text": "A bottle of water, banana & biscuits/cookies", "vietnameseSub": "Chai nước, chuối và bánh quy" },
+        { "key": "B", "text": "A bottle of water, banana & a chocolate bar/notebook", "vietnameseSub": "Chai nước, chuối và thanh sô-cô-la/vở" },
+        { "key": "C", "text": "A banana, biscuits/cookies & a chocolate bar", "vietnameseSub": "Chuối, bánh quy và thanh sô-cô-la" }
       ],
-      "answer": "B",
-      "note": "Phán đoán đồ dùng mang theo"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Teacher: Remember to bring some food and drink for the trip. You don't need a water bottle because we'll stop at a café. But bring some fruit – a banana is good – and maybe some biscuits and a chocolate bar.\nStudent: OK, so banana, biscuits and chocolate. Got it!",
+      "vietnameseTranscript": "Giáo viên: Nhớ mang theo đồ ăn và nước uống cho chuyến đi nhé. Các em không cần mang chai nước vì chúng ta sẽ dừng lại ở quán cà phê. Nhưng hãy mang theo trái cây – chuối thì tốt – và có thể thêm vài chiếc bánh quy và một thanh sô-cô-la.\nHọc sinh: Vâng ạ, vậy là chuối, bánh quy và sô-cô-la. Em nhớ rồi!",
+      "explanation": "Đáp án đúng là C. Giáo viên nói không cần mang chai nước (loại A và B). Cần mang chuối, bánh quy và sô-cô-la (C)."
     },
     {
+      "id": "t7_l6",
       "number": 6,
       "question": "Where do the boys decide to go?",
+      "vietnameseTranslation": "Các cậu bé quyết định đi đâu?",
+      "image": "images/listening_topic7/q6.jpg",
       "options": [
-        "A: Cinema",
-        "B: Park",
-        "C: Swimming pool"
+        { "key": "A", "text": "To the cinema", "vietnameseSub": "Đến rạp chiếu phim" },
+        { "key": "B", "text": "To the museum / art gallery", "vietnameseSub": "Đến bảo tàng / phòng tranh" },
+        { "key": "C", "text": "To the park / skateboard area", "vietnameseSub": "Đến công viên / khu trượt ván" }
       ],
-      "answer": "A",
-      "note": "Phán đoán địa điểm đi chơi"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Boy 1: What shall we do this afternoon? We could go to the museum or the park.\nBoy 2: The museum is boring and it's too cold for the park. How about the cinema? There's a new action film on.\nBoy 1: Great idea! Let's go to the cinema then.",
+      "vietnameseTranscript": "Cậu bé 1: Chiều nay mình đi đâu nhỉ? Mình có thể đi bảo tàng hoặc công viên.\nCậu bé 2: Bảo tàng thì chán, mà đi công viên thì lạnh quá. Hay là đi rạp phim đi? Có phim hành động mới hay lắm.\nCậu bé 1: Ý hay đấy! Vậy đi rạp phim nhé!",
+      "explanation": "Đáp án đúng là A. Các cậu bé từ chối bảo tàng (B) vì chán, từ chối công viên (C) vì lạnh, và quyết định đi rạp chiếu phim (A) xem phim hành động mới."
     },
     {
+      "id": "t7_l7",
       "number": 7,
       "question": "What has the girl lost?",
+      "vietnameseTranslation": "Cô gái đã đánh mất thứ gì?",
+      "image": "images/listening_topic7/q7.jpg",
       "options": [
-        "A: Watch",
-        "B: Purse",
-        "C: Phone"
+        { "key": "A", "text": "A mobile phone", "vietnameseSub": "Điện thoại di động" },
+        { "key": "B", "text": "A purse with coins", "vietnameseSub": "Ví tiền có tiền xu" },
+        { "key": "C", "text": "A pen", "vietnameseSub": "Cây bút" }
       ],
-      "answer": "B",
-      "note": "Phán đoán vật dụng đánh mất"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Girl: Oh no! I can't find my purse. I had it in my bag this morning.\nBoy: What does it look like?\nGirl: It's a small brown purse with a clip. I had some coins in it – not much, maybe two pounds.\nBoy: Have you checked your coat pocket?",
+      "vietnameseTranscript": "Cô gái: Ôi không! Tớ không tìm thấy ví tiền. Sáng nay tớ còn để trong cặp mà.\nCậu bé: Trông nó thế nào?\nCô gái: Nó là một cái ví nhỏ màu nâu có nút bấm. Tớ có vài đồng xu trong đó – không nhiều, khoảng 2 bảng Anh.\nCậu bé: Bạn kiểm tra túi áo khoác chưa?",
+      "explanation": "Đáp án đúng là B. Cô gái nói rõ cô đánh mất chiếc ví tiền nhỏ có tiền xu bên trong (purse with coins – B), không phải điện thoại (A) hay bút (C)."
     }
   ],
   "listeningPartB": {
-    "title": "CAMPING TRIP (Listen and fill in the missing information)",
-    "items": [
+    "title": "CAMPING TRIP",
+    "intro": "Listen to a talking or conversation and fill in the missing information.",
+    "vietnameseTranslation": "Nghe đoạn hội thoại và điền thông tin còn thiếu về chuyến cắm trại.",
+    "image": "images/listening_topic7/part_b.jpg",
+    "blanks": [
       {
-        "gap": 1,
-        "text": "Coach leaves school at ______ on Monday morning.",
-        "answer": "8.30 (08:30)"
+        "blankIndex": 1,
+        "label": "(1) Coach leaves school at ______ on Monday morning.",
+        "acceptableAnswers": ["7:45", "7.45", "seven forty-five", "quarter to eight"],
+        "hint": "Giờ xe buýt khởi hành (7:45)",
+        "explanation": "Xe buýt rời trường lúc 7 giờ 45 sáng thứ Hai."
       },
       {
-        "gap": 2,
-        "text": "Bring: one bag or case and a ______",
-        "answer": "sleeping bag"
+        "blankIndex": 2,
+        "label": "(2) Bring: one bag or case and a ______",
+        "acceptableAnswers": ["sleeping bag", "sleepingbag"],
+        "hint": "Túi ngủ (sleeping bag)",
+        "explanation": "Mang theo một túi hoặc va-li và một túi ngủ (sleeping bag)."
       },
       {
-        "gap": 3,
-        "text": "Bring warm clothes and ______ things.",
-        "answer": "swimming"
+        "blankIndex": 3,
+        "label": "(3) Bring warm clothes and ______ things.",
+        "acceptableAnswers": ["swimming", "swim"],
+        "hint": "Đồ bơi (swimming)",
+        "explanation": "Mang quần áo ấm và đồ bơi (swimming things)."
       },
       {
-        "gap": 4,
-        "text": "Pocket money to spend on souvenirs and ______",
-        "answer": "snacks"
+        "blankIndex": 4,
+        "label": "(4) Pocket money to spend on souvenirs and ______",
+        "acceptableAnswers": ["drinks", "snacks", "drink"],
+        "hint": "Đồ uống / đồ ăn vặt (drinks/snacks)",
+        "explanation": "Tiền tiêu vặt để mua quà lưu niệm và đồ uống/ăn vặt."
       },
       {
-        "gap": 5,
-        "text": "Catch a bus outside ______ to Southport.",
-        "answer": "the station"
+        "blankIndex": 5,
+        "label": "(5) Catch a bus outside ______ to Southport.",
+        "acceptableAnswers": ["the post office", "post office", "Post Office"],
+        "hint": "Bưu điện (Post Office)",
+        "explanation": "Bắt xe buýt bên ngoài bưu điện (Post Office) để đi Southport."
       }
     ],
-    "note": "Lưu ý: Các đáp án phần nghe dựa trên tài liệu ôn tập chuẩn do không kèm file audio gốc."
+    "transcript": "Good morning everyone. I want to tell you about our camping trip next week. The coach will leave school at quarter to eight – that's 7:45 – on Monday morning, so please don't be late!\n\nYou should bring one bag or case, and you'll also need a sleeping bag. Don't forget to bring warm clothes because it can get cold in the evenings, and also bring your swimming things because there's a pool at the campsite.\n\nYou might want to bring some pocket money to spend on souvenirs and drinks when we stop at the shops.\n\nOn the last day, we'll catch a bus from outside the Post Office to Southport, where the coach will pick us up for the journey home.",
+    "vietnameseTranscript": "Chào buổi sáng các em. Thầy muốn nói về chuyến cắm trại tuần tới. Xe buýt sẽ rời trường lúc 7 giờ 45 – tức là kém 15 phút 8 giờ – vào sáng thứ Hai, vì vậy xin đừng đến muộn nhé!\n\nCác em nên mang theo một túi xách hoặc va-li, và các em cũng cần một túi ngủ. Đừng quên mang theo quần áo ấm vì buổi tối có thể rất lạnh, và cũng mang theo đồ bơi vì có hồ bơi ở khu cắm trại.\n\nCác em có thể muốn mang theo tiền tiêu vặt để mua quà lưu niệm và đồ uống khi chúng ta dừng lại ở các cửa hàng.\n\nNgày cuối cùng, chúng ta sẽ bắt xe buýt bên ngoài Bưu điện đến Southport, nơi xe buýt sẽ đón chúng ta để về nhà."
   }
 };
 
