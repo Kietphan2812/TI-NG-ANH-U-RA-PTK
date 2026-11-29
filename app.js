@@ -506,6 +506,19 @@ function renderAllSections() {
         </p>
         ${writingHTML}
       </div>
+
+      <div class="section-card" style="border: 2px solid var(--primary); background: linear-gradient(135deg, rgba(124, 58, 237, 0.05), rgba(168, 85, 247, 0.05));">
+        <div class="section-card-header">
+          <h3 class="section-card-title">🎧 Phần IV: Luyện nghe (Listening Practice)</h3>
+          <span class="section-tag" style="background: var(--primary); color: white;">7 câu ảnh + Điền từ</span>
+        </div>
+        <p style="color: var(--text-primary); margin-bottom: 14px; font-weight: 500;">
+          Phần thi Luyện Nghe với trọn bộ 7 câu hỏi hình ảnh chuẩn đề thi (Part 1) và bài tập điền thông tin (Part 2), có sẵn bản dịch song ngữ, phiên âm quốc tế, audio đọc và lời giải chi tiết.
+        </p>
+        <button onclick="switchTab('tab-listening')" style="padding: 12px 22px; background: linear-gradient(135deg, var(--primary), #a855f7); color: white; border: none; border-radius: var(--radius-sm, 8px); font-weight: 700; font-size: 0.95rem; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(124, 58, 237, 0.25);">
+          <span>🎧</span> Bấm vào đây để làm bài Phần Luyện Nghe (Listening) ngay ➔
+        </button>
+      </div>
     `;
   }
 
