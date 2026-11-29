@@ -1318,115 +1318,280 @@ const EXAM_DATA_TOPIC6 = {
     ]
   },
   "listeningPartA": [
-    {
-      "number": 1,
-      "question": "What can't the woman find?",
-      "options": [
-        "A: knife",
-        "B: paintbrush",
-        "C: hammer"
-      ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B (paintbrush)"
-    },
-    {
-      "number": 2,
-      "question": "What is the weather forecast for tomorrow?",
-      "options": [
-        "A: rainy",
-        "B: sunny",
-        "C: sunny with clouds"
-      ],
-      "answer": "A",
-      "note": "Đáp án phán đoán A (rainy)"
-    },
-    {
-      "number": 3,
-      "question": "What did the boy buy?",
-      "options": [
-        "A: juice and bread",
-        "B: juice, bread and tomatoes",
-        "C: newspaper, juice and bread"
-      ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B (juice, bread and tomatoes)"
-    },
-    {
-      "number": 4,
-      "question": "Which present has the girl bought her mother?",
-      "options": [
-        "A: earrings",
-        "B: photo book",
-        "C: pen"
-      ],
-      "answer": "C",
-      "note": "Đáp án phán đoán C (pen)"
-    },
-    {
-      "number": 5,
-      "question": "Which TV programme will they watch together?",
-      "options": [
-        "A: music show",
-        "B: basketball",
-        "C: animals"
-      ],
-      "answer": "A",
-      "note": "Đáp án phán đoán A (music show)"
-    },
-    {
-      "number": 6,
-      "question": "What time is the swimming lesson today?",
-      "options": [
-        "A: 4:30",
-        "B: 5:00",
-        "C: 5:30"
-      ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B"
-    },
-    {
-      "number": 7,
-      "question": "Which subject does the boy like best?",
-      "options": [
-        "A: computers",
-        "B: geography",
-        "C: sports"
-      ],
-      "answer": "C",
-      "note": "Đáp án phán đoán C (sports)"
-    }
-  ],
-  "listeningPartB": {
-    "title": "GLASGOW TOUR & TRAVEL (Listen and fill in the missing information)",
-    "items": [
+  {
+    "id": "t6_l1",
+    "number": 1,
+    "question": "What cannot the woman find?",
+    "vietnameseTranslation": "Người phụ nữ không tìm thấy thứ gì?",
+    "image": "images/listening_topic6/q1.jpg",
+    "options": [
       {
-        "gap": 1,
-        "text": "Arrival by car: City center car park is ______ Leave car at hotel.",
-        "answer": "expensive"
+        "key": "A",
+        "text": "Knife",
+        "vietnameseSub": "Con dao"
       },
       {
-        "gap": 2,
-        "text": "“Discovering Glasgow” tour bus: Departs from George ______ every 30 minutes.",
-        "answer": "Square"
+        "key": "B",
+        "text": "Paintbrush",
+        "vietnameseSub": "Cây cọ vẽ / chổi sơn"
       },
       {
-        "gap": 3,
-        "text": "Buy tickets from ______",
-        "answer": "the driver"
-      },
-      {
-        "gap": 4,
-        "text": "Walking: Welcome Centre for information – free ______ available.",
-        "answer": "maps"
-      },
-      {
-        "gap": 5,
-        "text": "Merchant City area – shops selling ______ and clothes.",
-        "answer": "books"
+        "key": "C",
+        "text": "Hammer",
+        "vietnameseSub": "Cây búa"
       }
     ],
-    "note": "Lưu ý: Các đáp án phần nghe dựa trên tài liệu ôn tập chuẩn do không kèm file audio gốc."
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "transcript": "Mum: I'm going to mend and paint the cupboard in your bedroom today.\nDaughter: Great, Mum. Anything I can do to help?\nMum: Yes, can you go to the shop and get me a new hammer – this one's broken. But before you do that, ask your dad what he's done with the paintbrush – I've looked everywhere for it. There weren't any in the garage; all I could find was this knife which I lost months ago!",
+    "vietnameseTranscript": "Mẹ: Hôm nay mẹ sẽ sửa và sơn lại chiếc tủ trong phòng ngủ của con.\nCon gái: Tuyệt quá mẹ ơi. Con có thể giúp gì được không ạ?\nMẹ: Có chứ, con có thể ra cửa hàng mua cho mẹ một cây búa mới được không – cây này bị gãy rồi. Nhưng trước khi đi, con hỏi bố xem bố để cây cọ vẽ ở đâu nhé – mẹ tìm khắp nơi rồi mà không thấy. Trong nhà để xe chẳng có cây cọ nào; tất cả những gì mẹ tìm thấy chỉ là con dao mà mẹ làm mất từ mấy tháng trước thôi!",
+    "explanation": "Đáp án đúng là B (cây cọ vẽ - paintbrush). Người mẹ nhờ con gái đi mua búa (hammer) mới vì búa cũ bị gãy, nhưng trước đó dặn hỏi bố xem đã để cây cọ vẽ (paintbrush) ở đâu vì mẹ tìm khắp nơi không thấy; mẹ chỉ tìm thấy một con dao (knife) cũ."
+  },
+  {
+    "id": "t6_l2",
+    "number": 2,
+    "question": "What is the weather forecast for tomorrow?",
+    "vietnameseTranslation": "Dự báo thời tiết ngày mai như thế nào?",
+    "image": "images/listening_topic6/q2.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rainy / umbrellas up",
+        "vietnameseSub": "Trời mưa / che ô"
+      },
+      {
+        "key": "B",
+        "text": "Bright sunshine / very sunny",
+        "vietnameseSub": "Trời nắng gắt / trong xanh"
+      },
+      {
+        "key": "C",
+        "text": "Sunshine with light clouds and showers",
+        "vietnameseSub": "Nắng nhẹ có mây rải rác / mưa rào nhẹ"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "transcript": "Presenter: And now for the weather forecast for the open-air festival tomorrow. Today's heavy rain will clear away by this evening. Tomorrow morning will start bright with plenty of sunshine, but some cloud will develop in the afternoon bringing a few light scattered showers. However, it will remain warm throughout the day, so don't let that spoil your enjoyment of the music!",
+    "vietnameseTranscript": "Phát thanh viên: Và sau đây là bản tin dự báo thời tiết cho lễ hội âm nhạc ngoài trời vào ngày mai. Cơn mưa lớn của ngày hôm nay sẽ tạnh dần vào tối nay. Sáng mai trời sẽ bắt đầu hửng nắng rực rỡ, nhưng đến chiều mây sẽ kéo đến mang theo một vài cơn mưa rào nhẹ rải rác. Tuy nhiên, thời tiết vẫn duy trì ấm áp suốt cả ngày, vì vậy đừng để điều đó làm ảnh hưởng đến niềm vui thưởng thức âm nhạc của các bạn nhé!",
+    "explanation": "Đáp án đúng là C (nắng kèm mây và mưa rào nhẹ). Dự báo thời tiết ngày mai cho biết buổi sáng có nắng đẹp nhưng chiều có mây kèm một vài cơn mưa rào nhẹ rải rác (hình C có cả mặt trời và mây)."
+  },
+  {
+    "id": "t6_l3",
+    "number": 3,
+    "question": "What did the boy buy?",
+    "vietnameseTranslation": "Cậu bé đã mua những gì?",
+    "image": "images/listening_topic6/q3.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bread and orange juice",
+        "vietnameseSub": "Bánh mì và nước cam"
+      },
+      {
+        "key": "B",
+        "text": "Bread, orange juice and tomatoes",
+        "vietnameseSub": "Bánh mì, nước cam và cà chua"
+      },
+      {
+        "key": "C",
+        "text": "Bread, orange juice and newspaper",
+        "vietnameseSub": "Bánh mì, nước cam và báo"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "transcript": "Son: I got most of the shopping you asked for, Mum. I got the last of the bread and some orange juice, but sorry, there weren't any newspapers left.\nMum: Oh, never mind, I need to remember to go in the morning. But what about the tomatoes for the salad?\nSon: Ah… I forgot. I'll go back for them.\nMum: Oh, don't worry, I'll stop and pick some up later.",
+    "vietnameseTranscript": "Con trai: Con mua được hầu hết đồ mẹ dặn rồi ạ. Con lấy được ổ bánh mì cuối cùng và một ít nước cam, nhưng xin lỗi mẹ, sạp báo hết sạch rồi ạ.\nMẹ: Ồ không sao đâu, mẹ phải nhớ đi mua vào buổi sáng mới được. Thế còn cà chua để làm món salad thì sao con?\nCon trai: Á... con quên mất rồi. Để con quay lại mua nhé.\nMẹ: Thôi khỏi lo, lát nữa mẹ tiện đường sẽ ghé mua sau.",
+    "explanation": "Đáp án đúng là A (bánh mì và nước cam - bread and orange juice). Cậu bé mua được bánh mì và nước cam; sạp báo đã hết (không mua được C) và cậu quên mua cà chua (không mua B)."
+  },
+  {
+    "id": "t6_l4",
+    "number": 4,
+    "question": "Which present has the girl bought her mother?",
+    "vietnameseTranslation": "Cô gái đã mua món quà nào tặng mẹ?",
+    "image": "images/listening_topic6/q4.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "Earrings",
+        "vietnameseSub": "Đôi bông tai / khuyên tai"
+      },
+      {
+        "key": "B",
+        "text": "Music CD / album",
+        "vietnameseSub": "Đĩa nhạc CD"
+      },
+      {
+        "key": "C",
+        "text": "A pen in a gift box",
+        "vietnameseSub": "Cây bút máy sang trọng trong hộp"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "transcript": "Boy: Have you got a birthday present for your mum yet, Jane?\nJane: Yes, I bought her this lovely gold-coloured pen. It comes in a nice presentation box. She's always writing letters, so I'm sure she'll find it very useful.\nBoy: That's nice. What about that CD you were thinking of getting?\nJane: Well, I wasn't sure about her taste in music. And Dad had already bought her a pair of earrings, so the pen was perfect.",
+    "vietnameseTranscript": "Nam: Jane ơi, cậu đã mua quà sinh nhật cho mẹ chưa?\nJane: Rồi, mình mua tặng mẹ một cây bút màu vàng tuyệt đẹp này. Nó nằm trong một chiếc hộp đựng quà rất đẹp. Mẹ mình lúc nào cũng thích viết thư tay, nên mình chắc chắn mẹ sẽ thấy nó rất hữu dụng.\nNam: Tuyệt đấy. Thế còn đĩa CD hôm trước cậu định mua thì sao?\nJane: À, mình không chắc mẹ thích thể loại nhạc nào. Còn bố thì đã mua cho mẹ một đôi hoa tai rồi, nên cây bút là món quà hoàn hảo nhất.",
+    "explanation": "Đáp án đúng là C (cây bút trong hộp - pen). Bố đã mua hoa tai (A), Jane không chọn đĩa CD (B) vì không rõ gu âm nhạc của mẹ, do đó cô chọn mua cây bút (C) vì mẹ thường xuyên viết thư."
+  },
+  {
+    "id": "t6_l5",
+    "number": 5,
+    "question": "Which TV programme will they watch together?",
+    "vietnameseTranslation": "Họ sẽ cùng nhau xem chương trình truyền hình nào?",
+    "image": "images/listening_topic6/q5.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "Music concert / show",
+        "vietnameseSub": "Chương trình hòa nhạc"
+      },
+      {
+        "key": "B",
+        "text": "Basketball match",
+        "vietnameseSub": "Trận đấu bóng rổ"
+      },
+      {
+        "key": "C",
+        "text": "Wildlife programme / animals",
+        "vietnameseSub": "Chương trình thế giới động vật"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "transcript": "Girl: Is that basketball match nearly finished? I thought that music programme was on now.\nBoy: No, the basketball ran late into extra time, but there are only two minutes left! Come and watch the end with me, it's really exciting!\nGirl: Well, I wanted to watch the wildlife documentary about elephants at nine, but they've changed the schedule. So all right then, let's see who wins!",
+    "vietnameseTranscript": "Cô gái: Trận bóng rổ đó sắp hết giờ chưa anh? Em tưởng đến giờ chiếu chương trình ca nhạc rồi chứ.\nChàng trai: Chưa em, trận bóng rổ bị kéo dài sang hiệp phụ, nhưng chỉ còn đúng 2 phút nữa thôi! Lại đây xem nốt đoạn kết với anh đi, kịch tính lắm!\nCô gái: Vâng, ban đầu em định xem phim tài liệu về loài voi lúc 9 giờ, nhưng đài truyền hình đổi lịch phát sóng rồi. Thế thì được thôi, để xem đội nào thắng nhé!",
+    "explanation": "Đáp án đúng là B (trận bóng rổ - basketball match). Cô gái hỏi về chương trình ca nhạc (A), phim về động vật (C) bị đổi lịch, và cuối cùng cô đồng ý ngồi lại cùng chàng trai xem nốt phần kết đầy kịch tính của trận bóng rổ (B)."
+  },
+  {
+    "id": "t6_l6",
+    "number": 6,
+    "question": "What time is the swimming lesson today?",
+    "vietnameseTranslation": "Buổi học bơi hôm nay diễn ra vào lúc mấy giờ?",
+    "image": "images/listening_topic6/q6.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "4:30 (half past four)",
+        "vietnameseSub": "4 giờ 30"
+      },
+      {
+        "key": "B",
+        "text": "4:45 (a quarter to five)",
+        "vietnameseSub": "4 giờ 45 (5 giờ kém 15)"
+      },
+      {
+        "key": "C",
+        "text": "5:15 (a quarter past five)",
+        "vietnameseSub": "5 giờ 15"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "transcript": "Boy: Hi Judy. Do you want to play tennis after school? Say about half past four?\nJudy: That would be fun, but I've got my weekly swimming lesson today. It's usually at quarter past five, but it's half an hour earlier this evening, at a quarter to five. It takes me twenty minutes to cycle to the pool, so I really won't have time today. Let's do it tomorrow!\nBoy: OK, no problem.",
+    "vietnameseTranscript": "Nam: Chào Judy. Chiều nay tan học cậu có muốn đi đánh tennis không? Khoảng 4 giờ rưỡi nhé?\nJudy: Thích thật đấy, nhưng hôm nay mình có buổi học bơi hàng tuần rồi. Bình thường thì học lúc 5 giờ 15, nhưng chiều nay lớp học sớm hơn nửa tiếng, vào lúc 4 giờ 45 (5 giờ kém 15). Mình đạp xe đến hồ bơi mất tận 20 phút nên hôm nay chắc chắn không kịp rồi. Để mai chúng mình chơi nhé!\nNam: Được thôi, không sao cả.",
+    "explanation": "Đáp án đúng là B (4:45 / a quarter to five). Bình thường lớp học bơi lúc 5:15 (C), nhưng hôm nay bắt đầu sớm hơn nửa tiếng nên là 4:45 (B). Bạn rủ chơi tennis lúc 4:30 (A) nhưng Judy từ chối."
+  },
+  {
+    "id": "t6_l7",
+    "number": 7,
+    "question": "Which subject does the boy like best?",
+    "vietnameseTranslation": "Cậu bé thích môn học nào nhất?",
+    "image": "images/listening_topic6/q7.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "Computers / IT",
+        "vietnameseSub": "Tin học / máy tính"
+      },
+      {
+        "key": "B",
+        "text": "Geography",
+        "vietnameseSub": "Địa lý"
+      },
+      {
+        "key": "C",
+        "text": "Sports / PE",
+        "vietnameseSub": "Thể dục / thể thao"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "transcript": "Boy: I really like our new IT teacher – our project for this term is to design a new website. I've always wanted to know how to do that. The sports teacher is much more serious, but that's still my favourite subject! Last year I used to really like geography, but the teacher we have now gives us so much homework.",
+    "vietnameseTranscript": "Cậu bé: Mình rất thích thầy giáo dạy Tin học mới – dự án học kỳ này của chúng mình là thiết kế một trang web mới. Mình luôn muốn học cách làm điều đó. Thầy giáo thể dục thì nghiêm khắc hơn nhiều, nhưng đó vẫn là môn học yêu thích nhất của mình! Năm ngoái mình từng rất thích môn Địa lý, nhưng cô giáo năm nay lại giao quá nhiều bài tập về nhà.",
+    "explanation": "Đáp án đúng là C (môn thể thao / thể dục - sports / PE). Cậu bé nói rằng dù giáo viên thể dục rất nghiêm túc nhưng đó vẫn là môn học yêu thích nhất của cậu ('that's still my favourite subject'). Năm ngoái cậu thích địa lý (B) nhưng giờ quá nhiều bài tập, còn môn tin học (A) cậu thích làm dự án nhưng không phải môn thích nhất."
   }
+],
+  "listeningPartB": {
+  "title": "GLASGOW TOUR & TRAVEL",
+  "intro": "Listen to a guide or radio programme about visiting Glasgow and fill in the missing information.",
+  "vietnameseTranslation": "Nghe đoạn giới thiệu hướng dẫn du lịch thành phố Glasgow và điền từ thích hợp vào 5 chỗ trống.",
+  "image": "images/listening_topic6/part_b.jpg",
+  "transcript": "Man: Well, good morning. This week's programme is about the city of Glasgow. We're going to give you some ideas of what you can see and do if you visit for a weekend.\nGlasgow is Britain's third largest city, and Scotland's biggest. It is well worth a visit. If you arrive by car, the motorway will take you into the city centre. Don't park in one of the city centre car parks however, as they are expensive. It's better to leave your car at your hotel or somewhere away from the centre, and take the bus. Glasgow is a large city and there is an excellent public transport system.\nA good idea is to catch a \"Discovering Glasgow\" tour bus which leaves George Square every half hour. You can get off anywhere and catch the next bus to continue your trip. The tour costs £5 and tickets are available from the driver.\nIf you want to walk around the city centre, then it's best to start at the Welcome Centre on St Vincent Place. You can get information about opening times and entrance fees of places to visit and take a free map to help you with your sightseeing.\nDon't miss the fifteenth century cathedral, which has particularly beautiful windows. Further on is the Merchant City area, where there are cafes and lots of small, fashionable shops which sell jewellery and clothes.\nFinally, Byres Road in the West End is a lively student area with plenty of bookshops and secondhand shops.",
+  "vietnameseTranscript": "Người thuyết minh: Vâng, xin chào quý vị. Chương trình tuần này sẽ đưa quý vị đến với thành phố Glasgow. Chúng tôi sẽ gợi ý cho quý vị những điểm tham quan và hoạt động thú vị cho một chuyến đi cuối tuần.\nGlasgow là thành phố lớn thứ ba của nước Anh và lớn nhất Scotland. Nơi đây thực sự rất đáng để ghé thăm. Nếu quý vị đến bằng ô tô, đường cao tốc sẽ đưa quý vị thẳng vào trung tâm thành phố. Tuy nhiên, đừng đỗ xe tại các bãi đỗ xe trung tâm thành phố vì chúng rất đắt đỏ (expensive). Tốt hơn hết là quý vị nên để xe tại khách sạn hoặc một nơi nào đó cách xa trung tâm và đi xe buýt. Glasgow là một thành phố lớn và có hệ thống giao thông công cộng tuyệt vời.\nMột gợi ý hay là hãy đón tuyến xe buýt du lịch mang tên \"Discovering Glasgow\" khởi hành từ Quảng trường George (George Square) cứ 30 phút một chuyến. Quý vị có thể xuống xe ở bất kỳ điểm nào và đón chuyến xe buýt tiếp theo để tiếp tục hành trình. Chuyến tham quan có giá 5 bảng Anh và vé được bán trực tiếp từ tài xế (the driver).\nNếu quý vị muốn đi bộ dạo quanh trung tâm thành phố, tốt nhất nên bắt đầu từ Trung tâm Đón tiếp khách (Welcome Centre) trên phố St Vincent Place. Tại đây quý vị có thể lấy thông tin về giờ mở cửa, giá vé tham quan và nhận bản đồ miễn phí (maps) hỗ trợ cho chuyến tham quan.\nĐừng bỏ qua nhà thờ lớn từ thế kỷ 15 với những ô cửa sổ kính màu tuyệt đẹp. Đi xa hơn một chút là khu phố Merchant City, nơi có nhiều quán cà phê và các cửa hiệu thời trang nhỏ xinh bán đồ trang sức (jewellery) và quần áo.\nCuối cùng, đường Byres Road ở khu West End là khu sinh viên sôi động với rất nhiều hiệu sách và cửa hàng đồ cũ.",
+  "blanks": [
+    {
+      "blankIndex": 1,
+      "label": "Arrival by car: City center car park is (1) __________ Leave car at hotel.",
+      "promptText": "car park is",
+      "acceptableAnswers": [
+        "expensive",
+        "very expensive",
+        "too expensive"
+      ],
+      "hint": "Tính từ chỉ bãi đỗ xe trung tâm đắt đỏ (expensive)",
+      "explanation": "Trong bài nói: 'Don't park in one of the city centre car parks however, as they are expensive.' (Đừng đỗ ở bãi xe trung tâm vì chúng rất đắt)."
+    },
+    {
+      "blankIndex": 2,
+      "label": "\"Discovering Glasgow\" tour bus: Departs from George (2) __________ every 30 minutes.",
+      "promptText": "Departs from George",
+      "acceptableAnswers": [
+        "Square",
+        "square",
+        "George Square"
+      ],
+      "hint": "Quảng trường George (Square)",
+      "explanation": "Trong bài nói: '...tour bus which leaves George Square every half hour.' (khởi hành từ Quảng trường George)."
+    },
+    {
+      "blankIndex": 3,
+      "label": "Buy tickets from (3) __________",
+      "promptText": "Buy tickets from",
+      "acceptableAnswers": [
+        "the driver",
+        "driver",
+        "the bus driver",
+        "bus driver"
+      ],
+      "hint": "Mua vé trực tiếp từ tài xế (the driver)",
+      "explanation": "Trong bài nói: '...and tickets are available from the driver / bus driver.' (vé mua từ tài xế)."
+    },
+    {
+      "blankIndex": 4,
+      "label": "Walking: Welcome Centre for information - free (4) __________ available.",
+      "promptText": "free",
+      "acceptableAnswers": [
+        "maps",
+        "map",
+        "free maps"
+      ],
+      "hint": "Bản đồ miễn phí (maps / map)",
+      "explanation": "Trong bài nói: '...and take a free map to help you with your sightseeing.' (nhận bản đồ miễn phí)."
+    },
+    {
+      "blankIndex": 5,
+      "label": "Places to visit: Merchant City area-shops selling (5) __________ and clothes.",
+      "promptText": "selling",
+      "acceptableAnswers": [
+        "jewellery",
+        "jewelry"
+      ],
+      "hint": "Đồ nữ trang, trang sức (jewellery / jewelry)",
+      "explanation": "Trong bài nói: '...shops which sell jewellery and clothes.' (các cửa hiệu bán đồ trang sức và quần áo)."
+    }
+  ]
+}
 };
 
 if (typeof window !== 'undefined') {
