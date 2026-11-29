@@ -1454,115 +1454,278 @@ const EXAM_DATA_TOPIC4 = {
     ]
   },
   "listeningPartA": [
-    {
-      "number": 1,
-      "question": "What did the thieves steal?",
-      "options": [
-        "A: chest of drawers",
-        "B: stereo",
-        "C: TV"
-      ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B (stereo)"
-    },
-    {
-      "number": 2,
-      "question": "What present will they take?",
-      "options": [
-        "A: jug + glasses",
-        "B: glasses + DVD",
-        "C: jug + DVD"
-      ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B (glasses + DVD)"
-    },
-    {
-      "number": 3,
-      "question": "What will the woman eat tonight?",
-      "options": [
-        "A: pizza",
-        "B: burger and chips",
-        "C: sandwiches"
-      ],
-      "answer": "A",
-      "note": "Đáp án phán đoán A (pizza)"
-    },
-    {
-      "number": 4,
-      "question": "How much will the girl's ticket cost?",
-      "options": [
-        "A: £10.15",
-        "B: £10.45",
-        "C: £12.65"
-      ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B (£10.45)"
-    },
-    {
-      "number": 5,
-      "question": "What is the grandmother's job now?",
-      "options": [
-        "A: teacher",
-        "B: waitress",
-        "C: shop cashier"
-      ],
-      "answer": "C",
-      "note": "Đáp án phán đoán C (shop cashier)"
-    },
-    {
-      "number": 6,
-      "question": "Which button has the boy lost?",
-      "options": [
-        "A: collar",
-        "B: cuff",
-        "C: pocket"
-      ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B (cuff)"
-    },
-    {
-      "number": 7,
-      "question": "What will the man do first?",
-      "options": [
-        "A: sweep the floor",
-        "B: clean the window",
-        "C: mop with bucket"
-      ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B (clean the window)"
-    }
-  ],
-  "listeningPartB": {
-    "title": "SUNNINGTON SPORTS CAMP (Listen and fill in the missing information)",
-    "items": [
+  {
+    "id": "t4_l1",
+    "number": 1,
+    "question": "What did the thieves steal?",
+    "vietnameseTranslation": "Những tên trộm đã lấy cắp thứ gì?",
+    "image": "images/listening_topic4/q1.jpg",
+    "options": [
       {
-        "gap": 1,
-        "text": "Choice of afternoon activity: Sign list outside ______ room.",
-        "answer": "games"
+        "key": "A",
+        "text": "Chest of drawers",
+        "vietnameseSub": "Tủ có ngăn kéo"
       },
       {
-        "gap": 2,
-        "text": "Clothes: Wear track suit, but also bring ______ And a T-shirt.",
-        "answer": "a towel"
+        "key": "B",
+        "text": "CD player and speakers",
+        "vietnameseSub": "Dàn máy đĩa CD và loa"
       },
       {
-        "gap": 3,
-        "text": "2 pairs of sports ______",
-        "answer": "shoes"
-      },
-      {
-        "gap": 4,
-        "text": "Food: Lunch served in canteen every half-hour between 12.15 and ______",
-        "answer": "1.45 (13:45)"
-      },
-      {
-        "gap": 5,
-        "text": "Snack bar sells drinks, chocolate and ______",
-        "answer": "fruit"
+        "key": "C",
+        "text": "Television",
+        "vietnameseSub": "Tivi"
       }
     ],
-    "note": "Lưu ý: Không có file audio gốc nên các đáp án trên dựa trên tài liệu ôn tập và phán đoán ngữ cảnh."
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "transcript": "Woman: What exactly is missing, sir?\nMan: Well, I thought the thieves had taken the television set because it wasn't in its usual place in the dining room. Then I went to check my CD player and CDs – I keep them on an antique chest of drawers. All the CDs were on the floor with the CD player, but the chest had completely disappeared. They weren't in the garden, either, which is where I found the television.",
+    "vietnameseTranscript": "Người phụ nữ: Thưa ông, chính xác thì đã bị mất những món đồ gì ạ?\nNgười đàn ông: À, ban đầu tôi nghĩ bọn trộm đã lấy mất chiếc tivi vì nó không còn ở chỗ cũ trong phòng ăn. Sau đó tôi đi kiểm tra máy nghe nhạc CD và đĩa – tôi để chúng trên một chiếc tủ ngăn kéo kiểu cổ. Toàn bộ đĩa CD và máy nghe đĩa đều bị vứt dưới sàn nhà, nhưng chiếc tủ ngăn kéo thì biến mất hoàn toàn. Bọn chúng cũng không để nó ngoài vườn, nơi mà tôi đã tìm thấy chiếc tivi bị bỏ lại.",
+    "explanation": "Đáp án đúng là A (tủ có ngăn kéo - chest of drawers). Tivi (C) được tìm thấy bị bỏ lại ngoài vườn, dàn máy CD và đĩa (B) bị ném lại trên sàn nhà, chỉ có chiếc tủ ngăn kéo cổ (A) là thực sự bị bọn trộm mang đi mất."
+  },
+  {
+    "id": "t4_l2",
+    "number": 2,
+    "question": "What present will they take?",
+    "vietnameseTranslation": "Họ sẽ mang theo món quà gì?",
+    "image": "images/listening_topic4/q2.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "Glasses and a jug",
+        "vietnameseSub": "Bộ ly và bình đựng nước"
+      },
+      {
+        "key": "B",
+        "text": "Glasses and a DVD",
+        "vietnameseSub": "Bộ ly và đĩa DVD"
+      },
+      {
+        "key": "C",
+        "text": "A jug and a DVD",
+        "vietnameseSub": "Bình đựng nước và đĩa DVD"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "transcript": "Woman: We ought to take a present if we're staying for the weekend.\nMan: Let's get something a bit different. People always take flowers and it's rather hot for chocolates. What about something for the children? Like a DVD or some unbreakable glasses they can use outside or on picnics?\nWoman: Good idea. And let's get a jug to go with them. The children have probably got lots of DVDs.",
+    "vietnameseTranscript": "Người phụ nữ: Chúng ta nên mang theo một món quà nếu mình đến ở lại chơi vào cuối tuần.\nNgười đàn ông: Hãy chọn thứ gì đó khác biệt một chút đi. Mọi người lúc nào cũng tặng hoa, còn sô-cô-la thì trời khá nóng nên dễ chảy. Hay là mua món gì đó cho lũ trẻ nhỉ? Ví dụ như một đĩa DVD hoặc bộ ly không vỡ để các cháu dùng ngoài trời hay khi đi dã ngoại?\nNgười phụ nữ: Ý kiến hay đấy! Và hãy mua thêm một chiếc bình đựng nước đồng bộ với bộ ly nữa nhé. Lũ trẻ chắc đã có nhiều đĩa DVD rồi.",
+    "explanation": "Đáp án đúng là A (bộ ly và bình đựng nước - glasses and a jug). Người đàn ông gợi ý mua đĩa DVD hoặc bộ ly (glasses), người phụ nữ đồng ý chọn bộ ly và mua thêm một bình đựng nước (jug) đi kèm vì lũ trẻ đã có nhiều đĩa DVD rồi."
+  },
+  {
+    "id": "t4_l3",
+    "number": 3,
+    "question": "What will the woman eat tonight?",
+    "vietnameseTranslation": "Tối nay người phụ nữ sẽ ăn món gì?",
+    "image": "images/listening_topic4/q3.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pizza",
+        "vietnameseSub": "Bánh pizza"
+      },
+      {
+        "key": "B",
+        "text": "Burger and chips",
+        "vietnameseSub": "Bánh burger và khoai tây chiên"
+      },
+      {
+        "key": "C",
+        "text": "Sandwiches",
+        "vietnameseSub": "Bánh mì sandwich kẹp"
+      }
+    ],
+    "correctAnswer": "C",
+    "suggestedAnswer": "C",
+    "transcript": "Woman: Hello, I'm staying in your hotel tonight, and I'm arriving quite late, about ten-thirty. Will there be any food available in the hotel?\nMan: I'm afraid the restaurant closes at ten o'clock, but the bar does burgers and chips until midnight, and there's always the pizza place opposite which stays open late. Or we can bring sandwiches to your room if you prefer.\nWoman: Fine, I won't want burgers or pizza at that time of night, so sandwiches will be fine.",
+    "vietnameseTranscript": "Người phụ nữ: Xin chào, tối nay tôi sẽ nhận phòng ở khách sạn của bạn, và tôi sẽ đến khá muộn, khoảng 10 giờ rưỡi đêm. Lúc đó khách sạn còn phục vụ đồ ăn không?\nNgười đàn ông: Tôi e là nhà hàng đóng cửa lúc 10 giờ, nhưng quầy bar vẫn phục vụ bánh burger và khoai tây chiên đến nửa đêm, ngoài ra quán pizza đối diện mở cửa rất muộn. Hoặc chúng tôi có thể mang bánh mì sandwich lên tận phòng nếu quý khách muốn.\nNgười phụ nữ: Tốt quá, vào giờ đêm muộn như thế tôi không muốn ăn burger hay pizza đâu, nên mang bánh mì sandwich cho tôi là được rồi.",
+    "explanation": "Đáp án đúng là C (bánh mì sandwich). Người phụ nữ nói rằng đêm muộn cô không muốn ăn đồ nhiều dầu mỡ như burger (B) hay pizza (A), nên cô chọn ăn bánh mì sandwich (C) mang lên phòng."
+  },
+  {
+    "id": "t4_l4",
+    "number": 4,
+    "question": "How much will the girl's ticket cost?",
+    "vietnameseTranslation": "Vé của cô gái sẽ có giá bao nhiêu tiền?",
+    "image": "images/listening_topic4/q4.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "£10.15",
+        "vietnameseSub": "10 bảng 15"
+      },
+      {
+        "key": "B",
+        "text": "£10.45",
+        "vietnameseSub": "10 bảng 45"
+      },
+      {
+        "key": "C",
+        "text": "£12.65",
+        "vietnameseSub": "12 bảng 65"
+      }
+    ],
+    "correctAnswer": "B",
+    "suggestedAnswer": "B",
+    "transcript": "Girl: I'm travelling from Banbury to Witney, and I need to be there about ten in the morning. Can you tell me when the trains leave, and how much a single ticket is?\nClerk: The eight-thirty-five train gets in at nine-forty. That's twelve pounds sixty-five for a single. The train after that leaves at nine-ten and arrives at ten-fifteen. That costs less – the fare is ten pounds forty-five.\nGirl: I'll take the second train. Just after ten is fine.",
+    "vietnameseTranscript": "Cô gái: Tôi sẽ đi từ Banbury đến Witney và cần có mặt ở đó vào khoảng 10 giờ sáng. Anh có thể cho tôi biết giờ tàu chạy và giá vé một chiều là bao nhiêu không ạ?\nNhân viên: Chuyến tàu 8 giờ 35 sẽ đến nơi lúc 9 giờ 40, giá vé một chiều là 12 bảng 65. Chuyến tàu sau đó khởi hành lúc 9 giờ 10 và đến nơi lúc 10 giờ 15. Chuyến này rẻ hơn – giá vé là 10 bảng 45.\nCô gái: Tôi sẽ chọn chuyến thứ hai. Đến nơi sau 10 giờ một chút là được rồi ạ.",
+    "explanation": "Đáp án đúng là B (£10.45). Chuyến tàu thứ nhất giá £12.65 (C). Cô gái chọn đi chuyến tàu thứ hai khởi hành lúc 9:10 vì giá vé rẻ hơn, là £10.45 (B)."
+  },
+  {
+    "id": "t4_l5",
+    "number": 5,
+    "question": "What is the grandmother's job now?",
+    "vietnameseTranslation": "Hiện tại công việc của người bà là gì?",
+    "image": "images/listening_topic4/q5.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "Teacher",
+        "vietnameseSub": "Giáo viên đứng lớp"
+      },
+      {
+        "key": "B",
+        "text": "Waitress",
+        "vietnameseSub": "Bồi bàn / phục vụ"
+      },
+      {
+        "key": "C",
+        "text": "Shop cashier",
+        "vietnameseSub": "Thu ngân cửa hàng / siêu thị"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "transcript": "Speaker: My grandmother always wanted to be a teacher when she was a little girl, but she had to leave school when she was fourteen and help her mother clean offices and shops. When she was in her thirties she went to college, but she had to work as a waitress in the evenings to pay for her studies. A few years later, she finally got the job she'd always wanted, and she's done it ever since.",
+    "vietnameseTranscript": "Người kể: Từ khi còn là một cô bé, bà tôi đã luôn mơ ước trở thành một giáo viên, nhưng bà phải nghỉ học năm 14 tuổi để phụ mẹ dọn dẹp văn phòng và cửa hàng. Khi ngoài ba mươi tuổi, bà đi học đại học nhưng buổi tối phải làm bồi bàn để kiếm tiền đóng học phí. Vài năm sau đó, cuối cùng bà đã có được công việc mà bà luôn hằng mơ ước, và bà gắn bó với nghề đó suốt từ đó đến nay.",
+    "explanation": "Đáp án đúng là A (giáo viên - teacher). Khi còn trẻ bà từng làm phục vụ bàn (B) để trang trải học phí, nhưng sau khi tốt nghiệp bà đã trở thành giáo viên (A) và làm công việc mơ ước này suốt từ đó đến nay."
+  },
+  {
+    "id": "t4_l6",
+    "number": 6,
+    "question": "Which button has the boy lost?",
+    "vietnameseTranslation": "Cậu bé đã bị rơi mất chiếc khuy nào?",
+    "image": "images/listening_topic4/q6.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "Collar button",
+        "vietnameseSub": "Khuy trên cổ áo"
+      },
+      {
+        "key": "B",
+        "text": "Cuff / sleeve button",
+        "vietnameseSub": "Khuy trên cổ tay áo"
+      },
+      {
+        "key": "C",
+        "text": "Pocket button",
+        "vietnameseSub": "Khuy trên túi áo ngực"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "transcript": "Boy: I've lost a button on my favourite shirt. I could see that it was loose when I put it on last night. If it was the one on my pocket you wouldn't notice, but on the collar it's different – it's easy to see that it's missing from there.",
+    "vietnameseTranscript": "Cậu bé: Mình bị rơi mất một chiếc khuy trên chiếc áo sơ mi yêu thích rồi. Tối qua lúc mặc vào mình đã thấy nó bị lỏng rồi. Nếu là cái khuy trên túi áo thì chẳng ai để ý đâu, nhưng ở ngay cổ áo thì khác hẳn – nhìn vào là thấy thiếu ngay lập tức.",
+    "explanation": "Đáp án đúng là A (khuy cổ áo - collar button). Cậu bé nói nếu mất khuy túi áo (C) thì khó nhận ra, nhưng khuy bị rơi nằm ngay trên cổ áo ('on the collar') nên rất dễ nhận thấy."
+  },
+  {
+    "id": "t4_l7",
+    "number": 7,
+    "question": "What will the man do first?",
+    "vietnameseTranslation": "Người đàn ông sẽ làm việc gì trước tiên?",
+    "image": "images/listening_topic4/q7.jpg",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sweep the floor",
+        "vietnameseSub": "Quét sàn nhà bằng chổi"
+      },
+      {
+        "key": "B",
+        "text": "Clean the window",
+        "vietnameseSub": "Lau chùi cửa sổ"
+      },
+      {
+        "key": "C",
+        "text": "Mop the floor with a bucket",
+        "vietnameseSub": "Lau sàn nhà bằng cây lau và xô nước"
+      }
+    ],
+    "correctAnswer": "A",
+    "suggestedAnswer": "A",
+    "transcript": "Man: Before we start painting, I'll wash the kitchen floor because it's really dirty.\nWoman: It'll be easier if you sweep it before you do that, Nick.\nMan: Okay, and then we can start painting the walls.",
+    "vietnameseTranscript": "Người đàn ông: Trước khi bắt đầu sơn, anh sẽ đi lau rửa sàn nhà bếp vì nó bẩn quá.\nNgười phụ nữ: Sẽ dễ dàng hơn nhiều nếu anh quét sàn sạch sẽ trước khi lau nước đấy, Nick à.\nNgười đàn ông: Được rồi, anh sẽ quét trước, rồi sau đó chúng ta có thể bắt đầu sơn tường.",
+    "explanation": "Đáp án đúng là A (quét sàn nhà - sweep the floor). Người đàn ông định lau nước sàn nhà (wash the floor - C), nhưng người phụ nữ khuyên nên quét sàn trước ('sweep it before you do that') và anh đồng ý làm việc này đầu tiên."
   }
+],
+  "listeningPartB": {
+  "title": "SUNNINGTON SPORTS CAMP",
+  "intro": "Listen to a talking or conversation about Sunnington Sports Camp and fill in the missing information.",
+  "vietnameseTranslation": "Nghe đoạn thông tin hướng dẫn về Trại hè Thể thao Sunnington và điền thông tin còn thiếu vào 5 chỗ trống.",
+  "image": "images/listening_topic4/part_b.jpg",
+  "transcript": "Welcome to the Sunnington Sports Camp. Before you divide into groups, I'd like to give you some information about the plans for this week. During your time here you will play at least 12 different sports. In the mornings there is a planned programme, but we offer you a choice of afternoon activity. You need to sign a list before midday today, saying which sport you'd like to do. The list is on the wall outside the changing room.\nNow, clothes. You can wear your track suit for most sports, although you should also remember to bring shorts and a T-shirt each day as well, in case it's hot. We do both outdoor sports and indoor activities, so please make sure you have two pairs of sports shoes with you, too.\nLunch is served in the canteen at half hour intervals between 12.15 and a quarter to two. Your group leader will tell you what time to start queuing outside the canteen. We also have a snack bar, where you can buy drinks, chocolate and biscuits, but a word of warning: don't eat too much...",
+  "vietnameseTranscript": "Chào mừng các bạn đến với Trại hè Thể thao Sunnington. Trước khi chia thành các nhóm, tôi muốn phổ biến một số thông tin về lịch trình cho tuần này. Trong suốt thời gian ở đây, các bạn sẽ tham gia ít nhất 12 môn thể thao khác nhau. Buổi sáng sẽ có chương trình cố định theo kế hoạch, nhưng buổi chiều các bạn được tự do lựa chọn hoạt động mình yêu thích. Các bạn cần ký tên vào danh sách trước 12 giờ trưa hôm nay để đăng ký môn muốn chơi. Bản danh sách được dán trên tường bên ngoài phòng thay đồ (changing room).\nVề trang phục: Các bạn có thể mặc bộ đồ thể thao nỉ (track suit) cho hầu hết các môn, tuy nhiên hãy nhớ mang theo quần soóc (shorts) và áo phông mỗi ngày để phòng khi trời nóng. Chúng ta sẽ chơi cả các môn ngoài trời và trong nhà, vì vậy hãy đảm bảo mang theo 2 đôi giày thể thao (sports shoes) nhé.\nBữa trưa được phục vụ tại nhà ăn cứ mỗi 30 phút một đợt trong khoảng từ 12 giờ 15 đến 1 giờ 45 (a quarter to two). Trưởng nhóm sẽ thông báo giờ xếp hàng bên ngoài nhà ăn. Chúng ta cũng có quầy đồ ăn nhẹ bán đồ uống, sô-cô-la và bánh quy (biscuits), nhưng lưu ý: đừng ăn quá nhiều nhé...",
+  "blanks": [
+    {
+      "blankIndex": 1,
+      "label": "Choice of afternoon activity: Sign list outside (1) __________ room.",
+      "promptText": "outside",
+      "acceptableAnswers": [
+        "changing",
+        "changing room"
+      ],
+      "hint": "Phòng thay đồ (changing)",
+      "explanation": "Trong bài nói: 'The list is on the wall outside the changing room.' (Danh sách dán bên ngoài phòng thay đồ)."
+    },
+    {
+      "blankIndex": 2,
+      "label": "Clothes: Wear track suit, but also bring (2) __________ And a T-shirt.",
+      "promptText": "bring",
+      "acceptableAnswers": [
+        "shorts",
+        "short"
+      ],
+      "hint": "Quần soóc / quần đùi (shorts)",
+      "explanation": "Trong bài nói: '...although you should also remember to bring shorts and a T-shirt each day as well.' (nhớ mang theo quần soóc và áo phông)."
+    },
+    {
+      "blankIndex": 3,
+      "label": "2 pairs of sports (3) __________",
+      "promptText": "sports",
+      "acceptableAnswers": [
+        "shoes",
+        "shoe"
+      ],
+      "hint": "Giày thể thao (shoes)",
+      "explanation": "Trong bài nói: '...make sure you have two pairs of sports shoes with you, too.' (mang theo 2 đôi giày thể thao)."
+    },
+    {
+      "blankIndex": 4,
+      "label": "Food: Lunch served in canteen every half-hour between 12.15 and (4) __________",
+      "promptText": "between 12.15 and",
+      "acceptableAnswers": [
+        "a quarter to two",
+        "1.45",
+        "1:45",
+        "quarter to two",
+        "13:45"
+      ],
+      "hint": "1 giờ 45 (a quarter to two / 1.45)",
+      "explanation": "Trong bài nói: 'Lunch is served in the canteen at half hour intervals between 12.15 and a quarter to two.' (phục vụ từ 12:15 đến 1:45)."
+    },
+    {
+      "blankIndex": 5,
+      "label": "Snack bar sells drinks, chocolate and (5) __________",
+      "promptText": "chocolate and",
+      "acceptableAnswers": [
+        "biscuits",
+        "biscuit"
+      ],
+      "hint": "Bánh quy (biscuits)",
+      "explanation": "Trong bài nói: '...where you can buy drinks, chocolate and biscuits.' (bán đồ uống, sô-cô-la và bánh quy)."
+    }
+  ]
+}
 };
 
 if (typeof window !== 'undefined') {

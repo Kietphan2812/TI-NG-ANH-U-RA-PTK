@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tieng-anh-dau-ra-v21';
+const CACHE_NAME = 'tieng-anh-dau-ra-v22';
 const ASSETS = [
   '/',
   '/index.html',
@@ -46,6 +46,14 @@ const ASSETS = [
   '/images/listening_topic3/q6.jpg',
   '/images/listening_topic3/q7.jpg',
   '/images/listening_topic3/part_b.jpg',
+  '/images/listening_topic4/q1.jpg',
+  '/images/listening_topic4/q2.jpg',
+  '/images/listening_topic4/q3.jpg',
+  '/images/listening_topic4/q4.jpg',
+  '/images/listening_topic4/q5.jpg',
+  '/images/listening_topic4/q6.jpg',
+  '/images/listening_topic4/q7.jpg',
+  '/images/listening_topic4/part_b.jpg',
   '/images/listening_topic6/q1.jpg',
   '/images/listening_topic6/q2.jpg',
   '/images/listening_topic6/q3.jpg',
