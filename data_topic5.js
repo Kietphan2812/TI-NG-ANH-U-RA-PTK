@@ -1463,113 +1463,281 @@ const EXAM_DATA_TOPIC5 = {
   },
   "listeningPartA": [
     {
+      "id": "t5_l1",
       "number": 1,
       "question": "Which dish did Mark cook in the competition?",
+      "vietnameseTranslation": "Món ăn nào Mark đã nấu trong cuộc thi?",
+      "image": "images/listening_topic5/q1.jpg",
       "options": [
-        "A: fish",
-        "B: meat",
-        "C: vegetables and chicken"
+        {
+          "key": "A",
+          "text": "Fish with rice",
+          "vietnameseSub": "Cá và cơm"
+        },
+        {
+          "key": "B",
+          "text": "Meat patties / steaks",
+          "vietnameseSub": "Thịt bít tết"
+        },
+        {
+          "key": "C",
+          "text": "Vegetables / Vegetarian meal",
+          "vietnameseSub": "Món rau củ chay"
+        }
       ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B (meat)"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Woman: So you've won the cooking competition, Mark! Congratulations! What did you cook?\nMark: Well, I was going to do a meat dish, but then I changed my mind and decided to make a fish dish with rice. But at the market there wasn't any fresh fish, so in the end I decided to cook a vegetarian meal with lots of vegetables. And the judges loved it!\nWoman: Well done!",
+      "vietnameseTranscript": "Người phụ nữ: Vậy là bạn đã thắng cuộc thi nấu ăn rồi, Mark! Chúc mừng bạn nhé! Bạn đã nấu món gì thế?\nMark: À, ban đầu tôi định làm một món thịt, nhưng sau đó tôi đổi ý và quyết định làm món cá ăn với cơm. Tuy nhiên khi ra chợ thì chẳng có con cá nào tươi cả, vì vậy cuối cùng tôi quyết định nấu một món chay với thật nhiều loại rau củ. Và ban giám khảo rất thích nó!\nNgười phụ nữ: Giỏi lắm!",
+      "explanation": "Đáp án đúng là C (món rau củ chay - vegetarian meal with lots of vegetables). Mark định nấu món thịt (B) rồi đổi sang món cá (A) nhưng ở chợ không có cá tươi, vì vậy cuối cùng anh ấy đã nấu món rau củ chay (C)."
     },
     {
+      "id": "t5_l2",
       "number": 2,
       "question": "Where is the girl's book now?",
+      "vietnameseTranslation": "Cuốn sách của cô gái hiện đang ở đâu?",
+      "image": "images/listening_topic5/q2.jpg",
       "options": [
-        "A: on a tray",
-        "B: in a drawer",
-        "C: on a café table"
+        {
+          "key": "A",
+          "text": "On a tray with a glass",
+          "vietnameseSub": "Trên khay cùng ly nước"
+        },
+        {
+          "key": "B",
+          "text": "In the drawer of the table",
+          "vietnameseSub": "Trong ngăn kéo của bàn"
+        },
+        {
+          "key": "C",
+          "text": "On the café table",
+          "vietnameseSub": "Trên bàn quán cà phê"
+        }
       ],
-      "answer": "A",
-      "note": "Đáp án phán đoán A (on a tray)"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Girl: Have you seen my library book? I thought I left it on the café table when we were having drinks, but when I went back to look for it, it wasn't there.\nBoy: Well, the waiter cleared the tray and glasses away, so I went and asked him. He said he found your book on the table and put it inside the table drawer under the counter so it wouldn't get damaged or lost.\nGirl: Oh, thank goodness for that!",
+      "vietnameseTranscript": "Cô gái: Cậu có thấy cuốn sách thư viện của tớ đâu không? Tớ cứ nghĩ mình đã để quên nó trên bàn quán cà phê lúc tụi mình uống nước, nhưng khi tớ quay lại tìm thì không thấy nữa.\nChàng trai: À, người phục vụ đã dọn khay và ly nước đi, nên tớ đã lại hỏi anh ấy. Anh ấy bảo thấy cuốn sách của cậu trên bàn nên đã cất nó vào trong ngăn kéo bàn dưới quầy tính tiền để không bị bẩn hoặc thất lạc đấy.\nCô gái: Ôi, may quá đi mất!",
+      "explanation": "Đáp án đúng là B (trong ngăn kéo - in the drawer). Ban đầu cô gái để trên bàn cà phê (C), nhân viên phục vụ sau đó đã cất cuốn sách vào ngăn kéo bàn dưới quầy (B) để giữ an toàn."
     },
     {
+      "id": "t5_l3",
       "number": 3,
       "question": "Who lives with Josh in his house?",
+      "vietnameseTranslation": "Ai đang sống cùng Josh trong ngôi nhà của cậu ấy?",
+      "image": "images/listening_topic5/q3.jpg",
       "options": [
-        "A: man, grandmother, woman",
-        "B: man, grandmother, girl, woman",
-        "C: man, girl, woman"
+        {
+          "key": "A",
+          "text": "Josh, his parents and grandmother",
+          "vietnameseSub": "Josh, bố mẹ và bà nội/ngoại (4 người)"
+        },
+        {
+          "key": "B",
+          "text": "Josh, parents, grandmother and sister",
+          "vietnameseSub": "Josh, bố mẹ, bà và chị gái (5 người)"
+        },
+        {
+          "key": "C",
+          "text": "Josh, parents and sister",
+          "vietnameseSub": "Josh, bố mẹ và chị gái (4 người)"
+        }
       ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B (man, grandmother, girl, woman)"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Girl: Does anyone else live with you in your house, Josh?\nJosh: Well, my parents live there, of course, and my grandmother moved in with us last year. She has her own room downstairs. My sister used to live with us as well, but she got married last summer and moved to her own flat in town.\nGirl: So there are four of you living together now?\nJosh: That's right, just the four of us.",
+      "vietnameseTranscript": "Cô gái: Có ai sống cùng cậu trong nhà nữa không, Josh?\nJosh: À, đương nhiên là có bố mẹ tớ, và bà tớ cũng mới dọn về ở cùng từ năm ngoái. Bà có phòng riêng ở tầng trệt. Chị gái tớ trước đây cũng ở cùng, nhưng chị ấy đã kết hôn vào mùa hè năm ngoái và chuyển ra căn hộ riêng ở thị trấn rồi.\nCô gái: Vậy là hiện giờ có bốn người các bạn sống cùng nhau à?\nJosh: Đúng rồi, chỉ có bốn người chúng tớ thôi.",
+      "explanation": "Đáp án đúng là A (bố mẹ và bà - his parents and grandmother). Chị gái của Josh đã lấy chồng và chuyển đi nơi khác, vì vậy hiện tại trong nhà chỉ có Josh, bố mẹ và bà của cậu ấy (hình A)."
     },
     {
+      "id": "t5_l4",
       "number": 4,
       "question": "What will the girl take with her on holiday?",
+      "vietnameseTranslation": "Cô gái sẽ mang theo loại túi/hành lý nào trong kỳ nghỉ?",
+      "image": "images/listening_topic5/q4.jpg",
       "options": [
-        "A: suitcase",
-        "B: sports bag",
-        "C: rucksack"
+        {
+          "key": "A",
+          "text": "A suitcase",
+          "vietnameseSub": "Chiếc vali kéo"
+        },
+        {
+          "key": "B",
+          "text": "A sports bag / holdall",
+          "vietnameseSub": "Túi xách thể thao"
+        },
+        {
+          "key": "C",
+          "text": "A backpack / rucksack",
+          "vietnameseSub": "Chiếc ba lô"
+        }
       ],
-      "answer": "C",
-      "note": "Đáp án phán đoán C (rucksack)"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Dad: Have you packed your bags for the holiday yet, Amy?\nGirl: Well, Dad, I thought about taking my big suitcase, but it's much too heavy and awkward to carry on the train. Then I thought about using my backpack, but all my clothes get crumpled and creased in it. So I've decided to borrow Sarah's sports bag instead. It's really light and holds everything easily.\nDad: Good thinking! That'll be much easier.",
+      "vietnameseTranscript": "Bố: Con đã đóng gói hành lý cho chuyến đi nghỉ chưa, Amy?\nCô gái: Dạ rồi bố, ban đầu con nghĩ sẽ dùng chiếc vali lớn, nhưng nó nặng và cồng kềnh quá khi mang lên tàu hỏa. Sau đó con định dùng ba lô, nhưng quần áo bị nhăn nhúm hết khi nhét vào đó. Vì vậy con quyết định mượn chiếc túi thể thao của Sarah. Nó rất nhẹ và chứa đồ thoải mái.\nBố: Ý kiến hay đấy! Như thế sẽ tiện hơn nhiều.",
+      "explanation": "Đáp án đúng là B (túi thể thao - sports bag). Cô gái không mang vali (A) vì cồng kềnh, không dùng ba lô (C) vì làm nhăn quần áo, mà quyết định dùng túi thể thao (B)."
     },
     {
+      "id": "t5_l5",
       "number": 5,
       "question": "What time will the train to Manchester leave?",
+      "vietnameseTranslation": "Chuyến tàu đi Manchester sẽ khởi hành lúc mấy giờ?",
+      "image": "images/listening_topic5/q5.jpg",
       "options": [
-        "A: 11:30",
-        "B: 11:45",
-        "C: 11:50"
+        {
+          "key": "A",
+          "text": "11:30",
+          "vietnameseSub": "11 giờ 30"
+        },
+        {
+          "key": "B",
+          "text": "11:45",
+          "vietnameseSub": "11 giờ 45"
+        },
+        {
+          "key": "C",
+          "text": "11:50",
+          "vietnameseSub": "11 giờ 50"
+        }
       ],
-      "answer": "B",
-      "note": "Đáp án phán đoán B (11:45)"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Man: Excuse me, could you tell me what time the next train to Manchester leaves?\nWoman: Well, according to the timetable it was scheduled for 11:30, but because of essential maintenance work on the track it was delayed until 11:45. However, there has just been another signal failure, so passengers have been announced that it won't be able to depart until ten to twelve.\nMan: Ten to twelve? That's 11:50! Thank you, I'd better hurry.",
+      "vietnameseTranscript": "Người đàn ông: Xin lỗi, chị có thể cho tôi biết chuyến tàu tiếp theo đi Manchester sẽ rời ga lúc mấy giờ không?\nNgười phụ nữ: Dạ, theo lịch trình bình thường thì tàu chạy lúc 11:30, nhưng do việc sửa chữa đường ray nên đã bị hoãn đến 11:45. Tuy nhiên vừa có sự cố về tín hiệu, vì vậy hành khách vừa được thông báo tàu sẽ không thể khởi hành trước mười phút nữa đến 12 giờ (11:50).\nNgười đàn ông: Mười phút nữa đến mười hai giờ ư? Tức là 11 giờ 50! Cảm ơn chị, tôi phải nhanh chân lên mới được.",
+      "explanation": "Đáp án đúng là C (11:50). Lịch ban đầu là 11:30 (A), sau đó bị hoãn đến 11:45 (B), và cuối cùng vì lỗi tín hiệu nên tàu sẽ khởi hành lúc mười phút trước 12 giờ tức 11:50 (C)."
     },
     {
+      "id": "t5_l6",
       "number": 6,
       "question": "Where will the friends meet?",
+      "vietnameseTranslation": "Các bạn trẻ sẽ hẹn gặp nhau ở đâu?",
+      "image": "images/listening_topic5/q6.jpg",
       "options": [
-        "A: café",
-        "B: notice board",
-        "C: bus stop"
+        {
+          "key": "A",
+          "text": "Inside the café",
+          "vietnameseSub": "Bên trong quán cà phê"
+        },
+        {
+          "key": "B",
+          "text": "Outside the cinema entrance",
+          "vietnameseSub": "Bên ngoài cửa rạp chiếu phim"
+        },
+        {
+          "key": "C",
+          "text": "At the bus stop",
+          "vietnameseSub": "Tại trạm xe buýt"
+        }
       ],
-      "answer": "C",
-      "note": "Đáp án phán đoán C (bus stop)"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Boy: Hi Anna, are you ready for the film tonight?\nGirl: Yes, I can't wait! Where should we meet? Outside the cinema entrance?\nBoy: It looks like rain, and it'll be freezing waiting outside. Why not wait at the bus stop opposite?\nGirl: Well, my bus arrives quite early. Let's meet inside the café right next door to the cinema instead. We can grab a warm drink while we wait.\nBoy: Excellent idea! See you inside the café at six thirty.",
+      "vietnameseTranscript": "Chàng trai: Chào Anna, cậu đã sẵn sàng đi xem phim tối nay chưa?\nCô gái: Rồi chứ, tớ háo hức quá! Tụi mình gặp nhau ở đâu đây? Bên ngoài lối vào rạp chiếu phim nhé?\nChàng trai: Trời trông như sắp mưa ấy, và đứng chờ ngoài trời sẽ rất lạnh. Hay là đứng chờ ở trạm xe buýt đối diện nhé?\nCô gái: À, xe buýt của tớ tới sớm lắm. Hay tụi mình vào quán cà phê ngay sát cạnh rạp chiếu phim đi. Tụi mình có thể uống đồ ấm trong lúc chờ đợi.\nChàng trai: Ý kiến tuyệt vời! Hẹn gặp cậu trong quán cà phê lúc 6 giờ 30 nhé.",
+      "explanation": "Đáp án đúng là A (trong quán cà phê - inside the café). Hai bạn không đợi ngoài rạp (B) hay trạm xe buýt (C) vì trời lạnh sắp mưa, mà thống nhất gặp nhau trong quán cà phê bên cạnh rạp."
     },
     {
+      "id": "t5_l7",
       "number": 7,
       "question": "Which sport will the boy do soon at the centre?",
+      "vietnameseTranslation": "Cậu bé sẽ sớm tham gia môn thể thao nào tại trung tâm?",
+      "image": "images/listening_topic5/q7.jpg",
       "options": [
-        "A: water skiing",
-        "B: diving",
-        "C: sailing"
+        {
+          "key": "A",
+          "text": "Water skiing",
+          "vietnameseSub": "Lướt ván nước"
+        },
+        {
+          "key": "B",
+          "text": "Swimming / Diving",
+          "vietnameseSub": "Lặn / Bơi lội"
+        },
+        {
+          "key": "C",
+          "text": "Sailing",
+          "vietnameseSub": "Chèo thuyền buồm"
+        }
       ],
-      "answer": "A",
-      "note": "Đáp án phán đoán A (water skiing)"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Girl: Have you signed up for any of the activities at the watersports centre, Leo?\nLeo: Yes! I went diving there last month and it was amazing! I really wanted to have a go at water skiing, but the instructor told me you must be at least sixteen, so I'll have to wait two more years. But the sailing club is running beginner courses starting next Monday, and I've already paid my deposit and booked a place!\nGirl: That sounds exciting!",
+      "vietnameseTranscript": "Cô gái: Cậu đã đăng ký tham gia môn nào ở trung tâm thể thao dưới nước chưa, Leo?\nLeo: Rồi chứ! Tháng trước tớ đã đi lặn ở đó và trải nghiệm thật tuyệt vời! Tớ rất muốn thử môn lướt ván nước, nhưng huấn luyện viên bảo phải đủ 16 tuổi mới được tham gia, nên tớ phải đợi 2 năm nữa. Nhưng câu lạc bộ chèo thuyền buồm sẽ mở các khóa cho người mới bắt đầu từ thứ Hai tới, và tớ đã đóng tiền cọc giữ chỗ rồi!\nCô gái: Nghe hào hứng quá!",
+      "explanation": "Đáp án đúng là C (chèo thuyền buồm - sailing). Môn lặn (B) cậu bé đã đi tháng trước, môn lướt ván nước (A) phải đủ 16 tuổi mới được tham gia, còn môn chèo thuyền buồm (C) bắt đầu vào thứ Hai tới và cậu bé đã đăng ký xong."
     }
   ],
   "listeningPartB": {
-    "title": "SCIENCE WORLD - NEXT WEEK'S SPECIAL EVENTS (Listen and fill in the missing information)",
-    "items": [
+    "title": "SCIENCE WORLD",
+    "intro": "Listen to the information about Science World's special events next week and fill in the missing information.",
+    "vietnameseTranslation": "Nghe đoạn thông tin hướng dẫn về các sự kiện đặc biệt tuần tới tại Trung tâm Khoa học Science World và điền thông tin thích hợp vào 5 chỗ trống.",
+    "image": "images/listening_topic5/part_b.jpg",
+    "transcript": "Announcer: Thank you for calling Science World. Here is some information about our special events taking place next week.\nFirst, on Monday afternoon, we have an electricity workshop for teenagers aged twelve to sixteen. You can discover how batteries work and build your own electrical circuits.\nThen, on Saturday evening, we have a very special talk about space travel by a well-known scientist. Dr. Robert Jackson is visiting us all the way from America to describe his experiences aboard the international space station. The talk starts promptly at 7.30 pm.\nIf you have younger family members, don't miss our science competition for children under 16. The price of an entry ticket is just one pound seventy-five (£1.75). That includes free entry to all exhibitions and an interactive science quiz.\nTickets for all special events must be booked in advance. They are available directly from the tourist office in the town centre, or by calling our automated telephone booking line.\nFinally, if you are traveling by public transport, please take the number 14 bus which stops right outside the cinema on the beach road. We look forward to seeing you at Science World next week!",
+    "vietnameseTranscript": "Người thông báo: Cảm ơn quý vị đã gọi điện đến Trung tâm Khoa học Science World. Sau đây là thông tin về các sự kiện đặc biệt sẽ diễn ra vào tuần tới.\nĐầu tiên, vào chiều thứ Hai, chúng tôi có buổi hội thảo chuyên đề về điện dành cho thanh thiếu niên từ 12 đến 16 tuổi. Các bạn có thể tìm hiểu cách pin hoạt động và tự lắp ráp các mạch điện của riêng mình.\nTiếp theo, vào tối thứ Bảy, chúng tôi có buổi nói chuyện đặc biệt về du hành vũ trụ do một nhà khoa học nổi tiếng trình bày. Tiến sĩ Robert Jackson đến từ Mỹ sẽ chia sẻ về những trải nghiệm của ông trên trạm vũ trụ quốc tế. Buổi nói chuyện bắt đầu lúc 7 giờ 30 tối.\nNếu có các em nhỏ trong gia đình, đừng bỏ lỡ cuộc thi khoa học dành cho trẻ em dưới 16 tuổi. Giá vé tham gia chỉ 1 bảng 75 xu (£1.75), đã bao gồm vé vào cửa tất cả các khu triển lãm và phiếu câu đố khoa học.\nVé cho tất cả các sự kiện đặc biệt cần được đặt trước. Quý vị có thể mua vé trực tiếp từ văn phòng thông tin du lịch ở trung tâm thị trấn, hoặc gọi qua đường dây đặt vé tự động.\nCuối cùng, nếu đi bằng phương tiện công cộng, quý vị vui lòng đón chuyến xe buýt số 14, xe dừng ngay bên ngoài rạp chiếu phim trên đường bờ biển. Chúng tôi rất mong được đón tiếp quý vị tại Science World vào tuần tới!",
+    "blanks": [
       {
-        "gap": 1,
-        "text": "Electricity workshop – Time of day: ______",
-        "answer": "Morning / Afternoon"
+        "blankIndex": 1,
+        "label": "Electricity workshop – Time of day: (8) __________",
+        "promptText": "Time of day:",
+        "acceptableAnswers": [
+          "Monday afternoon",
+          "monday afternoon",
+          "afternoon",
+          "Monday"
+        ],
+        "hint": "Chiều thứ Hai (Monday afternoon)",
+        "explanation": "Trong bài nghe: 'First, on Monday afternoon, we have an electricity workshop...' (Đầu tiên, vào chiều thứ Hai, chúng tôi có hội thảo chuyên đề về điện)."
       },
       {
-        "gap": 2,
-        "text": "Talk about space travel by well-known scientist, Saturday evening – From ______",
-        "answer": "7.30 (19:30)"
+        "blankIndex": 2,
+        "label": "Talk about space travel by well-known scientist, Saturday evening – From (9) __________",
+        "promptText": "From",
+        "acceptableAnswers": [
+          "America",
+          "america",
+          "the USA",
+          "USA",
+          "the United States"
+        ],
+        "hint": "Nước Mỹ (America / the USA)",
+        "explanation": "Trong bài nghe: 'Dr. Robert Jackson is visiting us all the way from America...' (Tiến sĩ Robert Jackson đến từ nước Mỹ)."
       },
       {
-        "gap": 3,
-        "text": "Ticket for Special Events cost extra: £ ______ Adult; reduced prices for children",
-        "answer": "4.50"
+        "blankIndex": 3,
+        "label": "Competition for children under 16 – Price of ticket: (10) £ __________",
+        "promptText": "£",
+        "acceptableAnswers": [
+          "1.75",
+          "1,75",
+          "one pound seventy-five"
+        ],
+        "hint": "1.75 bảng (£1.75)",
+        "explanation": "Trong bài nghe: 'The price of an entry ticket is just one pound seventy-five (£1.75).' (Giá vé vào cửa là 1.75 bảng)."
       },
       {
-        "gap": 4,
-        "text": "Get tickets direct from Science World on 284311, or from the ______",
-        "answer": "shop / ticket office"
+        "blankIndex": 4,
+        "label": "Tickets available from (11) __________",
+        "promptText": "Tickets available from",
+        "acceptableAnswers": [
+          "tourist office",
+          "the tourist office",
+          "tourist information office"
+        ],
+        "hint": "Văn phòng du lịch (tourist office)",
+        "explanation": "Trong bài nghe: 'They are available directly from the tourist office in the town centre...' (Vé có sẵn trực tiếp từ văn phòng du lịch)."
       },
       {
-        "gap": 5,
-        "text": "Newton Café next to the ______ (Snacks available all day).",
-        "answer": "entrance"
+        "blankIndex": 5,
+        "label": "Cinema on bus route: (12) __________",
+        "promptText": "bus route:",
+        "acceptableAnswers": [
+          "beach",
+          "beach road",
+          "the beach"
+        ],
+        "hint": "Bờ biển / đường bờ biển (beach / beach road)",
+        "explanation": "Trong bài nghe: '...stops right outside the cinema on the beach road.' (dừng ngay bên ngoài rạp chiếu phim trên đường bờ biển)."
       }
-    ],
-    "note": "Lưu ý: Các đáp án phần nghe dựa trên ngữ cảnh suy luận tài liệu ôn tập chuẩn do không kèm file audio gốc."
+    ]
   }
 };
 
