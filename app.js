@@ -3527,7 +3527,7 @@ function renderListeningSections() {
             </button>
             <div id="lb-trans-box" style="display: none; background: var(--bg-card-subtle, #f8f9fa); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 16px; margin-top: 10px;">
               <div style="font-weight: 700; color: var(--primary); margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between;">
-                <span>🎧 Lời thoại tiếng Anh bài nghe Plymouth Sea Life Centre:</span>
+                <span>🎧 Lời thoại tiếng Anh bài nghe ${escapeHtml(pb.title || 'Part B')}:</span>
                 <button type="button" class="btn-opt-audio" onclick="speakSmart('${escapeHtml(pb.transcript || '').replace(/'/g, "\\'").replace(/\n/g, ' ')}', 'en-US')" title="Nghe toàn bộ lời thoại Part B">🔊 Nghe tiếng Anh</button>
               </div>
               <pre style="white-space: pre-wrap; font-family: inherit; font-size: 0.9rem; background: var(--bg-card); padding: 12px; border-radius: 6px; border: 1px solid var(--border-color); margin-bottom: 12px; line-height: 1.5;">${escapeHtml(pb.transcript || '')}</pre>
