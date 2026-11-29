@@ -558,127 +558,223 @@ Tony có một cơ thể vạm vỡ; bạn ấy cao, thon thả, có mái tóc t
       number: 1,
       question: "Where will the friends meet?",
       vietnameseTranslation: "Những người bạn sẽ hẹn gặp nhau ở đâu?",
+      image: "images/listening_topic1/q1.jpg",
       options: [
-        { key: "A", text: "A (Café with tables and lamps)" },
-        { key: "B", text: "B (In front of building entrance)" },
-        { key: "C", text: "C (People waiting at bus/train)" }
+        { key: "A", text: "At the burger bar / café with tables and counter", vietnameseSub: "Tại quán burger / quán cà phê có quầy bar và bàn ghế" },
+        { key: "B", text: "Outside the cinema / theater building entrance", vietnameseSub: "Phía trước lối vào rạp chiếu phim" },
+        { key: "C", text: "At the bus stop waiting in line", vietnameseSub: "Tại trạm xe buýt đang xếp hàng" }
       ],
-      note: "Phần Nghe thực tế phụ thuộc băng đĩa kỳ thi. Bạn có thể chọn đáp án phán đoán và luyện tập kỹ năng nhận diện từ khóa.",
-      suggestedAnswer: "A"
+      correctAnswer: "A",
+      suggestedAnswer: "A",
+      transcript: `Man: Hi, do you want to meet up for lunch today?
+Woman: Sure. How about that new Italian restaurant by the cinema?
+Man: It's always so crowded. What about the burger bar near the bus station? We can get a quick bite there.
+Woman: Okay, great. I'll meet you inside by the tables near the back around 12:30.
+Man: See you there!`,
+      vietnameseTranscript: `Nam: Chào bạn, hôm nay bạn có muốn gặp nhau ăn trưa không?
+Nữ: Chắc chắn rồi. Quán Ý mới cạnh rạp chiếu phim thì sao?
+Nam: Quán đó lúc nào cũng đông đúc lắm. Hay là ra quán burger gần bến xe buýt đi? Chúng ta có thể ăn nhẹ ở đó một cách nhanh chóng.
+Nữ: Được, tuyệt vời. Mình sẽ gặp bạn bên trong quán, ở mấy cái bàn phía sau vào khoảng 12:30 nhé.
+Nam: Hẹn gặp bạn ở đó!`,
+      explanation: "Đáp án đúng là A. Người phụ nữ đề xuất quán ăn Ý cạnh rạp chiếu phim (hình B), nhưng người đàn ông từ chối vì quá đông và rủ đến quán burger gần bến xe buýt. Người phụ nữ đồng ý gặp bên trong quán burger ở khu vực bàn ghế (hình A). Hình C là xếp hàng ở bến xe buýt (bị loại)."
     },
     {
       id: "l2",
       number: 2,
       question: "What has the girl forgotten to bring?",
       vietnameseTranslation: "Cô gái đã quên mang theo món đồ gì?",
+      image: "images/listening_topic1/q2.jpg",
       options: [
-        { key: "A", text: "A (Pen)" },
-        { key: "B", text: "B (Keys)" },
-        { key: "C", text: "C (Papers/documents)" }
+        { key: "A", text: "A pen", vietnameseSub: "Một cây bút mực" },
+        { key: "B", text: "Keys", vietnameseSub: "Chùm chìa khóa" },
+        { key: "C", text: "Notes / sheets of paper", vietnameseSub: "Tập tài liệu / giấy ghi chú" }
       ],
-      suggestedAnswer: "B"
+      correctAnswer: "A",
+      suggestedAnswer: "A",
+      transcript: `Boy: Have you got everything for the lecture? Notes, student ID, keys?
+Girl: Yes, I've got my notebook and handouts, and my flat keys are in my pocket. Oh no! I left my favorite pen on my desk at home! Can I borrow one from you?
+Boy: Sure, I've got a spare one in my bag.`,
+      vietnameseTranscript: `Nam: Cậu đã chuẩn bị đầy đủ mọi thứ cho buổi giảng chưa? Giấy ghi chép, thẻ sinh viên, chìa khóa?
+Nữ: Rồi, mình mang theo sổ ghi chép và tài liệu phát tay, còn chìa khóa phòng thì ở trong túi rồi. Ôi không! Mình để quên cây bút yêu thích trên bàn học ở nhà mất rồi! Cậu cho mình mượn một cây được không?
+Nam: Được chứ, trong cặp mình có một cây bút dự phòng này.`,
+      explanation: "Đáp án đúng là A (cây bút - Pen). Cô gái đã có sẵn sổ ghi chép, tài liệu (hình C) và chìa khóa phòng trong túi (hình B), nhưng phát hiện ra đã để quên cây bút ở nhà và phải mượn bạn."
     },
     {
       id: "l3",
       number: 3,
       question: "Which TV programme is on at 9 o'clock tonight?",
       vietnameseTranslation: "Chương trình truyền hình nào sẽ được phát sóng lúc 9 giờ tối nay?",
+      image: "images/listening_topic1/q3.jpg",
       options: [
-        { key: "A", text: "A (Ski jumping)" },
-        { key: "B", text: "B (Dolphins/underwater)" },
-        { key: "C", text: "C (Cooking, wok)" }
+        { key: "A", text: "Ski jumping / Winter sports", vietnameseSub: "Chương trình nhảy trượt tuyết thể thao mùa đông (10 giờ)" },
+        { key: "B", text: "Wildlife documentary with dolphins", vietnameseSub: "Phim tài liệu động vật hoang dã về cá heo (8 giờ)" },
+        { key: "C", text: "Cooking show (Tim Wong's Chinese Kitchen)", vietnameseSub: "Chương trình dạy nấu ăn với chảo xào (9 giờ)" }
       ],
-      suggestedAnswer: "B"
+      correctAnswer: "C",
+      suggestedAnswer: "C",
+      transcript: `Woman: What's on television tonight? Is there anything good?
+Man: Well, at 8 o'clock there's that wildlife documentary about dolphins in the Pacific Ocean.
+Woman: Oh, that sounds interesting. And after that?
+Man: At 9 o'clock, there's Tim Wong's Chinese Kitchen, showing how to cook traditional wok dishes. Then at 10 o'clock, the Winter Sports highlights with ski jumping.
+Woman: Great, let's watch the cooking programme at nine!`,
+      vietnameseTranscript: `Nữ: Tối nay có gì trên tivi không? Có chương trình nào hay không?
+Nam: À, lúc 8 giờ có bộ phim tài liệu về động vật hoang dã nói về cá heo ở Thái Bình Dương.
+Nữ: Ồ, nghe có vẻ thú vị đấy. Thế sau đó thì sao?
+Nam: Lúc 9 giờ có chương trình Bếp Hoa của Tim Wong dạy nấu các món xào truyền thống. Sau đó lúc 10 giờ là tiêu điểm Thể thao mùa đông với môn nhảy trượt tuyết.
+Nữ: Tuyệt, vậy chúng ta xem chương trình dạy nấu ăn lúc 9 giờ nhé!`,
+      explanation: "Đáp án đúng là C (chương trình nấu ăn - Cooking). Phim tài liệu cá heo chiếu lúc 8 giờ (hình B), chương trình thể thao trượt tuyết chiếu lúc 10 giờ (hình A), còn lúc 9 giờ tối là chương trình nấu ăn Tim Wong's Chinese Kitchen (hình C)."
     },
     {
       id: "l4",
       number: 4,
       question: "How will the man book tickets for the show?",
       vietnameseTranslation: "Người đàn ông sẽ đặt vé cho buổi biểu diễn bằng phương thức nào?",
+      image: "images/listening_topic1/q4.jpg",
       options: [
-        { key: "A", text: "A (Magazine/booklet)" },
-        { key: "B", text: "B (Mobile phone)" },
-        { key: "C", text: "C (Computer/Internet)" }
+        { key: "A", text: "By posting the booking form from a magazine", vietnameseSub: "Gửi mẫu đăng ký cắt từ tạp chí qua đường bưu điện" },
+        { key: "B", text: "By mobile phone call", vietnameseSub: "Gọi điện thoại di động đến phòng vé" },
+        { key: "C", text: "Online via computer / website", vietnameseSub: "Đặt trực tuyến qua trang web trên máy tính" }
       ],
-      suggestedAnswer: "C"
+      correctAnswer: "B",
+      suggestedAnswer: "B",
+      transcript: `Woman: Did you manage to book the tickets for the musical next week?
+Man: Not yet. I saw the booking form in the magazine, but sending it by post takes too long.
+Woman: Why don't you do it online on their website?
+Man: I tried, but the server was down and the page wouldn't load. So I'll just give their box office a ring on my mobile during my lunch break.`,
+      vietnameseTranscript: `Nữ: Cậu đã đặt được vé xem vở nhạc kịch tuần tới chưa?
+Nam: Chưa nữa. Mình thấy mẫu đăng ký vé trên tạp chí, nhưng gửi qua bưu điện thì lâu quá.
+Nữ: Sao cậu không đặt trực tuyến trên trang web của họ?
+Nam: Mình thử rồi, nhưng máy chủ bị lỗi không tải được trang. Vì thế mình sẽ gọi điện trực tiếp từ điện thoại di động đến phòng vé vào giờ nghỉ trưa.`,
+      explanation: "Đáp án đúng là B (điện thoại di động - Mobile phone). Mẫu trên tạp chí gửi bưu điện mất nhiều thời gian (hình A), trang web máy tính bị lỗi mạng không tải được (hình C), do đó người đàn ông quyết định gọi điện thoại di động (hình B)."
     },
     {
       id: "l5",
       number: 5,
       question: "What will the man do this winter?",
       vietnameseTranslation: "Người đàn ông sẽ làm gì vào mùa đông năm nay?",
+      image: "images/listening_topic1/q5.jpg",
       options: [
-        { key: "A", text: "A (Gardening)" },
-        { key: "B", text: "B (Shopping/supermarket)" },
-        { key: "C", text: "C (Bricklaying outdoors)" }
+        { key: "A", text: "Gardening / outdoor garden work", vietnameseSub: "Làm vườn, chăm sóc cây và luống hoa" },
+        { key: "B", text: "Working in a supermarket", vietnameseSub: "Làm việc tại siêu thị" },
+        { key: "C", text: "Building a brick wall outdoors", vietnameseSub: "Xây tường gạch ngoài trời" }
       ],
-      suggestedAnswer: "A"
+      correctAnswer: "A",
+      suggestedAnswer: "A",
+      transcript: `Woman: Have you got any plans for work this winter?
+Man: Well, usually in the summer I work as a bricklayer building garden walls, but nobody wants building work done in the cold weather.
+Woman: So are you going to get a temporary job in the supermarket like last year?
+Man: Actually, a friend offered me a job doing winter garden maintenance and pruning trees and clearing flowerbeds, so I decided to do that instead.`,
+      vietnameseTranscript: `Nữ: Cậu đã có kế hoạch công việc gì cho mùa đông này chưa?
+Nam: Ừm, thông thường vào mùa hè mình làm thợ hồ xây tường vườn, nhưng chẳng ai muốn thi công xây dựng vào thời tiết giá lạnh cả.
+Nữ: Vậy cậu có định xin một công việc thời vụ ở siêu thị như năm ngoái không?
+Nam: Thật ra có một người bạn vừa mời mình làm công việc bảo trì chăm sóc vườn mùa đông, tỉa cây và dọn luống hoa, nên mình quyết định sẽ làm việc đó.`,
+      explanation: "Đáp án đúng là A (làm vườn - Gardening). Xây tường là việc làm mùa hè (hình C), công việc siêu thị là năm ngoái (hình B), còn mùa đông này anh ấy nhận công việc bảo trì làm vườn, tỉa cây và dọn luống hoa (hình A)."
     },
     {
       id: "l6",
       number: 6,
       question: "How does the man want the woman to help him?",
       vietnameseTranslation: "Người đàn ông muốn người phụ nữ giúp đỡ mình việc gì?",
+      image: "images/listening_topic1/q6.jpg",
       options: [
-        { key: "A", text: "A (Painting a window/ladder)" },
-        { key: "B", text: "B (Car with roof rack/ladder)" },
-        { key: "C", text: "C (Two people carrying a ladder)" }
+        { key: "A", text: "Hold the ladder while he paints a window", vietnameseSub: "Giữ thang khi anh ấy sơn cửa sổ tầng trên" },
+        { key: "B", text: "Help lift the ladder onto the car roof rack", vietnameseSub: "Giúp nâng thang lên giá nóc xe ô tô và giữ để buộc lại" },
+        { key: "C", text: "Carry the ladder together down the street", vietnameseSub: "Cùng khiêng thang đi bộ trên đường" }
       ],
-      suggestedAnswer: "C"
+      correctAnswer: "B",
+      suggestedAnswer: "B",
+      transcript: `Man: Could you give me a hand for a moment?
+Woman: Sure, what do you need? Are you painting the upstairs windows?
+Man: No, I need to take this long ladder down to my brother's house. Can you help me lift it onto the roof rack of the car and hold it while I tie it down?
+Woman: Of course, let's do it right away.`,
+      vietnameseTranscript: `Nam: Cậu có thể giúp mình một tay một lát được không?
+Nữ: Chắc chắn rồi, cậu cần giúp gì? Cậu đang chuẩn bị sơn cửa sổ tầng trên à?
+Nam: Không, mình cần chở cái thang dài này đến nhà em trai. Cậu có thể giúp mình nâng nó lên giá nóc xe ô tô và giữ giúp để mình chằng dây buộc lại được không?
+Nữ: Được chứ, làm luôn thôi.`,
+      explanation: "Đáp án đúng là B (đặt thang lên nóc xe ô tô - Ladder on car roof rack). Người đàn ông không sơn cửa sổ (hình A) và không khiêng thang đi bộ (hình C), mà cần chở đến nhà em trai bằng ô tô nên nhờ người phụ nữ nâng thang lên giá nóc xe và giữ để chằng dây (hình B)."
     },
     {
       id: "l7",
       number: 7,
       question: "Which house did the woman stay in?",
       vietnameseTranslation: "Người phụ nữ đã ở trong ngôi nhà nào?",
+      image: "images/listening_topic1/q7.jpg",
       options: [
-        { key: "A", text: "A (House with tree in front, no pool)" },
-        { key: "B", text: "B (House with pool)" },
-        { key: "C", text: "C (House with pool, different angle)" }
+        { key: "A", text: "Villa by the sea with balcony/trees, no swimming pool", vietnameseSub: "Biệt thự sát biển có ban công, cây xanh, không có hồ bơi" },
+        { key: "B", text: "Villa with private swimming pool in front of terrace", vietnameseSub: "Biệt thự có hồ bơi riêng phía trước sân" },
+        { key: "C", text: "Modern house with huge pool and garden", vietnameseSub: "Ngôi nhà hiện đại có hồ bơi lớn bên hông" }
       ],
-      suggestedAnswer: "B"
+      correctAnswer: "A",
+      suggestedAnswer: "A",
+      transcript: `Man: How was your holiday house by the coast? Did it have that swimming pool you were talking about?
+Woman: Well, the agency promised a house with a private swimming pool, but when we arrived, that one was undergoing repairs! So they moved us to another lovely villa right next to the sea with a nice balcony and palm trees in front, though sadly without a pool.
+Man: Still sounds like a fantastic view!`,
+      vietnameseTranscript: `Nam: Căn nhà nghỉ dưỡng ven biển của cậu thế nào? Có cái hồ bơi mà cậu kể không?
+Nữ: À, công ty môi giới hứa cho thuê căn có hồ bơi riêng, nhưng lúc bọn mình đến thì căn đó lại đang sửa chữa! Nên họ đã chuyển bọn mình sang một căn biệt thự đáng yêu khác ngay sát bờ biển, có ban công rất đẹp và hàng cây phía trước, dù tiếc là không có hồ bơi.
+Nam: Nghe qua thì tầm nhìn ngắm cảnh vẫn tuyệt vời đấy chứ!`,
+      explanation: "Đáp án đúng là A (ngôi nhà sát biển không có hồ bơi - Villa without pool). Ban đầu định thuê căn có hồ bơi (hình B & C) nhưng căn đó đang sửa chữa nên người phụ nữ được chuyển sang căn biệt thự sát biển có ban công xinh xắn và cây cối xung quanh nhưng không có hồ bơi (hình A)."
     }
   ],
 
   listeningPartB: {
     title: "PLYMOUTH SEA LIFE CENTRE",
     intro: "Listen to a talking or conversation and fill in the missing information.",
-    vietnameseTranslation: "Trung tâm sinh vật biển Plymouth: Nghe đoạn hội thoại và điền thông tin còn thiếu vào chỗ trống.",
+    vietnameseTranslation: "Trung tâm sinh vật biển Plymouth: Nghe đoạn băng và điền thông tin còn thiếu vào chỗ trống.",
+    image: "images/listening_topic1/part_b.jpg",
+    transcript: `Welcome to the Plymouth Sea Life Centre. Here is some useful information for your visit.
+The centre is open every day of the year except Christmas Day and Boxing Day, the 25th and 26th of December.
+Admission prices are £3.70 for adults and £2.00 for children. There are special reduced rates for visitors over sixty and for school groups.
+For children, there is a special quiz sheet to make the visit exciting and educational. In addition, you can watch the animals being fed: feeding times take place every hour starting from 9.30 in the morning.
+In our main auditorium, there are slide and video shows starting from 10.00 am, giving you fascinating facts about marine life.
+For groups, guided tours are available. If you would like a guided tour, please ask at the information desk when you arrive.
+And don't miss our fantastic new attraction this season: you can walk through the big tunnel made of glass, where you will be surrounded by hundreds of sharks and sea creatures swimming right above your head!`,
+    vietnameseTranscript: `Chào mừng bạn đến với Trung tâm Sinh vật biển Plymouth. Dưới đây là một số thông tin hữu ích cho chuyến tham quan của bạn.
+Trung tâm mở cửa tất cả các ngày trong năm, ngoại trừ ngày Giáng sinh và Ngày tặng quà (25 và 26 tháng 12).
+Giá vé vào cửa là 3,70 bảng Anh (£3.70) đối với người lớn và 2,00 bảng Anh (£2.00) đối với trẻ em. Có mức giá ưu đãi đặc biệt dành cho du khách trên 60 tuổi và các đoàn học sinh.
+Dành cho trẻ em, có một phiếu câu đố đặc biệt giúp chuyến tham quan thêm hào hứng và mang tính giáo dục. Ngoài ra, các em có thể xem các loài động vật được cho ăn: giờ cho ăn diễn ra mỗi giờ một lần (every hour), bắt đầu từ 9h30 sáng.
+Tại hội trường chính của chúng tôi, có các buổi trình chiếu slide và video (video shows) bắt đầu từ 10h00 sáng, cung cấp những thông tin thú vị về đời sống sinh vật biển.
+Dành cho các đoàn khách: có sẵn các tour tham quan có hướng dẫn viên. Nếu bạn muốn tham gia tour có hướng dẫn, vui lòng hỏi tại quầy thông tin (information desk) khi bạn đến nơi.
+Và đừng bỏ lỡ điểm tham quan mới tuyệt vời của chúng tôi trong mùa này: bạn có thể đi bộ xuyên qua một đường hầm lớn (big tunnel) được làm bằng kính, nơi bạn sẽ được bao quanh bởi hàng trăm chú cá mập và sinh vật biển bơi lội ngay trên đầu bạn!`,
     blanks: [
       {
         blankIndex: 1,
         label: "COST: Adults £ (1) _______, children £2.00. Special prices for over sixties and school groups.",
         promptText: "Adults £",
-        acceptableAnswers: ["4.50", "4.5", "5", "5.00", "3.50", "3.5", "4", "4.00"],
-        hint: "Nhập số tiền vé người lớn (ví dụ: 4.50)"
+        acceptableAnswers: ["3.70", "3.7", "£3.70", "3.70 pounds"],
+        hint: "Điền giá vé người lớn (ví dụ: 3.70)",
+        explanation: "Giá vé vào cửa cho người lớn là £3.70 (trong bài nghe: 'Admission prices are £3.70 for adults and £2.00 for children')."
       },
       {
         blankIndex: 2,
         label: "FOR CHILDREN: Animals are fed every (2) _______ from 9.30 am.",
         promptText: "every",
-        acceptableAnswers: ["hour", "day", "morning", "half hour"],
-        hint: "Tần suất cho ăn (ví dụ: hour)"
+        acceptableAnswers: ["hour", "hourly", "every hour"],
+        hint: "Tần suất cho ăn (ví dụ: hour / hourly)",
+        explanation: "Tần suất cho động vật ăn là mỗi tiếng một lần (trong bài nghe: 'Animals are fed every hour from 9.30 am')."
       },
       {
         blankIndex: 3,
         label: "Slide and (3) _______ shows from 10.00 am.",
         promptText: "Slide and",
-        acceptableAnswers: ["film", "video", "photo", "light"],
-        hint: "Loại hình trình chiếu (ví dụ: film hoặc video)"
+        acceptableAnswers: ["video", "videos", "video show", "video shows"],
+        hint: "Loại hình trình chiếu (ví dụ: video / videos)",
+        explanation: "Trình chiếu slide và video (trong bài nghe: 'Slide and video shows from 10.00 am')."
       },
       {
         blankIndex: 4,
         label: "GROUPS: Guided tours available – ask at the (4) _______.",
         promptText: "ask at the",
-        acceptableAnswers: ["information desk", "reception", "desk", "ticket office", "entrance"],
-        hint: "Nơi hỏi thông tin tour (ví dụ: information desk / reception)"
+        acceptableAnswers: ["information desk", "the information desk", "information", "information counter"],
+        hint: "Nơi hỏi thông tin tour (ví dụ: information desk)",
+        explanation: "Hỏi tour có hướng dẫn viên tại quầy thông tin (trong bài nghe: 'please ask at the information desk')."
       },
       {
         blankIndex: 5,
         label: "NEW ATTRACTION: Walk through the big (5) _______ made of glass.",
         promptText: "Walk through the big",
-        acceptableAnswers: ["tunnel", "tank", "tube", "aquarium"],
-        hint: "Đường hầm bằng kính (ví dụ: tunnel)"
+        acceptableAnswers: ["tunnel", "glass tunnel", "a tunnel"],
+        hint: "Đường hầm bằng kính (ví dụ: tunnel)",
+        explanation: "Đi bộ qua đường hầm lớn bằng kính (trong bài nghe: 'Walk through the big tunnel made of glass')."
       }
     ]
   },

@@ -3299,62 +3299,244 @@ function renderListeningSections() {
   const partAContainer = document.getElementById('listening-part-a-container');
   const partBContainer = document.getElementById('listening-part-b-container');
 
-  if (partAContainer) {
-    partAContainer.innerHTML = EXAM_DATA.listeningPartA.map(q => `
-      <div class="question-box" style="margin-bottom: 16px;">
-        <div class="q-header">
-          <div class="q-title">
-            <span class="q-number-badge">Nghe ${q.number}</span>
-            <div>${escapeHtml(q.question)}</div>
+  if (partAContainer && EXAM_DATA.listeningPartA) {
+    partAContainer.innerHTML = EXAM_DATA.listeningPartA.map(q => {
+      const qId = q.id || `l${q.number}`;
+      const savedAns = AppState.userAnswers[qId] || null;
+      const isCorrect = savedAns ? (savedAns === q.correctAnswer) : false;
+
+      return `
+        <div class="question-box" id="la-box-${qId}" style="margin-bottom: 22px; border-radius: var(--radius-md); border: 1px solid var(--border-color); background: var(--bg-card); padding: 18px;">
+          <div class="q-header" style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px;">
+            <div class="q-title" style="flex: 1;">
+              <span class="q-number-badge" style="background: var(--primary); color: white; padding: 4px 10px; border-radius: 16px; font-weight: 700; font-size: 0.85rem; margin-right: 8px; display: inline-block;">Nghe ${q.number}</span>
+              <span style="font-weight: 600; font-size: 1.05rem; color: var(--text-primary);">${escapeHtml(q.question)}</span>
+              ${q.vietnameseTranslation ? `<div style="font-size: 0.9rem; color: var(--text-muted); margin-top: 4px; font-style: italic;">(${escapeHtml(q.vietnameseTranslation)})</div>` : ''}
+            </div>
+            <div style="display: flex; gap: 6px; align-items: center; flex-shrink: 0;">
+              <button type="button" class="btn-opt-audio" onclick="event.stopPropagation(); speakSmart('${escapeHtml(q.question).replace(/'/g, "\\'")}', 'en-US')" title="Nghe câu hỏi tiếng Anh">🔊</button>
+              ${q.vietnameseTranslation ? `<button type="button" class="btn-opt-audio btn-opt-vi" onclick="event.stopPropagation(); speakSmart('${escapeHtml(q.vietnameseTranslation).replace(/'/g, "\\'")}', 'vi-VN')" title="Nghe câu hỏi tiếng Việt">🗣️</button>` : ''}
+            </div>
           </div>
+
+          ${q.image ? `
+            <div class="listening-img-wrapper" style="text-align: center; margin: 14px 0; background: var(--bg-card-subtle, #f8f9fa); padding: 10px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+              <img src="${q.image}" alt="Câu hỏi nghe ${q.number}" style="max-width: 100%; max-height: 280px; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 6px rgba(0,0,0,0.06);" />
+            </div>
+          ` : ''}
+
+          <div class="options-list" style="display: flex; flex-direction: column; gap: 10px; margin-top: 12px;">
+            ${q.options.map(opt => {
+              let statusClass = '';
+              if (savedAns) {
+                if (opt.key === savedAns) {
+                  statusClass = isCorrect ? 'selected correct-choice' : 'selected wrong-choice';
+                } else if (opt.key === q.correctAnswer) {
+                  statusClass = 'correct-choice';
+                }
+              }
+
+              return `
+                <div class="option-item ${statusClass}" data-key="${opt.key}" onclick="selectListeningPartA('${qId}', '${q.number}', '${opt.key}')">
+                  <div class="option-key">${opt.key}</div>
+                  <div class="option-content">
+                    <div class="option-text">${escapeHtml(opt.text)}</div>
+                    ${opt.vietnameseSub ? `<div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 2px;">${escapeHtml(opt.vietnameseSub)}</div>` : ''}
+                  </div>
+                  <div style="display: flex; gap: 6px; align-items: center; flex-shrink: 0;">
+                    <button type="button" class="btn-opt-audio" onclick="event.stopPropagation(); speakSmart('${escapeHtml(opt.text).replace(/'/g, "\\'")}', 'en-US')" title="Nghe tiếng Anh: ${opt.key}">🔊</button>
+                    ${opt.vietnameseSub ? `<button type="button" class="btn-opt-audio btn-opt-vi" onclick="event.stopPropagation(); speakSmart('${escapeHtml(opt.vietnameseSub).replace(/'/g, "\\'")}', 'vi-VN')" title="Nghe tiếng Việt: ${opt.key}">🗣️</button>` : ''}
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+
+          <div id="la-feedback-${qId}" style="${savedAns ? 'display: block;' : 'display: none;'} margin-top: 8px;">
+            ${savedAns ? `
+              <div style="margin-top: 10px; padding: 10px 14px; border-radius: var(--radius-sm); background: ${isCorrect ? 'var(--success-light, #e8f5e9)' : 'var(--danger-light, #ffebee)'}; border: 1px solid ${isCorrect ? 'var(--success)' : 'var(--danger)'};">
+                <div style="font-weight: 700; color: ${isCorrect ? 'var(--success)' : 'var(--danger)'}; margin-bottom: 4px;">
+                  ${isCorrect ? '✅ Bạn đã chọn đúng: ' + savedAns : '❌ Bạn đã chọn ' + savedAns + ' (Đáp án đúng là ' + q.correctAnswer + ')'}
+                </div>
+                <div style="font-size: 0.9rem; color: var(--text-primary); margin-top: 4px;">
+                  ${escapeHtml(q.explanation || '')}
+                </div>
+              </div>
+            ` : ''}
+          </div>
+
+          ${(q.transcript || q.explanation) ? `
+            <div style="margin-top: 12px; display: flex; flex-direction: column; gap: 8px;">
+              <button type="button" id="la-btn-trans-${qId}" class="btn-audio-action" onclick="toggleListeningTranscript('${qId}')" style="align-self: flex-start; background: var(--bg-card-subtle); border: 1px solid var(--border-color); padding: 6px 14px; border-radius: 6px; font-size: 0.88rem; cursor: pointer; color: var(--text-primary); font-weight: 500;">
+                📄 Xem Lời thoại (Transcript) & Giải thích chi tiết
+              </button>
+              <div id="la-trans-${qId}" style="display: none; background: var(--bg-card-subtle, #f8f9fa); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 14px; margin-top: 4px;">
+                <div style="font-weight: 700; color: var(--primary); margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between;">
+                  <span>🎧 Lời thoại gốc tiếng Anh:</span>
+                  <button type="button" class="btn-opt-audio" onclick="speakSmart('${escapeHtml(q.transcript || '').replace(/'/g, "\\'").replace(/\n/g, ' ')}', 'en-US')" title="Nghe toàn bộ lời thoại">🔊 Nghe tiếng Anh</button>
+                </div>
+                <pre style="white-space: pre-wrap; font-family: inherit; font-size: 0.9rem; background: var(--bg-card); padding: 10px; border-radius: 6px; border: 1px solid var(--border-color); margin-bottom: 10px; line-height: 1.5;">${escapeHtml(q.transcript || '')}</pre>
+                
+                ${q.vietnameseTranscript ? `
+                  <div style="font-weight: 700; color: #2e7d32; margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between;">
+                    <span>🇻🇳 Dịch nghĩa lời thoại:</span>
+                    <button type="button" class="btn-opt-audio btn-opt-vi" onclick="speakSmart('${escapeHtml(q.vietnameseTranscript || '').replace(/'/g, "\\'").replace(/\n/g, ' ')}', 'vi-VN')" title="Nghe đọc tiếng Việt">🗣️ Nghe tiếng Việt</button>
+                  </div>
+                  <pre style="white-space: pre-wrap; font-family: inherit; font-size: 0.9rem; background: var(--bg-card); padding: 10px; border-radius: 6px; border: 1px solid var(--border-color); margin-bottom: 10px; line-height: 1.5; color: var(--text-secondary);">${escapeHtml(q.vietnameseTranscript || '')}</pre>
+                ` : ''}
+
+                ${q.explanation ? `
+                  <div style="font-size: 0.9rem; background: #e3f2fd; border-left: 4px solid var(--primary); padding: 10px 12px; border-radius: 4px; color: #0d47a1;">
+                    <strong>💡 Giải thích chi tiết:</strong> ${escapeHtml(q.explanation)}
+                  </div>
+                ` : ''}
+              </div>
+            </div>
+          ` : ''}
         </div>
-        <div class="options-list">
-          ${q.options.map(opt => {
+      `;
+    }).join('');
+  }
+
+  if (partBContainer && EXAM_DATA.listeningPartB) {
+    const pb = EXAM_DATA.listeningPartB;
+    partBContainer.innerHTML = `
+      <div class="passage-card" style="margin-bottom: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-color); background: var(--bg-card); padding: 18px;">
+        <div class="passage-title" style="font-size: 1.25rem; font-weight: 700; color: var(--primary); margin-bottom: 6px;">
+          ${escapeHtml(pb.title)}
+        </div>
+        <p style="margin-bottom: 8px; color: var(--text-primary); font-weight: 500;">${escapeHtml(pb.intro)}</p>
+        ${pb.vietnameseTranslation ? `<p style="margin-bottom: 14px; font-size: 0.9rem; color: var(--text-muted); font-style: italic;">(${escapeHtml(pb.vietnameseTranslation)})</p>` : ''}
+        
+        ${pb.image ? `
+          <div class="listening-img-wrapper" style="text-align: center; margin: 16px 0; background: var(--bg-card-subtle, #f8f9fa); padding: 12px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+            <img src="${pb.image}" alt="${escapeHtml(pb.title)}" style="max-width: 100%; max-height: 440px; object-fit: contain; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,0.08);" />
+          </div>
+        ` : ''}
+
+        <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 16px;">
+          ${pb.blanks.map(b => {
+            const savedVal = AppState.userAnswers[`lb_${b.blankIndex}`] || '';
             return `
-              <div class="option-item" onclick="this.classList.toggle('selected')">
-                <div class="option-key">${opt.key}</div>
-                <div class="option-content">
-                  <div class="option-text">${escapeHtml(opt.text)}</div>
+              <div style="background: var(--bg-card-subtle, #f8f9fa); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+                <div style="font-weight: 600; font-size: 0.95rem; margin-bottom: 8px; color: var(--text-primary);">
+                  ${escapeHtml(b.label)}
                 </div>
-                <div style="display: flex; gap: 6px; align-items: center; flex-shrink: 0;">
-                  <button type="button" class="btn-opt-audio" onclick="event.stopPropagation(); speakSmart('${escapeHtml(opt.text).replace(/'/g, "\\'")}', 'en-US')" title="Nghe tiếng Anh: ${opt.key}">🔊</button>
-                  <button type="button" class="btn-opt-audio btn-opt-vi" onclick="event.stopPropagation(); speakOptionVi('${escapeHtml(opt.text).replace(/'/g, "\\'")}')" title="Nghe tiếng Việt: ${opt.key}">🗣️</button>
+                <div style="display: flex; gap: 8px; align-items: center; flex-wrap: wrap;">
+                  <input type="text" class="sentence-input" style="max-width: 280px; flex: 1;" placeholder="${escapeHtml(b.hint || 'Nhập từ nghe được')}" id="lblank-${b.blankIndex}" value="${escapeHtml(savedVal)}" onkeydown="if(event.key==='Enter') checkListeningBlank(${b.blankIndex})">
+                  <button type="button" class="btn-check-sentence" onclick="checkListeningBlank(${b.blankIndex})" style="padding: 8px 16px; font-weight: 600; border-radius: 6px;">Kiểm tra</button>
+                  <button type="button" class="btn-audio-action" onclick="showListeningBlankAnswer(${b.blankIndex})" style="padding: 8px 12px; font-size: 0.85rem; border-radius: 6px; background: var(--bg-card); border: 1px solid var(--border-color); cursor: pointer;" title="Xem đáp án gợi ý">💡 Gợi ý / Đáp án</button>
                 </div>
+                <div id="lfeedback-${b.blankIndex}" style="margin-top: 8px; font-size: 0.9rem; display: none;"></div>
               </div>
             `;
           }).join('')}
         </div>
-        <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 8px;">
-          📌 Gợi ý nhận diện: <em>${escapeHtml(q.suggestedAnswer)}</em> (${escapeHtml(q.note || '')})
-        </div>
-      </div>
-    `).join('');
-  }
 
-  if (partBContainer) {
-    partBContainer.innerHTML = `
-      <div class="passage-card" style="margin-bottom: 16px;">
-        <div class="passage-title">${escapeHtml(EXAM_DATA.listeningPartB.title)}</div>
-        <p style="margin-bottom: 10px;">${escapeHtml(EXAM_DATA.listeningPartB.intro)}</p>
-        <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 14px;">
-          ${EXAM_DATA.listeningPartB.blanks.map(b => `
-            <div style="background: var(--bg-card); padding: 12px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
-              <div style="font-weight: 600; margin-bottom: 6px;">${escapeHtml(b.label)}</div>
-              <div style="display: flex; gap: 8px; align-items: center;">
-                <input type="text" class="sentence-input" style="max-width: 260px;" placeholder="${escapeHtml(b.hint)}" id="lblank-${b.blankIndex}">
-                <button class="btn-check-sentence" onclick="checkListeningBlank(${b.blankIndex})">Kiểm tra</button>
+        ${(pb.transcript || pb.vietnameseTranscript) ? `
+          <div style="margin-top: 18px;">
+            <button type="button" id="lb-btn-trans" class="btn-audio-action" onclick="togglePartBTranscript()" style="background: var(--bg-card-subtle); border: 1px solid var(--border-color); padding: 8px 16px; border-radius: 6px; font-size: 0.9rem; cursor: pointer; color: var(--text-primary); font-weight: 600;">
+              📄 Xem Toàn bộ Lời thoại (Transcript) & Dịch nghĩa Part B
+            </button>
+            <div id="lb-trans-box" style="display: none; background: var(--bg-card-subtle, #f8f9fa); border: 1px solid var(--border-color); border-radius: var(--radius-sm); padding: 16px; margin-top: 10px;">
+              <div style="font-weight: 700; color: var(--primary); margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between;">
+                <span>🎧 Lời thoại tiếng Anh bài nghe Plymouth Sea Life Centre:</span>
+                <button type="button" class="btn-opt-audio" onclick="speakSmart('${escapeHtml(pb.transcript || '').replace(/'/g, "\\'").replace(/\n/g, ' ')}', 'en-US')" title="Nghe toàn bộ lời thoại Part B">🔊 Nghe tiếng Anh</button>
               </div>
-              <div id="lfeedback-${b.blankIndex}" style="margin-top: 6px; font-size: 0.88rem; display: none;"></div>
+              <pre style="white-space: pre-wrap; font-family: inherit; font-size: 0.9rem; background: var(--bg-card); padding: 12px; border-radius: 6px; border: 1px solid var(--border-color); margin-bottom: 12px; line-height: 1.5;">${escapeHtml(pb.transcript || '')}</pre>
+              
+              ${pb.vietnameseTranscript ? `
+                <div style="font-weight: 700; color: #2e7d32; margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between;">
+                  <span>🇻🇳 Dịch nghĩa tiếng Việt:</span>
+                  <button type="button" class="btn-opt-audio btn-opt-vi" onclick="speakSmart('${escapeHtml(pb.vietnameseTranscript || '').replace(/'/g, "\\'").replace(/\n/g, ' ')}', 'vi-VN')" title="Nghe đọc tiếng Việt">🗣️ Nghe tiếng Việt</button>
+                </div>
+                <pre style="white-space: pre-wrap; font-family: inherit; font-size: 0.9rem; background: var(--bg-card); padding: 12px; border-radius: 6px; border: 1px solid var(--border-color); line-height: 1.5; color: var(--text-secondary);">${escapeHtml(pb.vietnameseTranscript || '')}</pre>
+              ` : ''}
             </div>
-          `).join('')}
-        </div>
+          </div>
+        ` : ''}
       </div>
     `;
   }
 }
 
+function selectListeningPartA(qId, qNum, selectedKey) {
+  const qData = (EXAM_DATA.listeningPartA || []).find(q => (q.id === qId || q.number === Number(qNum)));
+  if (!qData) return;
+
+  AppState.userAnswers[qId] = selectedKey;
+  saveState();
+
+  const isCorrect = (selectedKey === qData.correctAnswer);
+
+  const container = document.getElementById(`la-box-${qId}`);
+  if (container) {
+    const options = container.querySelectorAll('.option-item');
+    options.forEach(opt => {
+      const key = opt.getAttribute('data-key');
+      opt.classList.remove('selected', 'correct-choice', 'wrong-choice');
+      if (key === selectedKey) {
+        opt.classList.add('selected');
+        opt.classList.add(isCorrect ? 'correct-choice' : 'wrong-choice');
+      }
+      if (!isCorrect && key === qData.correctAnswer) {
+        opt.classList.add('correct-choice');
+      }
+    });
+
+    const fbEl = document.getElementById(`la-feedback-${qId}`);
+    if (fbEl) {
+      fbEl.style.display = 'block';
+      fbEl.innerHTML = `
+        <div style="margin-top: 10px; padding: 10px 14px; border-radius: var(--radius-sm); background: ${isCorrect ? 'var(--success-light, #e8f5e9)' : 'var(--danger-light, #ffebee)'}; border: 1px solid ${isCorrect ? 'var(--success)' : 'var(--danger)'};">
+          <div style="font-weight: 700; color: ${isCorrect ? 'var(--success)' : 'var(--danger)'}; margin-bottom: 4px;">
+            ${isCorrect ? '✅ Bạn đã chọn đúng: ' + selectedKey : '❌ Bạn đã chọn ' + selectedKey + ' (Đáp án đúng là ' + qData.correctAnswer + ')'}
+          </div>
+          <div style="font-size: 0.9rem; color: var(--text-primary); margin-top: 4px;">
+            ${escapeHtml(qData.explanation || '')}
+          </div>
+        </div>
+      `;
+    }
+  }
+}
+
+function toggleListeningTranscript(qId) {
+  const box = document.getElementById(`la-trans-${qId}`);
+  const btn = document.getElementById(`la-btn-trans-${qId}`);
+  if (box) {
+    const isVisible = box.style.display !== 'none';
+    box.style.display = isVisible ? 'none' : 'block';
+    if (btn) {
+      btn.innerHTML = isVisible ? '📄 Xem Lời thoại (Transcript) & Giải thích chi tiết' : '🔼 Ẩn Lời thoại (Transcript)';
+    }
+  }
+}
+
+function togglePartBTranscript() {
+  const box = document.getElementById('lb-trans-box');
+  const btn = document.getElementById('lb-btn-trans');
+  if (box) {
+    const isVisible = box.style.display !== 'none';
+    box.style.display = isVisible ? 'none' : 'block';
+    if (btn) {
+      btn.innerHTML = isVisible ? '📄 Xem Toàn bộ Lời thoại (Transcript) & Dịch nghĩa Part B' : '🔼 Ẩn Lời thoại Part B';
+    }
+  }
+}
+
+function showListeningBlankAnswer(idx) {
+  const bData = (EXAM_DATA.listeningPartB && EXAM_DATA.listeningPartB.blanks) ? EXAM_DATA.listeningPartB.blanks.find(b => b.blankIndex === idx) : null;
+  if (!bData) return;
+  const inputEl = document.getElementById(`lblank-${idx}`);
+  if (inputEl && bData.acceptableAnswers && bData.acceptableAnswers.length > 0) {
+    inputEl.value = bData.acceptableAnswers[0];
+    checkListeningBlank(idx);
+  }
+}
+
 function checkListeningBlank(idx) {
-  const bData = EXAM_DATA.listeningPartB.blanks.find(b => b.blankIndex === idx);
+  const bData = (EXAM_DATA.listeningPartB && EXAM_DATA.listeningPartB.blanks) ? EXAM_DATA.listeningPartB.blanks.find(b => b.blankIndex === idx) : null;
   if (!bData) return;
 
   const inputEl = document.getElementById(`lblank-${idx}`);
@@ -3366,14 +3548,32 @@ function checkListeningBlank(idx) {
     return;
   }
 
-  const isCorrect = bData.acceptableAnswers.some(ans => ans.toLowerCase() === userVal);
-  fbEl.style.display = 'block';
-  if (isCorrect) {
-    fbEl.innerHTML = `<span style="color: var(--success); font-weight: 600;">✅ Đúng rồi! (${escapeHtml(bData.acceptableAnswers.join(' / '))})</span>`;
-    inputEl.className = 'sentence-input correct';
-  } else {
-    fbEl.innerHTML = `<span style="color: var(--danger); font-weight: 600;">❌ Chưa đúng. Đáp án gợi ý: <em>${escapeHtml(bData.acceptableAnswers.join(' / '))}</em></span>`;
-    inputEl.className = 'sentence-input incorrect';
+  AppState.userAnswers[`lb_${idx}`] = userVal;
+  saveState();
+
+  const cleanVal = userVal.replace(/[.,/#!$%^&*;:{}=\-_`~()]/g, '').trim();
+  const isCorrect = bData.acceptableAnswers.some(ans => {
+    const cleanAns = ans.toLowerCase().replace(/[.,/#!$%^&*;:{}=\-_`~()]/g, '').trim();
+    return cleanAns === cleanVal || ans.toLowerCase() === userVal;
+  });
+
+  if (fbEl) {
+    fbEl.style.display = 'block';
+    if (isCorrect) {
+      fbEl.innerHTML = `
+        <div style="padding: 8px 12px; border-radius: var(--radius-sm); background: var(--success-light, #e8f5e9); border: 1px solid var(--success); color: var(--success); font-weight: 600;">
+          ✅ Chính xác! (${escapeHtml(bData.acceptableAnswers.join(' / '))})
+          ${bData.explanation ? `<div style="font-size: 0.85rem; font-weight: 400; color: var(--text-primary); margin-top: 4px;">${escapeHtml(bData.explanation)}</div>` : ''}
+        </div>`;
+      if (inputEl) inputEl.className = 'sentence-input correct';
+    } else {
+      fbEl.innerHTML = `
+        <div style="padding: 8px 12px; border-radius: var(--radius-sm); background: var(--danger-light, #ffebee); border: 1px solid var(--danger); color: var(--danger); font-weight: 600;">
+          ❌ Chưa đúng. Đáp án gợi ý: <em>${escapeHtml(bData.acceptableAnswers.join(' / '))}</em>
+          ${bData.explanation ? `<div style="font-size: 0.85rem; font-weight: 400; color: var(--text-primary); margin-top: 4px;">${escapeHtml(bData.explanation)}</div>` : ''}
+        </div>`;
+      if (inputEl) inputEl.className = 'sentence-input incorrect';
+    }
   }
 }
 

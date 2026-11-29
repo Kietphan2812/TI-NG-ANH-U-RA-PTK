@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tieng-anh-dau-ra-v15';
+const CACHE_NAME = 'tieng-anh-dau-ra-v16';
 const ASSETS = [
   '/',
   '/index.html',
@@ -21,7 +21,15 @@ const ASSETS = [
   '/pronunciation.js',
   '/self-intro.html',
   '/manifest.json',
-  '/icon.svg'
+  '/icon.svg',
+  '/images/listening_topic1/q1.jpg',
+  '/images/listening_topic1/q2.jpg',
+  '/images/listening_topic1/q3.jpg',
+  '/images/listening_topic1/q4.jpg',
+  '/images/listening_topic1/q5.jpg',
+  '/images/listening_topic1/q6.jpg',
+  '/images/listening_topic1/q7.jpg',
+  '/images/listening_topic1/part_b.jpg'
 ];
 
 self.addEventListener('install', function (e) {
