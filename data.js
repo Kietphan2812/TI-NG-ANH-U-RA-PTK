@@ -916,3 +916,7 @@ if (typeof window !== "undefined") {
   window.EXAM_DATA_TOPIC1 = EXAM_DATA;
 }
 
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = EXAM_DATA;
+}
+

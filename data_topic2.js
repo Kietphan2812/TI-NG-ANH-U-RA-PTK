@@ -1606,3 +1606,7 @@ var EXAM_DATA_TOPIC2 = {
 if (typeof window !== "undefined") {
   window.EXAM_DATA_TOPIC2 = EXAM_DATA_TOPIC2;
 }
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = EXAM_DATA_TOPIC2;
+}

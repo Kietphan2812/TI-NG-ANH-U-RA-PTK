@@ -1258,118 +1258,281 @@ const EXAM_DATA_TOPIC10 = {
   },
   "listeningPartA": [
     {
+      "id": "t10_l1",
       "number": 1,
       "question": "Which sport will the woman learn on holiday?",
+      "vietnameseTranslation": "Người phụ nữ sẽ học môn thể thao nào trong kỳ nghỉ?",
+      "image": "images/listening_topic10/q1.jpg",
       "options": [
-        "A: Water skiing",
-        "B: Windsurfing",
-        "C: Scuba diving"
+        {
+          "key": "A",
+          "text": "Swimming",
+          "vietnameseSub": "Bơi lội"
+        },
+        {
+          "key": "B",
+          "text": "Water skiing",
+          "vietnameseSub": "Lướt ván nước kéo bằng ca nô"
+        },
+        {
+          "key": "C",
+          "text": "Windsurfing",
+          "vietnameseSub": "Lướt ván buồm"
+        }
       ],
-      "answer": "B",
-      "note": "Phán đoán môn thể thao dưới nước người phụ nữ chọn học"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Man: So, have you decided which sport you're going to try while you're on holiday?\nWoman: Well, I already know how to swim, and my brother wanted me to try water skiing with him, but that looked too fast and a bit frightening. Then I saw a group doing windsurfing along the coast. It looked fantastic and exciting, so I've booked beginner lessons for that instead.\nMan: Sounds great!",
+      "vietnameseTranscript": "Người đàn ông: Vậy bạn đã quyết định sẽ thử môn thể thao nào trong kỳ nghỉ chưa?\nNgười phụ nữ: À, tôi đã biết bơi rồi (A), và anh trai tôi muốn tôi thử lướt ván nước kéo bằng ca nô cùng anh ấy (B), nhưng trò đó trông nhanh quá và hơi đáng sợ. Sau đó tôi nhìn thấy một nhóm người đang lướt ván buồm dọc bờ biển. Trông thật tuyệt vời và hào hứng, vì vậy tôi đã đăng ký các buổi học cơ bản cho môn ván buồm (C) rồi.\nNgười đàn ông: Nghe tuyệt đấy!",
+      "explanation": "Đáp án đúng là C (lướt ván buồm - windsurfing). Người phụ nữ đã biết bơi (A), thấy lướt ván kéo ca-nô quá nhanh và đáng sợ (B), nên quyết định đăng ký học lướt ván buồm (C)."
     },
     {
+      "id": "t10_l2",
       "number": 2,
       "question": "What does the girl's penfriend look like now?",
+      "vietnameseTranslation": "Người bạn qua thư của cô gái trông như thế nào vào lúc này?",
+      "image": "images/listening_topic10/q2.jpg",
       "options": [
-        "A: Long curly hair",
-        "B: Short straight hair with glasses",
-        "C: Medium straight hair without glasses"
+        {
+          "key": "A",
+          "text": "Long straight dark hair",
+          "vietnameseSub": "Tóc đen thẳng dài"
+        },
+        {
+          "key": "B",
+          "text": "Short dark curly hair",
+          "vietnameseSub": "Tóc đen xoăn ngắn"
+        },
+        {
+          "key": "C",
+          "text": "Long dark wavy/curly hair",
+          "vietnameseSub": "Tóc đen xoăn dài"
+        }
       ],
-      "answer": "B",
-      "note": "Phán đoán đặc điểm ngoại hình của người bạn qua thư"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Boy: Have you got a recent photo of your penfriend?\nGirl: Yes, look! In the old photo she had long straight dark hair down to her shoulders. But recently she had it cut really short and had it curled into tight curls. Her mother thought she should keep it long, but she prefers it short like this.\nBoy: Oh, she looks completely different, but it suits her!",
+      "vietnameseTranscript": "Chàng trai: Cậu có bức ảnh chụp gần đây của người bạn qua thư không?\nCô gái: Có chứ, nhìn này! Trong ảnh cũ, bạn ấy để tóc đen thẳng dài ngang vai (A). Nhưng gần đây bạn ấy đã cắt thật ngắn và uốn xoăn bồng bềnh (B). Mẹ bạn ấy nghĩ bạn ấy nên để tóc dài xoăn (C), nhưng bạn ấy thích để tóc ngắn như thế này hơn.\nChàng trai: Ồ, trông bạn ấy khác hẳn, nhưng rất hợp với bạn ấy!",
+      "explanation": "Đáp án đúng là B (tóc đen xoăn ngắn - short dark curly hair). Trước đây bạn ấy để tóc dài thẳng (A), gần đây đã cắt ngắn và uốn xoăn (B)."
     },
     {
+      "id": "t10_l3",
       "number": 3,
       "question": "Which animals did the children see?",
+      "vietnameseTranslation": "Các em nhỏ đã nhìn thấy những con vật nào?",
+      "image": "images/listening_topic10/q3.jpg",
       "options": [
-        "A: Playful monkeys",
-        "B: Large elephants",
-        "C: Swimming dolphins"
+        {
+          "key": "A",
+          "text": "Parrot, monkey and tiger",
+          "vietnameseSub": "Vẹt, khỉ và hổ"
+        },
+        {
+          "key": "B",
+          "text": "Lion, tiger and horse",
+          "vietnameseSub": "Sư tử, hổ và ngựa"
+        },
+        {
+          "key": "C",
+          "text": "Parrot, monkey and horse",
+          "vietnameseSub": "Vẹt, khỉ và ngựa"
+        }
       ],
-      "answer": "C",
-      "note": "Phán đoán loài động vật các em nhỏ nhìn thấy"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Woman: Did the children enjoy their day out at the wildlife park?\nMan: Yes, they loved it! They really wanted to see the big wild cats like the lions and tigers, but that area was closed for maintenance. However, they spent ages watching the colourful parrots and the funny monkeys swinging in the trees. And on the way back, they got to feed the horses in the meadow.\nWoman: Oh, what a lovely day for them!",
+      "vietnameseTranscript": "Người phụ nữ: Bọn trẻ có thích buổi đi chơi ở công viên động vật hoang dã không?\nNgười đàn ông: Có, chúng thích lắm! Bọn trẻ rất muốn xem các loài mèo lớn như sư tử và hổ, nhưng khu vực đó bị đóng cửa để bảo trì (không có hổ/sư tử). Dù vậy, chúng đã dành rất nhiều thời gian ngắm những chú vẹt sặc sỡ và những chú khỉ ngộ nghĩnh chuyền cành. Và trên đường về, chúng còn được cho những chú ngựa ăn trên đồng cỏ nữa.\nNgười phụ nữ: Ôi, một ngày thật tuyệt vời đối với bọn trẻ!",
+      "explanation": "Đáp án đúng là C (vẹt, khỉ và ngựa - parrot, monkey, horse). Khu vực nuôi sư tử và hổ bị đóng cửa (loại A và B), các em nhỏ đã thấy vẹt, khỉ và ngựa (C)."
     },
     {
+      "id": "t10_l4",
       "number": 4,
       "question": "Which TV programme is on first?",
+      "vietnameseTranslation": "Chương trình truyền hình nào được phát sóng trước tiên?",
+      "image": "images/listening_topic10/q4.jpg",
       "options": [
-        "A: Wildlife documentary",
-        "B: Music talent show",
-        "C: Live football match"
+        {
+          "key": "A",
+          "text": "Live tennis match",
+          "vietnameseSub": "Trận đấu quần vợt trực tiếp"
+        },
+        {
+          "key": "B",
+          "text": "Singer Jane Shelley in concert",
+          "vietnameseSub": "Đêm nhạc ca sĩ Jane Shelley"
+        },
+        {
+          "key": "C",
+          "text": "Late night film",
+          "vietnameseSub": "Bộ phim đêm muộn"
+        }
       ],
-      "answer": "A",
-      "note": "Phán đoán chương trình truyền hình phát sóng trước tiên"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Announcer: Here is this evening's television schedule on Channel 4. First tonight at seven o'clock, we bring you live coverage of the famous singer Jane Shelley in concert from the Royal Albert Hall. That will be followed at eight thirty by highlights from today's Wimbledon tennis championship. And finally, our late night film begins at ten fifteen.",
+      "vietnameseTranscript": "Phát thanh viên: Sau đây là lịch phát sóng truyền hình tối nay trên Kênh 4. Mở đầu chương trình tối nay vào lúc 7 giờ, chúng tôi sẽ truyền hình trực tiếp buổi hòa nhạc của nữ ca sĩ nổi tiếng Jane Shelley từ Hội trường Royal Albert (B). Tiếp theo sau đó vào lúc 8 giờ 30 là những diễn biến chính của giải vô địch quần vợt Wimbledon hôm nay (A). Và cuối cùng, bộ phim đêm muộn của chúng tôi sẽ bắt đầu lúc 10 giờ 15 (C).",
+      "explanation": "Đáp án đúng là B (đêm nhạc ca sĩ Jane Shelley). Chương trình ca nhạc phát lúc 7h00 (B), tiếp theo là quần vợt lúc 8h30 (A) và phim ảnh lúc 10h15 (C)."
     },
     {
+      "id": "t10_l5",
       "number": 5,
       "question": "What does the boy decide to buy for his grandmother?",
+      "vietnameseTranslation": "Cậu bé quyết định mua gì cho bà của mình?",
+      "image": "images/listening_topic10/q5.jpg",
       "options": [
-        "A: Warm woollen scarf",
-        "B: Indoor potted plant",
-        "C: Box of chocolates"
+        {
+          "key": "A",
+          "text": "A wooden jewellery box",
+          "vietnameseSub": "Hộp đựng trang sức bằng gỗ"
+        },
+        {
+          "key": "B",
+          "text": "A pair of earrings",
+          "vietnameseSub": "Đôi bông tai"
+        },
+        {
+          "key": "C",
+          "text": "A silver necklace",
+          "vietnameseSub": "Dây chuyền bạc"
+        }
       ],
-      "answer": "B",
-      "note": "Phán đoán món quà bạn nam quyết định mua cho bà"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Girl: Have you found a birthday present for your grandmother yet?\nBoy: Well, I looked at some silver necklaces and earrings, but she already has so much jewellery that my mum said she probably doesn't need any more. Then I saw this beautiful little carved wooden jewellery box to keep her rings and things in. I think she'll really love it!\nGirl: That's a lovely and thoughtful idea.",
+      "vietnameseTranscript": "Cô gái: Cậu đã tìm được quà sinh nhật cho bà chưa?\nChàng trai: À, tớ đã xem qua một số dây chuyền bạc (C) và bông tai (B), nhưng bà đã có quá nhiều đồ trang sức rồi nên mẹ tớ bảo chắc bà không cần thêm nữa đâu. Sau đó tớ nhìn thấy chiếc hộp đựng trang sức bằng gỗ chạm khắc nhỏ xinh xắn này để bà đựng nhẫn và các phụ kiện (A). Tớ nghĩ chắc chắn bà sẽ thích nó!\nCô gái: Ý tưởng thật đáng yêu và chu đáo.",
+      "explanation": "Đáp án đúng là A (hộp đựng trang sức bằng gỗ - wooden jewellery box). Cậu bé không mua trang sức vì bà đã có nhiều, mà mua chiếc hộp gỗ để bà cất trang sức."
     },
     {
+      "id": "t10_l6",
       "number": 6,
       "question": "What time is the man's appointment?",
+      "vietnameseTranslation": "Cuộc hẹn của người đàn ông là vào lúc mấy giờ?",
+      "image": "images/listening_topic10/q6.jpg",
       "options": [
-        "A: 9:15 AM",
-        "B: 9:30 AM",
-        "C: 10:00 AM"
+        {
+          "key": "A",
+          "text": "6:15 (Quarter past six)",
+          "vietnameseSub": "6 giờ 15"
+        },
+        {
+          "key": "B",
+          "text": "6:35 (Twenty-five to seven)",
+          "vietnameseSub": "6 giờ 35 (7 giờ kém 25)"
+        },
+        {
+          "key": "C",
+          "text": "7:00 (Seven o'clock)",
+          "vietnameseSub": "7 giờ đúng"
+        }
       ],
-      "answer": "B",
-      "note": "Phán đoán thời gian chính xác của cuộc hẹn khám bệnh"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Man: Hello, I have an appointment with Dr. Jenkins this evening.\nReceptionist: Yes, Mr. Smith. It was originally scheduled for six fifteen, but the doctor had an emergency so everyone is running about twenty minutes late. Your appointment will now be at six thirty-five, or twenty-five to seven. Could you take a seat in the waiting area, please?\nMan: That's fine, thank you.",
+      "vietnameseTranscript": "Người đàn ông: Xin chào, tôi có cuộc hẹn với bác sĩ Jenkins vào tối nay.\nLễ tân: Vâng, thưa ông Smith. Ban đầu lịch hẹn là lúc 6 giờ 15 (A), nhưng bác sĩ có ca cấp cứu nên các lịch hẹn bị trễ khoảng 20 phút. Cuộc hẹn của ông sẽ chuyển sang lúc 6 giờ 35 (7 giờ kém 25) (B) ạ. Xin mời ông ngồi đợi ở phòng chờ nhé?\nNgười đàn ông: Không sao, cảm ơn cô.",
+      "explanation": "Đáp án đúng là B (6:35 / 7 giờ kém 25). Lịch hẹn ban đầu là 6:15 nhưng bác sĩ bị trễ 20 phút nên cuộc hẹn diễn ra lúc 6:35 (B)."
     },
     {
+      "id": "t10_l7",
       "number": 7,
       "question": "What has the woman lost?",
+      "vietnameseTranslation": "Người phụ nữ đã làm mất đồ vật gì?",
+      "image": "images/listening_topic10/q7.jpg",
       "options": [
-        "A: Leather handbag",
-        "B: Gold wristwatch",
-        "C: Folding umbrella"
+        {
+          "key": "A",
+          "text": "Wristwatch",
+          "vietnameseSub": "Đồng hồ đeo tay"
+        },
+        {
+          "key": "B",
+          "text": "Purse",
+          "vietnameseSub": "Ví tiền nhỏ"
+        },
+        {
+          "key": "C",
+          "text": "House keys",
+          "vietnameseSub": "Chùm chìa khóa nhà"
+        }
       ],
-      "answer": "A",
-      "note": "Phán đoán đồ vật người phụ nữ bị thất lạc"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Woman: Excuse me, has anyone handed in a lost item this afternoon?\nAttendant: What did you lose, madam? Someone just brought in a set of house keys and a wristwatch.\nWoman: Oh no, it's not those. I dropped my small leather purse somewhere near the café. It has my credit cards and some cash inside.\nAttendant: Ah, let me check the safe in the back office. Yes, here it is!",
+      "vietnameseTranscript": "Người phụ nữ: Xin lỗi, chiều nay có ai nhặt được đồ thất lạc giao nộp không ạ?\nNhân viên: Bà làm mất món gì thế ạ? Vừa có người mang đến một chùm chìa khóa nhà (C) và một chiếc đồng hồ đeo tay (A).\nNgười phụ nữ: Ôi không, không phải những thứ đó. Tôi đánh rơi chiếc ví da nhỏ (B) ở gần quán cà phê. Trong đó có thẻ tín dụng và ít tiền mặt.\nNhân viên: À, để tôi kiểm tra két an toàn ở văn phòng phía sau. Vâng, nó đây rồi!",
+      "explanation": "Đáp án đúng là B (chiếc ví tiền nhỏ - purse). Người khác nhặt được chìa khóa (C) và đồng hồ (A), còn người phụ nữ bị rơi ví tiền (B)."
     }
   ],
   "listeningPartB": {
-    "title": "SINGING FOR BEGINNERS - BROWN STOKE COLLEGE (Listen and fill in the missing information)",
-    "items": [
+    "title": "SINGING FOR BEGINNERS - BROWNSTOKE COLLEGE",
+    "intro": "Listen to a talking or conversation about Singing for Beginners at Brownstoke College and fill in the missing information.",
+    "vietnameseTranslation": "Nghe đoạn băng thông tin về khóa học hát dành cho người mới bắt đầu tại Cao đẳng Brownstoke và điền thông tin còn thiếu vào 6 chỗ trống.",
+    "image": "images/listening_topic10/part_b.jpg",
+    "transcript": "Welcome to Brownstoke College. We are pleased to announce our weekend course, Singing for Beginners.\nFirst of all, the tutor is Lena Phipps, a very good former opera singer who has many years of professional experience on the international stage.\nTo ensure every student receives personal attention, the maximum number of students per course is 10.\nYou don't need any prior experience to join. All classes start with warm-up and breathing exercises that help students to relax before singing.\nDuring the course, students will learn to sing classical, modern and pop songs in a friendly atmosphere.\nThere is a very good lunch provided in the college dining hall each day, especially fresh salads which are prepared with local produce.\nThe date the next course starts is Tuesday, 24th September. We look forward to seeing you there!",
+    "vietnameseTranscript": "Chào mừng các bạn đến với trường Cao đẳng Brownstoke. Chúng tôi rất vui mừng giới thiệu khóa học cuối tuần 'Hát cho người mới bắt đầu'.\nTrước hết, giảng viên phụ trách là cô Lena Phipps, một cựu ca sĩ opera rất xuất sắc với nhiều năm kinh nghiệm biểu diễn chuyên nghiệp trên các sân khấu quốc tế.\nĐể đảm bảo mỗi học viên đều nhận được sự hướng dẫn tận tình, số lượng học viên tối đa cho mỗi khóa học là 10 người.\nBạn không cần có kinh nghiệm ca hát từ trước. Tất cả các lớp học đều bắt đầu bằng các bài tập khởi động và luyện thở giúp học viên thư giãn trước khi hát.\nTrong suốt khóa học, học viên sẽ được học hát các bài hát cổ điển, hiện đại và nhạc pop trong một bầu không khí thân thiện.\nHàng ngày, nhà trường phục vụ bữa trưa rất ngon miệng tại nhà ăn của trường, đặc biệt là các món rau xà lách tươi được chế biến từ nông sản địa phương.\nKhóa học tiếp theo sẽ khai giảng vào Thứ Ba, ngày 24 tháng 9. Rất mong được đón tiếp các bạn!",
+    "blanks": [
       {
-        "gap": 1,
-        "text": "Lena Phipps, a very good former (1)........ singer is the tutor",
-        "answer": "opera"
+        "blankIndex": 1,
+        "label": "Lena Phipps, a very good former (1) __________ singer is the tutor",
+        "promptText": "former",
+        "acceptableAnswers": [
+          "opera"
+        ],
+        "hint": "Nhạc kịch opera (opera)",
+        "explanation": "Trong bài nói: 'Lena Phipps, a very good former opera singer...' (cựu ca sĩ opera)."
       },
       {
-        "gap": 2,
-        "text": "The maximum number of students per course is (2)........",
-        "answer": "20"
+        "blankIndex": 2,
+        "label": "The maximum number of students per course is (2) __________",
+        "promptText": "is",
+        "acceptableAnswers": [
+          "10",
+          "ten"
+        ],
+        "hint": "10 học viên (10 / ten)",
+        "explanation": "Trong bài nói: '...the maximum number of students per course is 10.' (tối đa 10 học viên)."
       },
       {
-        "gap": 3,
-        "text": "All classes start with exercises that help students to (3)........",
-        "answer": "relax"
+        "blankIndex": 3,
+        "label": "All classes start with exercises that help students to (3) __________",
+        "promptText": "help students to",
+        "acceptableAnswers": [
+          "relax"
+        ],
+        "hint": "Thư giãn (relax)",
+        "explanation": "Trong bài nói: '...exercises that help students to relax before singing.' (bài tập giúp học viên thư giãn)."
       },
       {
-        "gap": 4,
-        "text": "Students learn to sing (4)........, modern and pop songs",
-        "answer": "traditional"
+        "blankIndex": 4,
+        "label": "Students learn to sing (4) __________, modern and pop songs",
+        "promptText": "learn to sing",
+        "acceptableAnswers": [
+          "classical"
+        ],
+        "hint": "Nhạc cổ điển (classical)",
+        "explanation": "Trong bài nói: '...students will learn to sing classical, modern and pop songs...' (hát nhạc cổ điển, hiện đại và nhạc pop)."
       },
       {
-        "gap": 5,
-        "text": "There's a very good lunch, especially (5)........",
-        "answer": "pasta"
+        "blankIndex": 5,
+        "label": "There's a very good lunch, especially (5) __________",
+        "promptText": "especially",
+        "acceptableAnswers": [
+          "salads",
+          "salad"
+        ],
+        "hint": "Rau xà lách (salads / salad)",
+        "explanation": "Trong bài nói: '...especially fresh salads which are prepared with local produce.' (đặc biệt là các món xà lách tươi)."
       },
       {
-        "gap": 6,
-        "text": "Date the next course starts: (6)........, 24th September",
-        "answer": "Friday"
+        "blankIndex": 6,
+        "label": "Date the next course starts: (6) __________, 24th September",
+        "promptText": "starts:",
+        "acceptableAnswers": [
+          "Tuesday",
+          "tuesday"
+        ],
+        "hint": "Thứ Ba (Tuesday)",
+        "explanation": "Trong bài nói: 'The date the next course starts is Tuesday, 24th September.' (Thứ Ba, ngày 24 tháng 9)."
       }
-    ],
-    "note": "Lưu ý: Các câu hỏi điền từ vào chỗ trống dựa trên chương trình khóa học hát cho người mới bắt đầu tại trường Cao đẳng Brown stoke."
+    ]
   }
 };
 
