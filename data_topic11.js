@@ -1247,118 +1247,286 @@ const EXAM_DATA_TOPIC11 = {
   },
   "listeningPartA": [
     {
+      "id": "t11_l1",
       "number": 1,
       "question": "What is the weather forecast for tomorrow?",
+      "vietnameseTranslation": "Dự báo thời tiết cho ngày mai là như thế nào?",
+      "image": "images/listening_topic11/q1.jpg",
       "options": [
-        "A: Heavy rain with thunderstorm",
-        "B: Sunny and warm",
-        "C: Windy and cloudy"
+        {
+          "key": "A",
+          "text": "Snowy park with snowman",
+          "vietnameseSub": "Công viên phủ tuyết có người tuyết"
+        },
+        {
+          "key": "B",
+          "text": "Sunny park with bright sun",
+          "vietnameseSub": "Công viên có nắng chói chang"
+        },
+        {
+          "key": "C",
+          "text": "Rainy park with puddles and dark clouds",
+          "vietnameseSub": "Công viên mưa gió nhiều mây đen và vũng nước"
+        }
       ],
-      "answer": "B",
-      "note": "Phán đoán dự báo thời tiết ngày mai"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Woman: And now for tomorrow's weather. The day will start showery and windy. Those winds should disappear by late morning, but the wet weather will continue until well into the evening. Although we might see some bright sunny periods between the showers early on, by midday it will be cloudy, with temperatures of no more than ten or twelve degrees centigrade.",
+      "vietnameseTranscript": "Người phụ nữ: Và sau đây là dự báo thời tiết ngày mai. Ngày mới sẽ bắt đầu với mưa rào và gió giật. Gió sẽ tan dần vào cuối buổi sáng, nhưng thời tiết ẩm ướt và mưa sẽ kéo dài cho đến tận chiều tối. Mặc dù đầu ngày có thể có một vài khoảng hửng nắng xen kẽ các cơn mưa rào, nhưng đến trưa trời sẽ nhiều mây, với nhiệt độ không quá 10 đến 12 độ C.",
+      "explanation": "Đáp án đúng là C (mưa gió - wet weather / rain). Dự báo cho biết mưa sẽ kéo dài đến tận chiều tối (C). Trời không có tuyết (A) và nắng chỉ xuất hiện chốc lát đầu ngày chứ không phải trời nắng cả ngày (B)."
     },
     {
+      "id": "t11_l2",
       "number": 2,
       "question": "What will they buy at the supermarket?",
+      "vietnameseTranslation": "Họ sẽ mua món gì ở siêu thị?",
+      "image": "images/listening_topic11/q2.jpg",
       "options": [
-        "A: Fresh fruits and vegetables",
-        "B: Bread and cheese",
-        "C: Meat and fish"
+        {
+          "key": "A",
+          "text": "A packet of biscuits",
+          "vietnameseSub": "Một gói bánh quy tròn"
+        },
+        {
+          "key": "B",
+          "text": "A whole round cake",
+          "vietnameseSub": "Một chiếc bánh ngọt nguyên ổ"
+        },
+        {
+          "key": "C",
+          "text": "A tub of ice cream",
+          "vietnameseSub": "Một hộp kem lớn"
+        }
       ],
-      "answer": "A",
-      "note": "Phán đoán thực phẩm quyết định mua"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Woman: Look, Kate, there are some of those biscuits you like!\nGirl: Oh, yes. Mmm... they're a bit expensive, though, Mum. Why don't we have this cake instead? Remember we've got guests coming tomorrow.\nWoman: Oh, I haven't forgotten. I've already made a cake, and I've bought lots of ice cream for the children.\nGirl: Well, I suppose the biscuits would be nice with ice cream. Let's see... oh, good. I've got enough money in my purse.",
+      "vietnameseTranscript": "Người phụ nữ: Nhìn kìa Kate, có loại bánh quy mà con thích ăn này!\nCô bé: Ôi, đúng rồi. Nhưng mà mẹ ơi, chúng hơi đắt một chút. Hay là mình mua ổ bánh ngọt này đi? Mẹ nhớ là ngày mai nhà mình có khách đến chơi mà.\nNgười phụ nữ: Ồ, mẹ đâu có quên. Mẹ đã tự làm một chiếc bánh ngọt rồi (B), và mẹ cũng đã mua rất nhiều kem cho lũ trẻ rồi (C).\nCô bé: À, vậy thì con nghĩ ăn bánh quy kèm với kem sẽ rất ngon đấy. Để con xem nào... ôi tốt quá, con có đủ tiền trong ví rồi.",
+      "explanation": "Đáp án đúng là A (gói bánh quy - biscuits). Mẹ đã tự nướng bánh ngọt (B) và đã mua sẵn nhiều kem (C), vì vậy hai mẹ con quyết định mua thêm gói bánh quy (A) để ăn kèm với kem."
     },
     {
+      "id": "t11_l3",
       "number": 3,
       "question": "Which T-shirt does the woman buy?",
+      "vietnameseTranslation": "Người phụ nữ chọn mua chiếc áo thun nào?",
+      "image": "images/listening_topic11/q3.jpg",
       "options": [
-        "A: Striped T-shirt with V-neck",
-        "B: Plain white T-shirt",
-        "C: Patterned shirt with collar"
+        {
+          "key": "A",
+          "text": "Dark short-sleeved round-neck T-shirt",
+          "vietnameseSub": "Áo thun màu sẫm tay ngắn cổ tròn"
+        },
+        {
+          "key": "B",
+          "text": "Dark short-sleeved V-neck T-shirt",
+          "vietnameseSub": "Áo thun màu sẫm tay ngắn cổ tim (chữ V)"
+        },
+        {
+          "key": "C",
+          "text": "Light long-sleeved round-neck T-shirt",
+          "vietnameseSub": "Áo thun màu sáng tay dài cổ tròn"
+        }
       ],
-      "answer": "A",
-      "note": "Phán đoán kiểu áo thun người phụ nữ chọn mua"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Woman: I'd like to buy a black T-shirt, please. Large size.\nMan: I'm afraid the white ones have long sleeves, but we've got short sleeves in the darker colours. Do you want a V-neck or round neck?\nWoman: It must be round neck. Let me think... umm, OK, I'll take one of the short-sleeved ones – the darker coloured one.\nMan: Certainly, madam.",
+      "vietnameseTranscript": "Người phụ nữ: Cho tôi mua một chiếc áo thun màu đen cỡ lớn (L).\nNgười bán hàng: Rất tiếc là loại áo màu trắng thì lại là tay dài (C), nhưng chúng tôi có áo tay ngắn ở các màu tối hơn. Chị muốn chọn cổ chữ V (B) hay cổ tròn (A) ạ?\nNgười phụ nữ: Nhất định phải là cổ tròn. Để tôi nghĩ xem... được rồi, tôi sẽ lấy chiếc tay ngắn màu sẫm cổ tròn này.\nNgười bán hàng: Vâng, thưa chị.",
+      "explanation": "Đáp án đúng là A (áo tay ngắn màu sẫm cổ tròn). Người phụ nữ yêu cầu áo cổ tròn (loại B cổ chữ V) và áo tay ngắn màu sẫm (loại C áo màu sáng tay dài)."
     },
     {
+      "id": "t11_l4",
       "number": 4,
       "question": "What will the girl take with her on holiday?",
+      "vietnameseTranslation": "Cô gái sẽ mang theo loại hành lý nào trong kỳ nghỉ?",
+      "image": "images/listening_topic11/q4.jpg",
       "options": [
-        "A: Digital camera",
-        "B: Heavy jacket",
-        "C: Swimming goggles"
+        {
+          "key": "A",
+          "text": "Suitcase on wheels",
+          "vietnameseSub": "Vali kéo có bánh xe"
+        },
+        {
+          "key": "B",
+          "text": "Rucksack / Backpack",
+          "vietnameseSub": "Balo đeo lưng / ba lô du lịch"
+        },
+        {
+          "key": "C",
+          "text": "Large canvas sports bag",
+          "vietnameseSub": "Túi vải thể thao cỡ lớn"
+        }
       ],
-      "answer": "A",
-      "note": "Phán đoán đồ vật bạn nữ mang theo trong kỳ nghỉ"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Man: Have you packed for your holiday?\nWoman: No, I need to go shopping before I can do that. Last holiday, my suitcase got ripped, so I need a new one this time. But suitcases are so heavy to carry.\nMan: I always take a big canvas bag, so it doesn't matter if it gets torn.\nWoman: Yes, I thought about one of those, but you need something stronger when it's going on a plane. I think I'll get a rucksack – you can carry more that way.",
+      "vietnameseTranscript": "Người đàn ông: Cậu đã thu xếp hành lý cho kỳ nghỉ chưa?\nCô gái: Chưa, tớ phải đi mua sắm trước đã. Kỳ nghỉ trước chiếc vali của tớ bị rách, nên lần này tớ cần cái mới. Nhưng vali thì nặng nề và cồng kềnh khi mang vác quá (loại A).\nNgười đàn ông: Tớ thì luôn dùng túi vải lớn, chẳng lo bị rách (loại C).\nCô gái: Ừ, tớ cũng từng nghĩ đến túi vải, nhưng khi đi máy bay thì cần thứ gì đó chắc chắn hơn. Tớ nghĩ tớ sẽ mua một chiếc ba lô du lịch (rucksack) – đeo ba lô sẽ mang được nhiều đồ hơn.",
+      "explanation": "Đáp án đúng là B (ba lô du lịch - rucksack). Vali (A) quá nặng, túi vải (C) không đủ chắc chắn khi đi máy bay, nên cô gái quyết định chọn ba lô (B)."
     },
     {
+      "id": "t11_l5",
       "number": 5,
       "question": "Which exercise is the teacher describing?",
+      "vietnameseTranslation": "Giáo viên đang mô tả động tác thể dục nào?",
+      "image": "images/listening_topic11/q5.jpg",
       "options": [
-        "A: Stretching arms upward",
-        "B: Touching toes bending down",
-        "C: Jogging on the spot"
+        {
+          "key": "A",
+          "text": "Back against wall, knees bent, arms straight out in front",
+          "vietnameseSub": "Lưng tựa tường, gối gập vuông góc, hai tay duỗi thẳng về phía trước"
+        },
+        {
+          "key": "B",
+          "text": "Back against wall, knees bent, arms stretched straight up wall",
+          "vietnameseSub": "Lưng tựa tường, hai tay giơ thẳng lên trên dọc theo tường"
+        },
+        {
+          "key": "C",
+          "text": "Standing straight, one leg raised horizontally",
+          "vietnameseSub": "Đứng thẳng người, một chân nâng ngang về phía trước"
+        }
       ],
-      "answer": "B",
-      "note": "Phán đoán động tác thể dục giáo viên đang miêu tả"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Teacher: OK everybody. This next exercise is a bit difficult, but it's really good for your legs. All you do is stand with your back against the wall, then bend your knees as if you are sitting down, keeping your back straight. Hold your arms out straight in front of you at shoulder height. Hold that position for a few seconds... now, back up.",
+      "vietnameseTranscript": "Giáo viên: Được rồi các em. Động tác tiếp theo này hơi khó một chút nhưng rất tốt cho đôi chân. Tất cả những gì các em cần làm là đứng tựa lưng vào tường, sau đó khuỵu đầu gối xuống như thể đang ngồi trên ghế, giữ cho lưng thẳng. Duỗi thẳng hai tay ra phía trước ngang tầm vai (A). Giữ nguyên tư thế đó trong vài giây... rồi, đứng thẳng dậy.",
+      "explanation": "Đáp án đúng là A (tựa lưng vào tường, hai tay duỗi thẳng về phía trước). Giáo viên hướng dẫn gập gối tựa lưng và giữ tay duỗi thẳng phía trước (A), không phải giơ tay lên cao (B) hay đứng nâng một chân (C)."
     },
     {
+      "id": "t11_l6",
       "number": 6,
       "question": "What time will the train to London leave?",
+      "vietnameseTranslation": "Chuyến tàu đi London sẽ khởi hành vào lúc mấy giờ?",
+      "image": "images/listening_topic11/q6.jpg",
       "options": [
-        "A: 04:30",
-        "B: 04:45",
-        "C: 04:50"
+        {
+          "key": "A",
+          "text": "04:30 (Half past four)",
+          "vietnameseSub": "4 giờ 30"
+        },
+        {
+          "key": "B",
+          "text": "04:45 (Quarter to five)",
+          "vietnameseSub": "4 giờ 45"
+        },
+        {
+          "key": "C",
+          "text": "04:50 (Ten to five)",
+          "vietnameseSub": "4 giờ 50"
+        }
       ],
-      "answer": "B",
-      "note": "Phán đoán giờ tàu hỏa khởi hành đi London"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Announcer: The train arriving at platform six is the 4.45 from London. The train due to arrive at platform four in approximately five minutes is the delayed 4.30 train to London. This train will now depart at 4.50 and travel non-stop. We apologise to passengers for the delay. Refreshments will not be available on this train.",
+      "vietnameseTranscript": "Phát thanh viên: Chuyến tàu đang tiến vào sân ga số 6 là chuyến 4 giờ 45 từ London đến (B). Chuyến tàu dự kiến đến sân ga số 4 trong khoảng 5 phút nữa là chuyến tàu đi London lúc 4 giờ 30 bị trễ (A). Chuyến tàu này hiện sẽ khởi hành vào lúc 4 giờ 50 (C) và chạy suốt không dừng đón khách. Chúng tôi xin lỗi quý hành khách vì sự chậm trễ này.",
+      "explanation": "Đáp án đúng là C (4:50). Chuyến tàu đi London ban đầu là 4:30 (A) nhưng bị trễ và giờ khởi hành mới được dời sang 4:50 (C). 4:45 (B) là chuyến tàu từ London đến."
     },
     {
+      "id": "t11_l7",
       "number": 7,
       "question": "Which sport will the boy do soon at the centre?",
+      "vietnameseTranslation": "Chàng trai sẽ tham gia môn thể thao nào sắp tới tại trung tâm?",
+      "image": "images/listening_topic11/q7.jpg",
       "options": [
-        "A: Windsurfing",
-        "B: Scuba diving",
-        "C: Sailing"
+        {
+          "key": "A",
+          "text": "Windsurfing",
+          "vietnameseSub": "Lướt ván buồm"
+        },
+        {
+          "key": "B",
+          "text": "Diving / Swimming in the indoor pool",
+          "vietnameseSub": "Nhảy cầu / Bơi lội trong hồ bơi trong nhà"
+        },
+        {
+          "key": "C",
+          "text": "Sailing a boat on the lake",
+          "vietnameseSub": "Chèo thuyền buồm trên hồ"
+        }
       ],
-      "answer": "A",
-      "note": "Phán đoán môn thể thao dưới nước bạn nam sẽ tập luyện"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Boy: Have you been to the new water sports centre yet?\nGirl: Oh yes, it's brilliant. There are two indoor pools, one for underwater diving and one for swimming, and you can also have sailing lessons on the lake.\nBoy: That's what I'm doing there next weekend, actually. I was hoping to take waterskiing lessons, but the leaflet says they're not starting those until next year.",
+      "vietnameseTranscript": "Chàng trai: Cậu đã đến trung tâm thể thao dưới nước mới mở chưa?\nCô gái: Ồ rồi, tuyệt lắm. Ở đó có hai hồ bơi trong nhà, một hồ dành cho lặn biển và một hồ để bơi lội (B), và cậu cũng có thể tham gia các khóa học chèo thuyền buồm trên hồ nữa (C).\nChàng trai: Thực ra đó chính là môn tớ sẽ tham gia vào cuối tuần tới đấy (C). Tớ từng hy vọng học lướt ván nước nhưng tờ rơi thông báo sang năm mới mở lớp.",
+      "explanation": "Đáp án đúng là C (chèo thuyền buồm - sailing). Cô gái liệt kê có hồ bơi/lặn (B) và thuyền buồm (C), chàng trai xác nhận cậu ấy sẽ đi học chèo thuyền buồm vào cuối tuần tới."
     }
   ],
   "listeningPartB": {
-    "title": "ATHLETICS CHAMPIONSHIPS IN BIRMINGHAM (Listen and fill in the missing information)",
-    "items": [
+    "title": "ATHLETICS CHAMPIONSHIPS IN BIRMINGHAM",
+    "intro": "Listen to a teacher giving information about a college trip to the International Athletics Championships in Birmingham and fill in the missing information.",
+    "vietnameseTranslation": "Nghe giáo viên thông báo về chuyến đi thực tế của trường đến Giải Vô địch Điền kinh Quốc tế tại Birmingham và điền thông tin còn thiếu vào 6 chỗ trống.",
+    "image": "images/listening_topic11/part_b.jpg",
+    "transcript": "Right everyone! Some important information about the three college trips before the end of June.\nFirstly, we're all going to Birmingham to see the International Athletics Championships. That's the only trip we've planned during March because I know that April is such a busy time for students. We're going on the 15th.\nFor those of you who haven't heard of this event before, it's the largest single sports competition in Britain, so we're really pleased that we're going. A hundred and forty different national teams will take part, which means you'll see 520 world-class sportsmen and women there, and you'll be amongst thousands of other fans. The stadium seats seventeen thousand!\nWe'll be leaving here early and we've decided to go by train this time and not hire a coach, because we got delayed in traffic jams when we went to Birmingham before. I hope everyone's pleased about that.\nNext, someone asked me what to take. Firstly, what not to take! Leave your cameras behind because taking photos is forbidden, but you must have your identity card with you as we've bought a group ticket, and you may need to show it. Mobile phones are okay, but you'll have to turn them off during the event, so it's probably better not to take them.\nIf you want to read some more about the event on the Internet, go to Birmingham's website. Then look for the word 'Birinfo' in the page index, that's spelt B-I-R-I-N-F-O. You'll find all kinds of information about the Championships there.\nAs for our trip, I don't have the final details of journey times yet, but I will by this afternoon. So, I think I'll write an information sheet with answers to all your questions on it. You'll get copies of this on Friday, so you can read through everything over the weekend.",
+    "vietnameseTranscript": "Xin mọi người chú ý! Dưới đây là một số thông tin quan trọng về 3 chuyến đi thực tế của trường trước khi kết thúc tháng Sáu.\nTrước hết, tất cả chúng ta sẽ đến thành phố Birmingham để theo dõi Giải Vô địch Điền kinh Quốc tế. Đó là chuyến đi duy nhất được lên kế hoạch trong tháng Ba vì tôi biết tháng Tư là thời gian rất bận rộn đối với các bạn sinh viên. Chúng ta sẽ khởi hành vào ngày 15 tháng 3.\nĐối với những bạn chưa từng nghe về sự kiện này trước đây, đây là cuộc thi thể thao đơn lẻ lớn nhất tại nước Anh, vì vậy chúng tôi rất vui mừng khi chúng ta có cơ hội tham gia. 140 đội tuyển quốc gia khác nhau sẽ tranh tài, điều đó có nghĩa là các bạn sẽ được tận mắt chứng kiến 520 vận động viên đẳng cấp thế giới thi đấu, và các bạn sẽ hòa mình vào hàng nghìn người hâm mộ khác. Sân vận động có sức chứa lên đến 17.000 chỗ ngồi!\nChúng ta sẽ xuất phát từ sáng sớm và lần này chúng tôi quyết định đi bằng tàu hỏa chứ không thuê xe khách, bởi vì lần trước chúng ta đã bị kẹt xe tắc đường khi đi Birmingham. Tôi hy vọng mọi người đều hài lòng với phương án này.\nTiếp theo, có bạn hỏi tôi cần mang theo những gì. Trước tiên là những thứ KHÔNG ĐƯỢC mang theo: Hãy để máy ảnh ở nhà vì sự kiện cấm chụp ảnh. Nhưng các bạn bắt buộc phải mang theo thẻ căn cước / thẻ sinh viên (thẻ nhận dạng - identity card) bên mình vì chúng ta mua vé theo đoàn và bạn có thể cần xuất trình thẻ. Điện thoại di động được phép mang theo nhưng phải tắt nguồn trong suốt sự kiện, vì vậy tốt nhất là các bạn không nên mang theo.\nNếu muốn đọc thêm thông tin về sự kiện trên Internet, các bạn hãy vào trang web của Birmingham. Sau đó tìm từ 'Birinfo' trong mục lục trang web, đánh vần là B-I-R-I-N-F-O. Các bạn sẽ tìm thấy mọi thông tin về Giải vô địch ở đó.\nCòn về lịch trình chi tiết của chuyến đi, chiều nay tôi sẽ có thông tin chính xác về giờ giấc. Tôi sẽ viết một tờ thông tin giải đáp tất cả các thắc mắc của các bạn. Các bạn sẽ nhận được bản in này vào Thứ Sáu để có thể xem kỹ vào dịp cuối tuần.",
+    "blanks": [
       {
-        "gap": 1,
-        "text": "Date of college trip: (1) 15th ______",
-        "answer": "July"
+        "blankIndex": 1,
+        "label": "Date of college trip: (1) 15th __________",
+        "promptText": "15th",
+        "acceptableAnswers": [
+          "March",
+          "march"
+        ],
+        "hint": "Tháng Ba (March)",
+        "explanation": "Trong bài nói: 'That's the only trip we've planned during March... We're going on the 15th.' (khởi hành ngày 15 tháng 3)."
       },
       {
-        "gap": 2,
-        "text": "Number of sportspeople who will compete: (2) ______",
-        "answer": "450"
+        "blankIndex": 2,
+        "label": "Number of sportspeople who will compete: (2) __________",
+        "promptText": "compete:",
+        "acceptableAnswers": [
+          "520",
+          "five hundred and twenty"
+        ],
+        "hint": "520 vận động viên (520)",
+        "explanation": "Trong bài nói: '...which means you'll see 520 world-class sportsmen and women there' (520 vận động viên thế giới)."
       },
       {
-        "gap": 3,
-        "text": "How the group will travel to Birmingham: by (3) ______",
-        "answer": "coach"
+        "blankIndex": 3,
+        "label": "How the group will travel to Birmingham: by (3) __________",
+        "promptText": "by",
+        "acceptableAnswers": [
+          "train"
+        ],
+        "hint": "Tàu hỏa (train)",
+        "explanation": "Trong bài nói: '...we've decided to go by train this time and not hire a coach' (đi bằng tàu hỏa)."
       },
       {
-        "gap": 4,
-        "text": "What group members should take on the day: (4) ______",
-        "answer": "packed lunch"
+        "blankIndex": 4,
+        "label": "What group members should take on the day: (4) __________",
+        "promptText": "on the day:",
+        "acceptableAnswers": [
+          "identity card",
+          "ID card",
+          "identity cards",
+          "id card"
+        ],
+        "hint": "Thẻ căn cước / Thẻ nhận dạng (identity card)",
+        "explanation": "Trong bài nói: '...you must have your identity card with you as we've bought a group ticket' (phải mang thẻ căn cước / thẻ cá nhân)."
       },
       {
-        "gap": 5,
-        "text": "Name of the website page: (5) ______",
-        "answer": "athletics-today"
+        "blankIndex": 5,
+        "label": "Name of the website page: (5) __________",
+        "promptText": "page:",
+        "acceptableAnswers": [
+          "Birinfo",
+          "birinfo",
+          "BIRINFO"
+        ],
+        "hint": "Birinfo (B-I-R-I-N-F-O)",
+        "explanation": "Trong bài nói: 'Then look for the word 'Birinfo' in the page index, that's spelt B-I-R-I-N-F-O.' (tên trang Birinfo)."
       },
       {
-        "gap": 6,
-        "text": "Which day other details will be available to students: (6) ______",
-        "answer": "Friday"
+        "blankIndex": 6,
+        "label": "Which day other details will be available to students: (6) __________",
+        "promptText": "students:",
+        "acceptableAnswers": [
+          "Friday",
+          "friday"
+        ],
+        "hint": "Thứ Sáu (Friday)",
+        "explanation": "Trong bài nói: 'You'll get copies of this on Friday, so you can read through everything over the weekend.' (Thứ Sáu phát tài liệu)."
       }
-    ],
-    "note": "Lưu ý: Các câu hỏi điền từ vào chỗ trống dựa trên bài giới thiệu chuyến tham quan sự kiện điền kinh tại Birmingham."
+    ]
   }
 };
 
