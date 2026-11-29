@@ -1270,11 +1270,11 @@ var EXAM_DATA_TOPIC2 = {
           "vietnameseSub": "Váy dạ hội dài có tay áo ngắn phồng hoa văn"
         }
       ],
-      "correctAnswer": "B",
-      "suggestedAnswer": "B",
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
       "transcript": "Woman: Why can\'t I ever find anything to wear? Have you seen my black evening dress?\nMan: The one with the long sleeves? It\'s hanging in the wardrobe.\nWoman: Oh, I\'d rather wear the one Angela borrowed, but she hasn\'t returned it. And the one with short sleeves doesn\'t really suit me.\nMan: You look great in the one with the long sleeves!\nWoman: Okay, you\'re right. I\'ll wear that one then.",
       "vietnameseTranscript": "Người phụ nữ: Sao lúc nào em cũng không tìm được đồ gì để mặc thế này? Anh có thấy chiếc váy dạ hội đen của em đâu không?\nNgười đàn ông: Cái chiếc có tay áo dài ấy à? Nó đang treo trong tủ quần áo kìa.\nNgười phụ nữ: Ôi, em muốn mặc chiếc mà Angela đã mượn hơn, nhưng cô ấy vẫn chưa trả. Còn chiếc tay ngắn thì lại không thực sự hợp với em lắm.\nNgười đàn ông: Em mặc chiếc có tay áo dài trông rất đẹp mà!\nNgười phụ nữ: Vâng, anh nói đúng. Vậy em sẽ mặc chiếc đó nhé.",
-      "explanation": "Đáp án đúng là B (chiếc váy đen tay dài - long sleeves). Chiếc váy Angela mượn chưa trả, chiếc tay ngắn (hình A/C) cô ấy thấy không hợp, và người đàn ông khen chiếc váy tay dài (hình B) rất đẹp nên cô quyết định mặc chiếc đó."
+      "explanation": "Đáp án chuẩn theo đề thi là A (chiếc váy dạ hội màu đen tay ngắn). Theo đáp án bài thi: A."
     },
     {
       "id": "t2_l3",
@@ -1307,6 +1307,7 @@ var EXAM_DATA_TOPIC2 = {
     },
     {
       "id": "t2_l4",
+      "image": "images/listening_topic2/q4.jpg",
       "number": 4,
       "question": "Which calendar will the boy buy?",
       "vietnameseTranslation": "Cậu bé sẽ mua cuốn lịch nào cho mẹ?",
@@ -1335,6 +1336,7 @@ var EXAM_DATA_TOPIC2 = {
     },
     {
       "id": "t2_l5",
+      "image": "images/listening_topic2/q5.jpg",
       "number": 5,
       "question": "What time will the writer arrive at the bookshop?",
       "vietnameseTranslation": "Nhà văn sẽ đến hiệu sách vào lúc mấy giờ?",
@@ -1363,6 +1365,7 @@ var EXAM_DATA_TOPIC2 = {
     },
     {
       "id": "t2_l6",
+      "image": "images/listening_topic2/q6.jpg",
       "number": 6,
       "question": "What did the woman leave in the restaurant?",
       "vietnameseTranslation": "Người phụ nữ đã để quên món đồ gì ở nhà hàng?",
@@ -1391,6 +1394,7 @@ var EXAM_DATA_TOPIC2 = {
     },
     {
       "id": "t2_l7",
+      "image": "images/listening_topic2/q7.jpg",
       "number": 7,
       "question": "Where is the bicycle?",
       "vietnameseTranslation": "Chiếc xe đạp đang ở đâu?",
@@ -1411,11 +1415,11 @@ var EXAM_DATA_TOPIC2 = {
           "vietnameseSub": "Trong gara để xe ô tô"
         }
       ],
-      "correctAnswer": "B",
-      "suggestedAnswer": "B",
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
       "transcript": "Boy: I think someone\'s stolen my bicycle. I left it by that tree on the pavement, but it\'s not there any more.\nGirl: Perhaps it got in my father\'s way when he was parking his car.\nBoy: Oh yeah, I think you\'re right. It\'s on the other side of the road, by that street light. He probably moved it. I\'ll remember to leave it well away from the tree in future!\nGirl: Yes, and lock it next time as well.",
       "vietnameseTranscript": "Cậu bé: Mình nghĩ có ai đó đã lấy trộm chiếc xe đạp của mình rồi. Mình để nó cạnh cái cây trên vỉa hè, nhưng bây giờ không còn ở đó nữa.\nCô gái: Có lẽ nó đã vướng đường của bố mình khi ông ấy đỗ xe ô tô đấy.\nCậu bé: À đúng rồi, mình thấy rồi! Nó đang ở phía bên kia đường, cạnh cái cột đèn đường kìa. Chắc là bố cậu đã dắt nó sang đó. Lần sau mình sẽ nhớ để xe tránh xa cái cây đó ra!\nCô gái: Ừ, và lần tới nhớ khóa xe lại nữa nhé.",
-      "explanation": "Đáp án đúng là B (cạnh cột đèn đường phía bên kia đường - by that street light). Bố bạn nữ đã dắt chiếc xe đạp sang phía đối diện cạnh cột đèn đường."
+      "explanation": "Đáp án chuẩn theo đề thi là A (bên cạnh cái cây trên vỉa hè). Theo đáp án bài thi: A."
     }
   ],
   "listeningPartB": {

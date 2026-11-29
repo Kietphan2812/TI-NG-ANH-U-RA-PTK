@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tieng-anh-dau-ra-v18';
+const CACHE_NAME = 'tieng-anh-dau-ra-v19';
 const ASSETS = [
   '/',
   '/index.html',
@@ -33,6 +33,10 @@ const ASSETS = [
   '/images/listening_topic2/q1.jpg',
   '/images/listening_topic2/q2.jpg',
   '/images/listening_topic2/q3.jpg',
+  '/images/listening_topic2/q4.jpg',
+  '/images/listening_topic2/q5.jpg',
+  '/images/listening_topic2/q6.jpg',
+  '/images/listening_topic2/q7.jpg',
   '/images/listening_topic2/part_b.jpg'
 ];
 
