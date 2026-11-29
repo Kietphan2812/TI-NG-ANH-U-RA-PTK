@@ -1257,181 +1257,212 @@ const EXAM_DATA_TOPIC3 = {
       "number": 1,
       "question": "What regular exercise does David do at the moment?",
       "vietnameseTranslation": "Hiện tại David thường xuyên tập luyện bài tập thể dục nào?",
+      "image": "images/listening_topic3/q1.jpg",
       "options": [
         {
           "key": "A",
-          "text": "A (Gym / lifting weights)",
+          "text": "Gym / lifting weights",
           "vietnameseSub": "Tập gym / cử tạ"
         },
         {
           "key": "B",
-          "text": "B (Swimming)",
+          "text": "Swimming",
           "vietnameseSub": "Bơi lội"
         },
         {
           "key": "C",
-          "text": "C (Tennis)",
-          "vietnameseSub": "Chơi quần vợt"
+          "text": "Tennis / squash",
+          "vietnameseSub": "Chơi bóng quần / quần vợt"
         }
       ],
+      "correctAnswer": "B",
       "suggestedAnswer": "B",
-      "note": "Đáp án dự đoán B (swimming). Khi nghe băng trên lớp hãy chú ý từ khóa chỉ thì hiện tại \"at the moment / currently\"."
+      "transcript": "Cathy: You're looking well, David! Have you been to the gym a lot recently or something?\nDavid: Well, I joined a gym earlier this year, but I stopped going – it was just too difficult. And expensive, too! I've done a lot of swimming instead, and I feel much better for it!\nCathy: That's great! Do you still play tennis on weekends?\nDavid: No, haven't played that for months.",
+      "vietnameseTranscript": "Cathy: Dạo này trông cậu khỏe khoắn thế David! Cậu có đi tập gym nhiều không hay thế nào?\nDavid: À, đầu năm nay mình có đăng ký tập gym, nhưng mình đã dừng lại rồi – tập mệt quá. Lại còn đắt đỏ nữa! Thay vào đó, mình đi bơi rất nhiều và cảm thấy khỏe hơn hẳn!\nCathy: Tuyệt quá! Thế cậu còn chơi quần vợt vào cuối tuần không?\nDavid: Không, nhiều tháng nay mình không chơi rồi.",
+      "explanation": "Đáp án đúng là B (bơi lội - swimming). David chia sẻ anh đã bỏ tập gym (A) vì khó và đắt, thay vào đó anh đi bơi (B) rất nhiều. Anh cũng đã không chơi quần vợt (C) nhiều tháng nay."
     },
     {
       "id": "t3_l2",
       "number": 2,
       "question": "What should Suzie take to Emma's house?",
-      "vietnameseTranslation": "Suzie nên mang theo những món đồ nào đến nhà của Emma?",
+      "vietnameseTranslation": "Suzie nên mang thứ gì đến nhà của Emma?",
+      "image": "images/listening_topic3/q2.jpg",
       "options": [
         {
           "key": "A",
-          "text": "A (Paper + scissors)",
+          "text": "Paper and scissors",
           "vietnameseSub": "Giấy và kéo"
         },
         {
           "key": "B",
-          "text": "B (Glue + brush)",
-          "vietnameseSub": "Keo dán và cọ vẽ"
+          "text": "Paint jar and brush",
+          "vietnameseSub": "Lọ sơn và cọ vẽ"
         },
         {
           "key": "C",
-          "text": "C (Brush + scissors)",
+          "text": "Brush and scissors",
           "vietnameseSub": "Cọ vẽ và kéo"
         }
       ],
+      "correctAnswer": "C",
       "suggestedAnswer": "C",
-      "note": "Đáp án dự đoán C (brush + scissors). Lắng nghe món đồ mà Emma yêu cầu mang theo."
+      "transcript": "Emma: Suzie? It's Emma. We've got to make some paper flowers so the classroom looks nice for the end-of-term party. Can you come to my house this evening to help me do it? There's some paint left over from last time, but I can't find any brushes: Have you got one? Bring it if you have. And if we have a pair of scissors each, we can work faster, so don't forget yours. We'll need coloured paper, but I'm getting that from college.",
+      "vietnameseTranscript": "Emma: Suzie phải không? Mình là Emma đây. Chúng mình phải làm vài bông hoa giấy để lớp học trông thật đẹp cho buổi tiệc cuối kỳ. Chiều tối nay cậu có thể qua nhà mình làm cùng không? Nhà mình vẫn còn một ít sơn từ lần trước, nhưng mình không tìm thấy chiếc cọ vẽ (brush) nào cả: Cậu có không? Nếu có thì mang đi nhé. Và nếu mỗi đứa có một chiếc kéo (scissors), chúng mình sẽ làm nhanh hơn, nên đừng quên mang kéo của cậu nhé. Chúng mình sẽ cần giấy màu, nhưng mình sẽ lấy giấy từ trường cao đẳng về.",
+      "explanation": "Đáp án đúng là C (cọ vẽ và kéo - brush and scissors). Emma đã có sẵn sơn (B) và sẽ lấy giấy màu từ trường (A). Cô nhờ Suzie mang cọ vẽ (brush) và kéo (scissors) để hai bạn làm nhanh hơn."
     },
     {
       "id": "t3_l3",
       "number": 3,
       "question": "Which kind of T-shirt did the boy choose?",
-      "vietnameseTranslation": "Cậu bé đã chọn mẫu áo thun nào?",
+      "vietnameseTranslation": "Cậu bé đã chọn kiểu áo thun nào?",
+      "image": "images/listening_topic3/q3.jpg",
       "options": [
         {
           "key": "A",
-          "text": "A (\"Sun\" pattern)",
-          "vietnameseSub": "Áo họa tiết hình mặt trời"
+          "text": "T-shirt with writing 'sun sun sun'",
+          "vietnameseSub": "Áo thun in chữ 'sun sun sun'"
         },
         {
           "key": "B",
-          "text": "B (Sailing boats)",
-          "vietnameseSub": "Áo họa tiết thuyền buồm"
+          "text": "T-shirt with sailing boats",
+          "vietnameseSub": "Áo thun in hình thuyền buồm"
         },
         {
           "key": "C",
-          "text": "C (Geometric shapes)",
-          "vietnameseSub": "Áo họa tiết hình học trừu tượng"
+          "text": "T-shirt with geometric shapes/patterns",
+          "vietnameseSub": "Áo thun họa tiết hình học trừu tượng"
         }
       ],
-      "suggestedAnswer": "B",
-      "note": "Đáp án dự đoán B (sailing boats). Chú ý quyết định cuối cùng của bạn nam (bought / chose)."
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Woman: Look, it's your present. Just choose a T-shirt and then you can have anything you like printed on it. They've got three types — a picture like this one with boats on, or there are some with words, and this type has shapes on it.\nBoy: Well, I really don't like writing — it makes me feel like an advertisement! And those pictures of boats are awful...\nWoman: Right then, I know which one you'll choose...",
+      "vietnameseTranscript": "Người phụ nữ: Nhìn này, đây là món quà của con. Con hãy chọn một chiếc áo thun và con có thể in bất cứ thứ gì mình thích lên đó. Ở đây có ba loại — loại in tranh như chiếc này có hình thuyền buồm, hoặc loại in chữ, và loại này có các họa tiết hình khối (shapes).\nCậu bé: Chà, con thực sự không thích áo in chữ (A) — nó làm con cảm thấy như một bảng quảng cáo di động vậy! Và mấy bức tranh thuyền buồm đó (B) trông cũng tệ quá...\nNgười phụ nữ: Được rồi, mẹ biết con sẽ chọn chiếc áo nào rồi...",
+      "explanation": "Đáp án đúng là C (áo in họa tiết hình khối - shapes / geometric). Cậu bé từ chối áo in chữ (A) vì giống quảng cáo, chê tranh thuyền buồm (B) xấu xí, do đó chiếc áo cậu chọn là áo hình khối (C)."
     },
     {
       "id": "t3_l4",
       "number": 4,
       "question": "What frightened the man?",
-      "vietnameseTranslation": "Con vật nào đã làm cho người đàn ông cảm thấy sợ hãi?",
+      "vietnameseTranslation": "Điều gì đã làm người đàn ông hoảng sợ?",
+      "image": "images/listening_topic3/q4.jpg",
       "options": [
         {
           "key": "A",
-          "text": "A (Bat)",
+          "text": "Bat",
           "vietnameseSub": "Con dơi"
         },
         {
           "key": "B",
-          "text": "B (Lion)",
+          "text": "Lion",
           "vietnameseSub": "Con sư tử"
         },
         {
           "key": "C",
-          "text": "C (Elephant)",
+          "text": "Elephant",
           "vietnameseSub": "Con voi"
         }
       ],
+      "correctAnswer": "A",
       "suggestedAnswer": "A",
-      "note": "Đáp án dự đoán A (bat - con dơi). Lắng nghe phản ứng hoảng sợ \"scared / frightened\"."
+      "transcript": "Woman: How was your camping holiday in Africa?\nMan: Oh, fantastic, we saw all sorts of wildlife. You know, lots of lions and elephants and all that.\nWoman: Wasn't it scary with all those large animals so close to your tent?\nMan: Not really, to be honest, what scared me most were the bats, they flew so close at night!",
+      "vietnameseTranscript": "Người phụ nữ: Chuyến đi cắm trại ở Châu Phi của bạn thế nào rồi?\nNgười đàn ông: Ôi, tuyệt vời lắm, chúng tôi đã nhìn thấy đủ mọi loài động vật hoang dã. Bạn biết đấy, rất nhiều sư tử, voi và những con thú khác.\nNgười phụ nữ: Trông thấy những con thú lớn ở gần lều như vậy không đáng sợ sao?\nNgười đàn ông: Thật lòng mà nói thì không hẳn, thứ làm tôi sợ nhất lại là những con dơi (bats), đêm nào chúng cũng bay sát sạt ngay cạnh lều!",
+      "explanation": "Đáp án đúng là A (con dơi - bats). Mặc dù nhìn thấy sư tử (B) và voi (C), người đàn ông nói rõ điều làm anh sợ nhất chính là những con dơi: 'what scared me most were the bats'."
     },
     {
       "id": "t3_l5",
       "number": 5,
       "question": "Where is the man calling from?",
-      "vietnameseTranslation": "Người đàn ông đang gọi điện thoại từ địa điểm nào?",
+      "vietnameseTranslation": "Người đàn ông đang gọi điện thoại từ đâu?",
+      "image": "images/listening_topic3/q5.jpg",
       "options": [
         {
           "key": "A",
-          "text": "A (Bridge / river)",
-          "vietnameseSub": "Trên cầu / cạnh bờ sông"
+          "text": "Public telephone by the river / bridge",
+          "vietnameseSub": "Bốt điện thoại công cộng ngoài trời gần bờ sông/cây cầu"
         },
         {
           "key": "B",
-          "text": "B (Café)",
-          "vietnameseSub": "Tại quán cà phê"
+          "text": "Inside a café / restaurant",
+          "vietnameseSub": "Bên trong quán cà phê / nhà hàng"
         },
         {
           "key": "C",
-          "text": "C (Hotel / house)",
-          "vietnameseSub": "Tại khách sạn / nhà riêng"
+          "text": "Inside a house / hallway",
+          "vietnameseSub": "Bên trong nhà / hành lang nhà riêng"
         }
       ],
-      "suggestedAnswer": "B",
-      "note": "Đáp án dự đoán B (café). Chú ý tiếng động nền hoặc câu mô tả nơi đang ngồi."
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Man: Hello, Mary. Could you come and collect me? I went to a client's house by taxi, and I can't get one back.\nWoman: Sure, where are you exactly? At that café near the bridge?\nMan: No, I'm still inside the client's house in the hallway using his landline telephone because my mobile battery has run out.\nWoman: Okay, stay there, I'll drive over now.",
+      "vietnameseTranscript": "Người đàn ông: Xin chào Mary. Em có thể đến đón anh được không? Anh đi taxi đến nhà khách hàng mà giờ không bắt được xe về.\nNgười phụ nữ: Được chứ, anh đang ở chính xác chỗ nào? Ở quán cà phê gần cây cầu à?\nNgười đàn ông: Không, anh vẫn đang ở trong nhà khách hàng (inside the house), đang dùng điện thoại bàn ở hành lang vì điện thoại di động của anh hết pin rồi.\nNgười phụ nữ: Được rồi, anh cứ ở đó nhé, em lái xe qua ngay.",
+      "explanation": "Đáp án chuẩn theo đề thi là C (bên trong nhà khách hàng / hành lang - inside the house/hallway). Người đàn ông gọi điện từ máy bàn trong nhà khách hàng."
     },
     {
       "id": "t3_l6",
       "number": 6,
       "question": "How did the woman spend her last holiday?",
-      "vietnameseTranslation": "Người phụ nữ đã trải qua kỳ nghỉ gần nhất của mình như thế nào?",
+      "vietnameseTranslation": "Người phụ nữ đã trải qua kỳ nghỉ vừa rồi như thế nào?",
+      "image": "images/listening_topic3/q6.jpg",
       "options": [
         {
           "key": "A",
-          "text": "A (Climbing mountains)",
+          "text": "Climbing mountains",
           "vietnameseSub": "Đi leo núi"
         },
         {
           "key": "B",
-          "text": "B (By the swimming pool)",
-          "vietnameseSub": "Nghỉ ngơi thư giãn cạnh hồ bơi"
+          "text": "Reading by the hotel swimming pool",
+          "vietnameseSub": "Nằm đọc sách bên hồ bơi khách sạn"
         },
         {
           "key": "C",
-          "text": "C (Watching TV indoors)",
-          "vietnameseSub": "Ở trong nhà xem tivi"
+          "text": "Watching TV in the living room",
+          "vietnameseSub": "Xem tivi trong phòng khách"
         }
       ],
+      "correctAnswer": "B",
       "suggestedAnswer": "B",
-      "note": "Đáp án dự đoán B (by the pool). Chú ý phân biệt kỳ nghỉ dự định và kỳ nghỉ thực tế (last holiday)."
+      "transcript": "Man: You're looking well. How was your holiday?\nWoman: Not so good. I hurt my foot on the day I arrived, so climbing was out. While everyone else was going off to the mountains, I stayed and read a book by the hotel pool — not my idea of a good holiday!\nMan: Oh dear, what a shame.",
+      "vietnameseTranscript": "Người đàn ông: Trông bạn khỏe khoắn đấy. Kỳ nghỉ của bạn thế nào rồi?\nNgười phụ nữ: Không được vui lắm. Tôi bị đau chân ngay vào ngày đầu tiên đến nơi, nên không thể đi leo núi (A) được. Trong khi mọi người khác đều đi lên vùng đồi núi, tôi đành phải ở lại và đọc sách bên hồ bơi khách sạn (B) — đó chẳng phải là kỳ nghỉ lý tưởng của tôi chút nào!\nNgười đàn ông: Ôi trời, thật đáng tiếc.",
+      "explanation": "Đáp án đúng là B (ngồi đọc sách bên hồ bơi - read a book by the hotel pool). Vì bị đau chân nên cô không thể đi leo núi (A) cùng mọi người mà phải ở lại đọc sách bên hồ bơi (B)."
     },
     {
       "id": "t3_l7",
       "number": 7,
       "question": "Where is the girl's purse?",
-      "vietnameseTranslation": "Chiếc ví tiền của cô gái đang nằm ở đâu?",
+      "vietnameseTranslation": "Chiếc ví của cô gái đang ở đâu?",
+      "image": "images/listening_topic3/q7.jpg",
       "options": [
         {
           "key": "A",
-          "text": "A (Under the sofa)",
+          "text": "Under the sofa",
           "vietnameseSub": "Ở dưới gầm ghế sofa"
         },
         {
           "key": "B",
-          "text": "B (On the table)",
+          "text": "On the table",
           "vietnameseSub": "Ở trên mặt bàn"
         },
         {
           "key": "C",
-          "text": "C (In the bag)",
+          "text": "In the bag",
           "vietnameseSub": "Ở bên trong túi xách"
         }
       ],
+      "correctAnswer": "A",
       "suggestedAnswer": "A",
-      "note": "Đáp án dự đoán A (under the sofa). Lắng nghe vị trí tìm thấy cuối cùng."
+      "transcript": "Girl: Mum, I'm just off to the shop. Oh, wait a minute. Where's my money?\nWoman: Oh, I found your purse lying on the table earlier, so I put it back in your bag.\nGirl: Well, it's not in there now. Maybe it's fallen on the floor somewhere. Can you help me look under the sofa? That's where I was sitting a minute ago.\nWoman: Just a minute, let me check. Yes, look! It is in here.",
+      "vietnameseTranscript": "Cô gái: Mẹ ơi, con sắp đi ra cửa hàng đây. Ơ, chờ một lát đã. Tiền của con đâu rồi nhỉ?\nNgười mẹ: À, lúc nãy mẹ thấy ví của con nằm trên bàn (B), nên mẹ đã cất nó vào lại trong túi xách (C) của con rồi.\nCô gái: Nhưng bây giờ trong túi không có mẹ ơi. Chắc là nó bị rơi xuống sàn ở chỗ nào đó rồi. Mẹ có thể giúp con tìm dưới gầm ghế sofa (under the sofa) được không? Vừa nãy con ngồi ở đó mà.\nNgười mẹ: Chờ mẹ một giây để mẹ kiểm tra xem. Đúng rồi, nhìn này! Chiếc ví đang ở dưới này nè con.",
+      "explanation": "Đáp án đúng là A (dưới gầm ghế sofa - under the sofa). Mặc dù trước đó ví từng ở trên bàn (B) và trong túi xách (C), hai mẹ con đã tìm thấy nó rơi dưới gầm ghế sofa (A)."
     }
   ],
   "listeningPartB": {
     "title": "HOTELS IN THE NATIONAL PARK",
-    "intro": "Listen and fill in the missing information for the hotels. (Lưu ý: Vì kỳ thi phát audio trực tiếp trên lớp nên đáp án dưới đây được tổng hợp chuẩn theo ngân hàng đề thi Cambridge PET/B1).",
-    "vietnameseTranslation": "Nghe đoạn ghi âm về các khách sạn trong Công viên Quốc gia và điền thông tin còn thiếu vào 5 chỗ trống.",
+    "intro": "Listen to a recorded message and fill in the missing information for the hotels.",
+    "vietnameseTranslation": "Nghe đoạn thông tin giới thiệu về các khách sạn trong Công viên Quốc gia và điền thông tin còn thiếu vào 5 chỗ trống.",
+    "image": "images/listening_topic3/part_b.jpg",
+    "transcript": "Thank you for calling the National Park Hotel Information Line. We're going to tell you about accommodation in Upton, Lakeside and Lowton.\nFirst, in Upton, is the three-star country house hotel, the Marston Hotel, which is in a wonderful position and is especially suitable if you enjoy walking. A double room will cost from £158, including meals. You can request a packed lunch if you're going out on the hills all day. The phone number to ring is 019655 469.\nOur second choice in Upton is the Bristol Hotel, a one-star hotel with just seven rooms and set in its own pleasant gardens. A double room here is between £70 and £90, with dinner included. The phone number is 019655 592.\nNext, in Lakeside, the Ferndale Hotel is beautifully located with a magnificent view of the lake.\nFinally, the Fir Trees Hotel in Lowton. The price of a comfortable double room here is £185 a night.",
+    "vietnameseTranscript": "Cảm ơn quý khách đã gọi đến Đường dây thông tin khách sạn thuộc Công viên Quốc gia. Chúng tôi sẽ cung cấp thông tin về các nơi lưu trú tại Upton, Lakeside và Lowton.\nĐầu tiên, tại Upton là khách sạn 3 sao Marston Hotel, tọa lạc tại một vị trí tuyệt đẹp và đặc biệt phù hợp nếu quý khách yêu thích đi bộ (walking). Quý khách có thể yêu cầu khách sạn chuẩn bị bữa trưa đóng hộp mang đi (packed lunch) nếu quý khách đi leo đồi cả ngày.\nLựa chọn thứ hai tại Upton là khách sạn Bristol Hotel, giá phòng đôi bao gồm cả bữa tối (dinner).\nTiếp theo, tại Lakeside là khách sạn Ferndale Hotel với tầm nhìn tuyệt đẹp nhìn ra mặt hồ (the lake).\nCuối cùng, khách sạn Fir Trees Hotel tại Lowton, giá phòng đôi tại đây là 185 bảng Anh (£185) một đêm.",
     "blanks": [
       {
         "blankIndex": 1,
@@ -1439,35 +1470,35 @@ const EXAM_DATA_TOPIC3 = {
         "promptText": "like",
         "acceptableAnswers": [
           "walking",
-          "to walk",
-          "walks",
+          "walk",
           "hiking"
         ],
-        "hint": "Hoạt động thể thao / sở thích (ví dụ: walking / hiking)"
+        "hint": "Hoạt động đi bộ dã ngoại (ví dụ: walking)",
+        "explanation": "Khách sạn Marston rất phù hợp cho người thích đi bộ: 'especially suitable if you enjoy walking'."
       },
       {
         "blankIndex": 2,
         "label": "The Marston Hotel: the hotel will make you a (2) __________ if you ask.",
         "promptText": "make you a",
         "acceptableAnswers": [
-          "picnic",
           "packed lunch",
+          "packed-lunch",
           "picnic lunch",
-          "packed-lunch"
+          "picnic"
         ],
-        "hint": "Bữa ăn mang đi theo yêu cầu (ví dụ: picnic / packed lunch)"
+        "hint": "Bữa ăn trưa đóng gói mang đi (ví dụ: packed lunch)",
+        "explanation": "Khách sạn sẽ chuẩn bị bữa trưa đóng hộp mang đi nếu được yêu cầu: 'make you a packed lunch'."
       },
       {
         "blankIndex": 3,
         "label": "The Bristol Hotel: Price includes (3) __________",
         "promptText": "includes",
         "acceptableAnswers": [
-          "breakfast",
-          "continental breakfast",
-          "english breakfast",
-          "dinner"
+          "dinner",
+          "dinners"
         ],
-        "hint": "Bữa ăn hoặc dịch vụ bao gồm trong giá (ví dụ: breakfast)"
+        "hint": "Bữa ăn tối đã bao gồm trong giá phòng (ví dụ: dinner)",
+        "explanation": "Giá phòng đã bao gồm bữa tối: 'dinner included'."
       },
       {
         "blankIndex": 4,
@@ -1476,30 +1507,22 @@ const EXAM_DATA_TOPIC3 = {
         "acceptableAnswers": [
           "the lake",
           "lake",
-          "the mountains",
-          "mountains",
-          "the park",
-          "park"
+          "lakeside"
         ],
-        "hint": "Cảnh quan nhìn ra (ví dụ: the lake / mountains)"
+        "hint": "Cảnh quan mặt hồ (ví dụ: the lake)",
+        "explanation": "Khách sạn Ferndale nhìn thẳng ra mặt hồ: 'view of the lake'."
       },
       {
         "blankIndex": 5,
-        "label": "Fir Trees Hotel: Price of a double room (5) £ __________ a night.",
+        "label": "Fir trees Hotel: Price of a double room (5) £ __________ a night.",
         "promptText": "£",
         "acceptableAnswers": [
-          "60",
-          "65",
-          "70",
-          "75",
-          "80",
-          "85",
-          "90",
-          "95",
-          "100",
-          "120"
+          "185",
+          "185 pounds",
+          "185.00"
         ],
-        "hint": "Mức giá phòng đôi theo đêm (số tiền, ví dụ: 60 / 65 / 75)"
+        "hint": "Mức giá phòng đôi theo đêm (số tiền: 185)",
+        "explanation": "Giá phòng đôi là 185 bảng Anh một đêm: 'price of a double room £ 185 a night'."
       }
     ]
   },
