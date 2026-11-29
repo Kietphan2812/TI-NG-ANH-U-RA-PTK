@@ -95,7 +95,7 @@
         <span>✍️</span> V. Tự luận (Writing) <span class="tab-badge">5 câu + Thư</span>
       </button>
       <button class="tab-link" onclick="switchTab('tab-listening')">
-        <span>🎧</span> IV. Luyện nghe (Listening) <span class="tab-badge" style="background:var(--primary);color:#fff;">7 câu + Điền từ</span>
+        <span>🎧</span> IV. Luyện nghe (Listening)
       </button>
       <button class="tab-link" onclick="switchTab('tab-speaking')">
         <span>🗣️</span> III. Luyện nói (Speaking)
@@ -286,7 +286,9 @@
             <span class="section-tag">Part 1 & Part 2</span>
           </div>
           <div class="listening-notice-banner">
-            ℹ️ <strong>Phần Luyện Nghe (Listening Practice):</strong> Trọn bộ câu hỏi hình ảnh chuẩn đề thi đã được cập nhật đầy đủ, kèm bản dịch song ngữ, phiên âm quốc tế, gợi ý, ô nhập đáp án tương tác và giải thích chi tiết cho từng câu!
+            ℹ️ <strong>Lưu ý:</strong> Theo tài liệu Word, phần nghe câu 1-7 và bài điền thông tin Plymouth Sea Life
+            Centre phụ thuộc vào băng audio của đề thi. Hệ thống cung cấp bảng câu hỏi mô tả hình ảnh và ô nhập dữ liệu
+            tương tác để bạn luyện tập trước kỹ năng nhận diện đề thi!
           </div>
 
           <!-- Part A -->
@@ -670,20 +672,11 @@
     }
   }
 
-  // Register Service Worker with cache busting & auto-update
+  // Register Service Worker
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function() {
-      navigator.serviceWorker.register('/sw.js?v=20261129_09').then(function(reg) {
-        reg.update();
-      }).catch(function(e) {
+      navigator.serviceWorker.register('/sw.js').catch(function(e) {
         console.warn('SW register failed:', e);
-      });
-      var refreshing = false;
-      navigator.serviceWorker.addEventListener('controllerchange', function() {
-        if (!refreshing) {
-          refreshing = true;
-          window.location.reload();
-        }
       });
     });
   }

@@ -1216,113 +1216,276 @@ const EXAM_DATA_TOPIC8 = {
   },
   "listeningPartA": [
     {
+      "id": "t8_l1",
       "number": 1,
       "question": "When will Jack's mum pick him up?",
+      "vietnameseTranslation": "Mẹ của Jack sẽ đến đón cậu ấy vào lúc mấy giờ?",
+      "image": "images/listening_topic8/q1.jpg",
       "options": [
-        "A: 4:00",
-        "B: 4:30",
-        "C: 5:00"
+        {
+          "key": "A",
+          "text": "5:30 (Half past five)",
+          "vietnameseSub": "5 giờ 30"
+        },
+        {
+          "key": "B",
+          "text": "6:00 (Six o'clock)",
+          "vietnameseSub": "6 giờ đúng"
+        },
+        {
+          "key": "C",
+          "text": "7:00 (Seven o'clock)",
+          "vietnameseSub": "7 giờ đúng"
+        }
       ],
-      "answer": "B",
-      "note": "Phán đoán thời gian đón Jack"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Jack: Mum, are you still picking me up from football practice today?\nMum: Yes, Jack. What time does it finish? Half past five, isn't it?\nJack: Well, the game finishes at 5.30, but then we have a team meeting with the coach for half an hour until six, and after that we need to shower and pack our kit, so maybe seven?\nMum: Seven is too late because I have to be at your aunt's by then. I'll arrive right when your meeting ends at six o'clock, and you can change quickly at home.\nJack: Okay, see you at six then!",
+      "vietnameseTranscript": "Jack: Mẹ ơi, hôm nay mẹ vẫn đến đón con sau buổi tập bóng đá chứ ạ?\nMẹ: Ừ Jack. Mấy giờ thì buổi tập kết thúc con nhỉ? 5 giờ rưỡi đúng không?\nJack: Dạ, trận đấu kết thúc lúc 5:30, nhưng sau đó tụi con có buổi họp đội với huấn luyện viên khoảng nửa tiếng đến 6 giờ, rồi tụi con cần tắm và thu dọn đồ đạc, nên chắc 7 giờ mẹ nhỉ?\nMẹ: 7 giờ thì muộn quá vì lúc đó mẹ phải sang nhà dì rồi. Mẹ sẽ đến ngay khi buổi họp kết thúc lúc 6 giờ đúng, rồi về nhà con thay đồ nhanh sau nhé.\nJack: Dạ vâng, hẹn gặp mẹ lúc 6 giờ ạ!",
+      "explanation": "Đáp án đúng là B (6 giờ đúng - 6:00). Trận đấu xong lúc 5:30 (A), họp đội đến 6:00, và người mẹ thống nhất sẽ đón Jack lúc 6:00 (B) chứ không đợi đến 7:00 (C)."
     },
     {
+      "id": "t8_l2",
       "number": 2,
       "question": "Which postcard will they send?",
+      "vietnameseTranslation": "Họ sẽ quyết định gửi tấm bưu thiếp nào?",
+      "image": "images/listening_topic8/q2.jpg",
       "options": [
-        "A: Postcard with beach",
-        "B: Postcard with castle",
-        "C: Postcard with mountains"
+        {
+          "key": "A",
+          "text": "Postcard with a lake, boat and cottages",
+          "vietnameseSub": "Bưu thiếp cảnh hồ nước, thuyền và làng mạc"
+        },
+        {
+          "key": "B",
+          "text": "Postcard with a mountain peak and bright sun",
+          "vietnameseSub": "Bưu thiếp đỉnh núi và ánh mặt trời rực rỡ"
+        },
+        {
+          "key": "C",
+          "text": "Postcard with a traditional cottage",
+          "vietnameseSub": "Bưu thiếp ngôi nhà mái tranh truyền thống"
+        }
       ],
-      "answer": "B",
-      "note": "Phán đoán bưu thiếp gửi đi"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Girl: Look at these postcards of the holiday, Peter. Which one shall we send to Auntie Mary?\nPeter: Well, she likes the countryside. What about this one with the lake and the sailing boat?\nGirl: It's nice, but it's very cloudy in the picture. And this one with the cottage is a bit boring. I think this one with the high mountain and the sun shining brightly through the clouds is the most dramatic.\nPeter: Yes, you're right. She'll love that one with the mountain peaks. Let's get that one.",
+      "vietnameseTranscript": "Cô gái: Nhìn những tấm bưu thiếp kỳ nghỉ này này Peter. Tụi mình nên gửi tấm nào cho dì Mary nhỉ?\nPeter: À, dì ấy thích vùng nông thôn. Tấm có cảnh hồ nước và thuyền buồm này thì sao?\nCô gái: Đẹp đấy, nhưng trong hình trời nhiều mây quá. Còn tấm chụp ngôi nhà tranh kia thì hơi đơn điệu. Em thấy tấm có ngọn núi cao với ánh mặt trời tỏa sáng rực rỡ qua những đám mây này là ấn tượng nhất.\nPeter: Ừ, em nói đúng đấy. Dì ấy chắc chắn sẽ rất thích tấm có đỉnh núi đó. Tụi mình lấy tấm này đi.",
+      "explanation": "Đáp án đúng là B (bưu thiếp có ngọn núi và mặt trời). Tấm hồ nước (A) trời quá nhiều mây, tấm ngôi nhà tranh (C) hơi đơn điệu, họ quyết định chọn tấm chụp ngọn núi cao ngập tràn ánh nắng (B)."
     },
     {
+      "id": "t8_l3",
       "number": 3,
       "question": "What do they decide to buy?",
+      "vietnameseTranslation": "Họ quyết định mua món đồ ăn ngọt nào cho buổi dã ngoại?",
+      "image": "images/listening_topic8/q3.jpg",
       "options": [
-        "A: Scarf",
-        "B: Gloves",
-        "C: Hat"
+        {
+          "key": "A",
+          "text": "A packet of biscuits",
+          "vietnameseSub": "Gói bánh quy"
+        },
+        {
+          "key": "B",
+          "text": "A round cake",
+          "vietnameseSub": "Chiếc bánh kem tròn"
+        },
+        {
+          "key": "C",
+          "text": "A tub of ice cream",
+          "vietnameseSub": "Hộp kem"
+        }
       ],
-      "answer": "C",
-      "note": "Phán đoán món đồ quyết định mua"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Boy: We need to choose something sweet for the picnic, Sarah. What about an ice cream? There's a big tub in the freezer.\nSarah: Ice cream will just melt before we even get to the park. Look, there's a delicious chocolate cake over there.\nBoy: Yes, but cutting cake in the park without plates is really messy. Why don't we get this big packet of biscuits? They're easy to share and won't make any mess.\nSarah: Great idea, let's take the biscuits then.",
+      "vietnameseTranscript": "Chàng trai: Tụi mình cần chọn món gì đó ngọt ngọt cho buổi dã ngoại, Sarah. Ăn kem nhé? Trong tủ đông có hộp kem to lắm.\nSarah: Kem sẽ tan chảy hết trước khi tụi mình tới được công viên đấy. Nhìn kìa, đằng kia có chiếc bánh sô-cô-la trông ngon tuyệt.\nChàng trai: Ừ, nhưng cắt bánh kem trong công viên mà không có đĩa thì bừa bộn và dính tay lắm. Hay tụi mình lấy gói bánh quy to này đi? Dễ chia nhau ăn mà lại sạch sẽ gọn gàng.\nSarah: Ý kiến tuyệt vời, vậy tụi mình lấy bánh quy nhé.",
+      "explanation": "Đáp án đúng là A (gói bánh quy - a packet of biscuits). Kem (C) sợ bị tan chảy, bánh kem (B) khó cắt khi ra ngoài công viên, nên hai bạn thống nhất chọn mua bánh quy (A)."
     },
     {
+      "id": "t8_l4",
       "number": 4,
       "question": "What has the girl forgotten to bring?",
+      "vietnameseTranslation": "Cô gái đã để quên món đồ gì ở nhà?",
+      "image": "images/listening_topic8/q4.jpg",
       "options": [
-        "A: Umbrella",
-        "B: Camera",
-        "C: Keys"
+        {
+          "key": "A",
+          "text": "Her mobile phone",
+          "vietnameseSub": "Điện thoại di động"
+        },
+        {
+          "key": "B",
+          "text": "Her pencil case",
+          "vietnameseSub": "Hộp bút / túi đựng bút"
+        },
+        {
+          "key": "C",
+          "text": "Her revision notes / papers",
+          "vietnameseSub": "Tài liệu / vở ghi chép ôn tập"
+        }
       ],
-      "answer": "A",
-      "note": "Phán đoán đồ vật để quên trong thời tiết xấu"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Boy: Have you got everything we need for the revision class, Emma?\nEmma: Let me check my bag. I've got all my revision sheets and notes here, and my mobile phone is in my pocket in case Mum calls. Oh no, I can't find my pencil case! I must have left all my pens and pencils on the study desk at home!\nBoy: Don't worry, you can borrow a couple of mine.\nEmma: Thanks so much!",
+      "vietnameseTranscript": "Chàng trai: Cậu đã mang đủ đồ cho buổi học ôn tập chưa, Emma?\nEmma: Để tớ kiểm tra cặp đã. Tớ có đầy đủ tài liệu ôn tập và giấy ghi chú ở đây rồi, điện thoại di động thì ở trong túi áo phòng khi mẹ gọi. Ôi không, tớ không tìm thấy hộp bút đâu cả! Chắc chắn là tớ đã để quên bút viết trên bàn học ở nhà rồi!\nChàng trai: Đừng lo, cậu có thể mượn vài cây bút của tớ mà.\nEmma: Cảm ơn cậu nhiều nhé!",
+      "explanation": "Đáp án đúng là B (hộp bút - pencil case). Giấy tài liệu (C) cô gái đã mang trong cặp, điện thoại (A) để trong túi áo, chỉ có hộp bút (B) là bị để quên ở nhà."
     },
     {
+      "id": "t8_l5",
       "number": 5,
       "question": "How does the man want his son to help him?",
+      "vietnameseTranslation": "Người cha muốn cậu con trai giúp đỡ mình việc gì?",
+      "image": "images/listening_topic8/q5.jpg",
       "options": [
-        "A: Washing the car",
-        "B: Mowing the lawn",
-        "C: Cleaning windows"
+        {
+          "key": "A",
+          "text": "Cleaning the window / wall",
+          "vietnameseSub": "Lau cửa sổ / tường nhà"
+        },
+        {
+          "key": "B",
+          "text": "Driving in the car with a ladder on top",
+          "vietnameseSub": "Chở thang bằng ô tô"
+        },
+        {
+          "key": "C",
+          "text": "Carrying a heavy ladder together",
+          "vietnameseSub": "Cùng nhau khiêng chiếc thang nặng"
+        }
       ],
-      "answer": "A",
-      "note": "Phán đoán công việc nhờ giúp đỡ"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Father: Tom, are you free for a few minutes? I could really do with a hand.\nTom: Sure, Dad. Are we washing the car now? I can get the bucket and sponge.\nFather: No, that can wait until tomorrow. And we're not taking the car out either. I need to fix the gutter above the front window, and the wooden ladder is too heavy and awkward for me to carry around to the front of the house on my own. Could you take the other end and help me carry it round?\nTom: Sure, no problem, Dad.",
+      "vietnameseTranscript": "Người cha: Tom, con có rảnh vài phút không? Bố rất cần con giúp một tay đây.\nTom: Dạ được chứ bố. Bố con mình rửa xe bây giờ ạ? Con đi lấy xô và miếng bọt biển nhé.\nNgười cha: Không, việc đó để ngày mai cũng được. Bố con mình cũng không lái xe đi đâu cả. Bố cần sửa cái máng xối phía trên cửa sổ trước nhà, mà cái thang gỗ này nặng và cồng kềnh quá bố không tự khiêng vòng ra trước nhà một mình được. Con cầm đầu bên kia và phụ bố khiêng nó qua nhé?\nTom: Dạ vâng, không có gì đâu bố.",
+      "explanation": "Đáp án đúng là C (hai bố con cùng khiêng chiếc thang - carrying a ladder together). Người cha không rửa xe (A) hay đi ô tô (B), mà nhờ con trai giúp khiêng chiếc thang gỗ nặng ra phía trước nhà (C)."
     },
     {
+      "id": "t8_l6",
       "number": 6,
       "question": "Which TV programme is on at nine o'clock tonight?",
+      "vietnameseTranslation": "Chương trình truyền hình nào sẽ được phát sóng vào lúc 9 giờ tối nay?",
+      "image": "images/listening_topic8/q6.jpg",
       "options": [
-        "A: Football match",
-        "B: Nature documentary",
-        "C: News bulletin"
+        {
+          "key": "A",
+          "text": "Football match",
+          "vietnameseSub": "Trận đấu bóng đá"
+        },
+        {
+          "key": "B",
+          "text": "Nature documentary about sharks",
+          "vietnameseSub": "Phim tài liệu thế giới tự nhiên về loài cá mập"
+        },
+        {
+          "key": "C",
+          "text": "Superhero adventure movie",
+          "vietnameseSub": "Bộ phim phiêu lưu về siêu nhân"
+        }
       ],
-      "answer": "B",
-      "note": "Phán đoán chương trình thời sự / thế giới tự nhiên"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Woman: What's on television tonight, David?\nMan: Well, at eight o'clock there's that wildlife documentary about sharks in the Pacific Ocean. Then at nine o'clock there's the superhero adventure film you wanted to see.\nWoman: Oh, what about the big football match?\nMan: That doesn't kick off until ten past ten tonight.\nWoman: Perfect, so we can watch the film at nine.",
+      "vietnameseTranscript": "Người phụ nữ: Tối nay tivi có chương trình gì thế David?\nNgười đàn ông: À, lúc 8 giờ có bộ phim tài liệu về thế giới hoang dã nói về loài cá mập ở Thái Bình Dương. Sau đó vào lúc 9 giờ đúng là bộ phim phiêu lưu siêu anh hùng mà em muốn xem đấy.\nNgười phụ nữ: Ồ, thế còn trận bóng đá lớn thì sao anh?\nNgười đàn ông: Trận đó mãi đến 10 giờ 10 tối nay mới bắt đầu cơ.\nNgười phụ nữ: Tuyệt quá, vậy tụi mình có thể xem bộ phim lúc 9 giờ.",
+      "explanation": "Đáp án đúng là C (phim siêu anh hùng - superhero movie). Phim tài liệu cá mập (B) chiếu lúc 8 giờ, trận bóng đá (A) chiếu lúc 10:10, chỉ có phim siêu anh hùng (C) là chiếu lúc 9 giờ tối."
     },
     {
+      "id": "t8_l7",
       "number": 7,
       "question": "What will the boy do first?",
+      "vietnameseTranslation": "Cậu bé sẽ làm việc gì đầu tiên?",
+      "image": "images/listening_topic8/q7.jpg",
       "options": [
-        "A: Do homework",
-        "B: Walk the dog",
-        "C: Tidy bedroom"
+        {
+          "key": "A",
+          "text": "Go to the library to study and return books",
+          "vietnameseSub": "Đến thư viện trả sách và làm bài tập"
+        },
+        {
+          "key": "B",
+          "text": "Play table tennis at the club",
+          "vietnameseSub": "Chơi bóng bàn ở câu lạc bộ"
+        },
+        {
+          "key": "C",
+          "text": "Fix the front wheel of the bicycle",
+          "vietnameseSub": "Sửa bánh trước xe đạp"
+        }
       ],
-      "answer": "A",
-      "note": "Phán đoán hành động làm trước tiên"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Girl: Hi Mark! Are you coming to play table tennis at the youth club this afternoon?\nMark: I'd love to, but I've promised to help my brother fix the front wheel on his bicycle first.\nGirl: Oh, is that going to take long?\nMark: Actually, before I do any of that, I have to go to the school library to return these three books and finish writing my history project on the computer. I'll do that right now, then fix the bike, and then join you for table tennis.\nGirl: Okay, see you later at the club!",
+      "vietnameseTranscript": "Cô gái: Chào Mark! Chiều nay cậu có đến câu lạc bộ thanh thiếu niên chơi bóng bàn không?\nMark: Tớ thích lắm, nhưng tớ đã lỡ hứa giúp em trai sửa bánh trước xe đạp trước rồi.\nCô gái: Ồ, việc đó có mất nhiều thời gian không?\nMark: Thật ra, trước khi làm bất cứ việc gì trong số đó, tớ phải đến thư viện trường để trả 3 cuốn sách này và hoàn thành bài tập lịch sử trên máy tính đã. Tớ sẽ làm việc đó ngay bây giờ, sau đó sửa xe đạp, rồi đến chơi bóng bàn với các cậu sau.\nCô gái: Được rồi, hẹn gặp cậu ở câu lạc bộ sau nhé!",
+      "explanation": "Đáp án đúng là A (đến thư viện - go to the library). Cậu bé dự định chơi bóng bàn (B) sau cùng, trước đó sửa xe đạp (C), nhưng việc đầu tiên cậu làm ngay bây giờ là đến thư viện trả sách và làm bài lịch sử (A)."
     }
   ],
   "listeningPartB": {
-    "title": "THE GOOD FOOD SHOW (Listen and fill in the missing information)",
-    "items": [
+    "title": "THE GOOD FOOD SHOW",
+    "intro": "Listen to the announcement about The Good Food Show at the Capital Exhibition Centre and fill in the missing information.",
+    "vietnameseTranslation": "Nghe đoạn thông tin giới thiệu về Triển lãm Ẩm thực The Good Food Show tại Trung tâm Triển lãm Capital và điền thông tin còn thiếu vào 5 chỗ trống.",
+    "image": "images/listening_topic8/part_b.jpg",
+    "transcript": "Announcer: Welcome to this year's Good Food Show, here at the Capital Exhibition Centre! We have a fantastic programme of events and demonstrations lined up for all our visitors.\nFirst of all, on the main stage at 11 am, celebrity baker Jane Adams will be presenting and signing copies of her brand-new book about making cakes. If you want to master delicious sponges and pastries, don't miss it!\nNext, at the fish pavilion, experienced chefs will be giving expert advice on how to choose and buy fresh fish at your local market.\nAt 1.30 pm in the demonstration kitchen, chef Marco will show you how to prepare a delicious and healthy three-course lunch using just fresh vegetables. You will be amazed at what you can create without any meat!\nFor those with a sweet tooth, head over to the pastry section at 3 pm to learn how to make a scrumptious fruit dessert in less than 15 minutes.\nFinally, take a stroll around the international food hall, where you can sample delicacies from over thirty countries. This year, the dishes and maple treats from Canada come specially recommended by our critics.\nEnjoy your visit to the Good Food Show!",
+    "vietnameseTranscript": "Người thông báo: Chào mừng quý vị đến với Triển lãm Ẩm thực The Good Food Show năm nay tại Trung tâm Triển lãm Capital! Chúng tôi đã chuẩn bị một chuỗi các sự kiện và buổi trình diễn tuyệt vời dành cho tất cả quý khách tham quan.\nTrước hết, trên sân khấu chính lúc 11 giờ sáng, chuyên gia làm bánh nổi tiếng Jane Adams sẽ giới thiệu và ký tặng cuốn sách mới nhất của cô về cách làm các loại bánh ngọt (cakes). Nếu bạn muốn làm chủ kỹ thuật làm bánh xốp và bánh nướng thơm ngon, đừng bỏ lỡ nhé!\nTiếp theo, tại gian hàng thủy hải sản, các đầu bếp giàu kinh nghiệm sẽ đưa ra lời khuyên chuyên môn về cách chọn và mua cá tươi (fresh fish) tại chợ địa phương.\nVào lúc 1 giờ 30 chiều tại khu bếp biểu diễn, đầu bếp Marco sẽ hướng dẫn cách chuẩn bị bữa trưa 3 món thơm ngon và bổ dưỡng chỉ với các loại rau củ (vegetables). Bạn sẽ bất ngờ với những món ăn tuyệt hảo không cần đến thịt!\nDành cho những ai thích đồ ngọt, hãy ghé khu bánh ngọt lúc 3 giờ chiều để học cách làm món tráng miệng trái cây hảo hạng trong vòng chưa đầy 15 phút (15 minutes).\nCuối cùng, hãy dạo quanh sảnh ẩm thực quốc tế, nơi bạn có thể thưởng thức đặc sản từ hơn 30 quốc gia. Năm nay, các món ăn đặc sắc đến từ Canada được giới phê bình ẩm thực đặc biệt khuyên dùng.\nChúc quý vị có một chuyến tham quan đầy thú vị tại The Good Food Show!",
+    "blanks": [
       {
-        "gap": 1,
-        "text": "Buy Jane Adams' new book about making ______",
-        "answer": "bread"
+        "blankIndex": 1,
+        "label": "Buy Jane Adams' new book about making (1) __________",
+        "promptText": "making",
+        "acceptableAnswers": [
+          "cakes",
+          "cake"
+        ],
+        "hint": "Các loại bánh ngọt (cakes)",
+        "explanation": "Trong bài nói: 'Jane Adams will be presenting and signing copies of her brand-new book about making cakes.' (cuốn sách mới về cách làm bánh ngọt)."
       },
       {
-        "gap": 2,
-        "text": "Get advice about buying ______",
-        "answer": "kitchen equipment"
+        "blankIndex": 2,
+        "label": "Get advice about buying (2) __________",
+        "promptText": "buying",
+        "acceptableAnswers": [
+          "fresh fish",
+          "fish"
+        ],
+        "hint": "Cá tươi (fresh fish)",
+        "explanation": "Trong bài nói: '...giving expert advice on how to choose and buy fresh fish at your local market.' (lời khuyên về cách mua cá tươi)."
       },
       {
-        "gap": 3,
-        "text": "Watch how to cook a lunch just with ______",
-        "answer": "vegetables"
+        "blankIndex": 3,
+        "label": "Watch how to cook a lunch just with (3) __________",
+        "promptText": "just with",
+        "acceptableAnswers": [
+          "vegetables",
+          "vegetable",
+          "fresh vegetables"
+        ],
+        "hint": "Rau củ (vegetables)",
+        "explanation": "Trong bài nói: '...prepare a delicious and healthy three-course lunch using just fresh vegetables.' (nấu bữa trưa chỉ với rau củ)."
       },
       {
-        "gap": 4,
-        "text": "Learn how to make a dessert in less than ______ minutes.",
-        "answer": "15"
+        "blankIndex": 4,
+        "label": "Learn how to make a dessert in less than (4) __________",
+        "promptText": "less than",
+        "acceptableAnswers": [
+          "15 minutes",
+          "15 mins",
+          "15 minute",
+          "15"
+        ],
+        "hint": "15 phút (15 minutes)",
+        "explanation": "Trong bài nói: '...learn how to make a scrumptious fruit dessert in less than 15 minutes.' (làm món tráng miệng trong vòng chưa đầy 15 phút)."
       },
       {
-        "gap": 5,
-        "text": "The food from ______ is specially recommended.",
-        "answer": "Vietnam / Italy"
+        "blankIndex": 5,
+        "label": "Taste food from many different countries – the food from (5) __________ is specially recommended.",
+        "promptText": "food from",
+        "acceptableAnswers": [
+          "Canada",
+          "canada"
+        ],
+        "hint": "Nước Canada (Canada)",
+        "explanation": "Trong bài nói: 'This year, the dishes and maple treats from Canada come specially recommended...' (món ăn từ Canada được đặc biệt khuyên dùng)."
       }
-    ],
-    "note": "Lưu ý: Các đáp án phần nghe dựa trên tài liệu ôn tập chuẩn do không kèm file audio gốc."
+    ]
   }
 };
 
