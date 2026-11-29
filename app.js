@@ -290,44 +290,89 @@ function updateTopicUIInfo() {
   // Cập nhật phần đề bài Viết Thư
   const letterPrompt = document.getElementById('letter-prompt-container');
   if (letterPrompt && EXAM_DATA.letterWriting) {
+    const lw = EXAM_DATA.letterWriting;
+    const topicText = lw.topic || lw.prompt || '';
+    const viText = lw.vietnameseTranslation || lw.vietnamesePrompt || '';
+    const reqList = Array.isArray(lw.requirements) ? lw.requirements : [];
+    const noteText = lw.note || (lw.requiredWordCount ? `Độ dài yêu cầu: ${lw.requiredWordCount}. Write the body of the letter only. Do NOT write your name, your address and your signature in the letter!` : 'Write the body of the letter only. Do NOT write your name, your address and your signature in the letter!');
+
     letterPrompt.innerHTML = `
       <h4>Đề bài:</h4>
-      <p><strong>${escapeHtml(EXAM_DATA.letterWriting.topic)}</strong></p>
-      ${EXAM_DATA.letterWriting.vietnameseTranslation ? `<p style="color: var(--text-secondary); margin: 6px 0 10px; font-style: italic;">🇻🇳 ${escapeHtml(EXAM_DATA.letterWriting.vietnameseTranslation)}</p>` : ''}
-      <br>
-      <p>Your letter should include:</p>
-      <ul>
-        ${EXAM_DATA.letterWriting.requirements.map(r => `<li>${escapeHtml(r)}</li>`).join('')}
-      </ul>
-      <p><em>⚠️ LƯU Ý: ${escapeHtml(EXAM_DATA.letterWriting.note || 'Write the body of the letter only. Do NOT write your name, your address and your signature in the letter!')}</em></p>
+      <div style="white-space: pre-line; line-height: 1.6; margin-bottom: 8px;"><strong>${escapeHtml(topicText)}</strong></div>
+      ${viText ? `<div style="color: var(--text-secondary); margin: 6px 0 10px; font-style: italic; white-space: pre-line;">🇻🇳 ${escapeHtml(viText)}</div>` : ''}
+      ${reqList.length > 0 ? `
+        <br>
+        <p>Your letter should include:</p>
+        <ul>
+          ${reqList.map(r => `<li>${escapeHtml(r)}</li>`).join('')}
+        </ul>
+      ` : ''}
+      <p><em>⚠️ LƯU Ý: ${escapeHtml(noteText)}</em></p>
     `;
   }
 
   const sampleLetterContent = document.getElementById('sample-letter-content');
   if (sampleLetterContent && EXAM_DATA.letterWriting) {
-    sampleLetterContent.innerHTML = `
-      <div style="white-space: pre-wrap; font-family: inherit; line-height: 1.6; margin-bottom: 12px;">${escapeHtml(EXAM_DATA.letterWriting.sample)}</div>
-      ${EXAM_DATA.letterWriting.sampleTranslation ? `
-        <div style="margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border-color); color: var(--text-secondary); font-style: italic; white-space: pre-wrap;">
-          <strong>🇻🇳 Dịch Tiếng Việt tham khảo:</strong><br>${escapeHtml(EXAM_DATA.letterWriting.sampleTranslation)}
-        </div>
-      ` : ''}
-    `;
+    const lw = EXAM_DATA.letterWriting;
+    if (lw.sample) {
+      sampleLetterContent.innerHTML = `
+        <div style="white-space: pre-wrap; font-family: inherit; line-height: 1.6; margin-bottom: 12px;">${escapeHtml(lw.sample)}</div>
+        ${lw.sampleTranslation ? `
+          <div style="margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border-color); color: var(--text-secondary); font-style: italic; white-space: pre-wrap;">
+            <strong>🇻🇳 Dịch Tiếng Việt tham khảo:</strong><br>${escapeHtml(lw.sampleTranslation)}
+          </div>
+        ` : ''}
+      `;
+    } else if (lw.sample1 || lw.sample2) {
+      let samplesHtml = '';
+      if (lw.sample1) {
+        samplesHtml += `
+          <div style="margin-bottom: 16px; padding: 12px; background: var(--bg-card-subtle, #f8f9fa); border-radius: 8px; border: 1px solid var(--border-color);">
+            <h5 style="color: var(--primary); margin-bottom: 8px; font-weight: 700;">${escapeHtml(lw.sample1.title || 'Bài mẫu 1')}</h5>
+            <div style="white-space: pre-wrap; font-family: inherit; line-height: 1.6;">${escapeHtml(lw.sample1.content)}</div>
+          </div>
+        `;
+      }
+      if (lw.sample2) {
+        samplesHtml += `
+          <div style="padding: 12px; background: var(--bg-card-subtle, #f8f9fa); border-radius: 8px; border: 1px solid var(--border-color);">
+            <h5 style="color: var(--primary); margin-bottom: 8px; font-weight: 700;">${escapeHtml(lw.sample2.title || 'Bài mẫu 2')}</h5>
+            <div style="white-space: pre-wrap; font-family: inherit; line-height: 1.6;">${escapeHtml(lw.sample2.content)}</div>
+          </div>
+        `;
+      }
+      sampleLetterContent.innerHTML = samplesHtml;
+    }
   }
 
   // Cập nhật phần đề bài Luyện Nói
   const speakingHeader = document.getElementById('speaking-card-header-title');
   if (speakingHeader && EXAM_DATA.speakingCard) {
-    speakingHeader.innerText = `🗣️ Phần III: Luyện nói (${EXAM_DATA.speakingCard.title})`;
+    const sc = EXAM_DATA.speakingCard;
+    const title = sc.title || sc.cardTitle || 'Luyện nói';
+    speakingHeader.innerText = `🗣️ Phần III: Luyện nói (${title})`;
   }
   const speakingPrompt = document.getElementById('speaking-prompt-box');
   if (speakingPrompt && EXAM_DATA.speakingCard) {
+    const sc = EXAM_DATA.speakingCard;
+    const title = sc.title || sc.cardTitle || '';
+    const task = sc.task || sc.cardSubtitle || '';
+    const vi = sc.vietnameseTranslation || (sc.cardSubtitle !== title ? sc.cardSubtitle : '') || '';
+    let questionsHtml = '';
+    if (Array.isArray(sc.prompts)) {
+      questionsHtml = `<ul>${sc.prompts.map(p => `<li>${escapeHtml(p)}</li>`).join('')}</ul>`;
+    } else if (Array.isArray(sc.questions)) {
+      questionsHtml = `<ul style="margin-top: 8px;">${sc.questions.map(q => {
+        const en = typeof q === 'string' ? q : q.q;
+        const viSub = (typeof q === 'object' && q.vi) ? `<div style="font-size: 0.85rem; color: var(--text-muted); font-style: italic;">(${escapeHtml(q.vi)})</div>` : '';
+        return `<li style="margin-bottom: 8px;">${escapeHtml(en)}${viSub}</li>`;
+      }).join('')}</ul>`;
+    }
+
     speakingPrompt.innerHTML = `
-      <h4 style="color: var(--primary);">${escapeHtml(EXAM_DATA.speakingCard.title)}: ${escapeHtml(EXAM_DATA.speakingCard.task)}</h4>
-      ${EXAM_DATA.speakingCard.vietnameseTranslation ? `<p style="color: var(--text-secondary); margin: 6px 0 10px; font-style: italic;">🇻🇳 ${escapeHtml(EXAM_DATA.speakingCard.vietnameseTranslation)}</p>` : ''}
-      <ul>
-        ${EXAM_DATA.speakingCard.prompts.map(p => `<li>${escapeHtml(p)}</li>`).join('')}
-      </ul>
+      <h4 style="color: var(--primary);">${escapeHtml(title)}${task ? ': ' + escapeHtml(task) : ''}</h4>
+      ${vi ? `<p style="color: var(--text-secondary); margin: 6px 0 10px; font-style: italic;">🇻🇳 ${escapeHtml(vi)}</p>` : ''}
+      ${questionsHtml}
     `;
   }
 }
@@ -3251,14 +3296,25 @@ function readAllQuestionsVietnamese() {
 function renderSpeakingSample() {
   const sampleEl = document.getElementById('speaking-sample-text');
   if (sampleEl && EXAM_DATA.speakingCard) {
-    sampleEl.innerHTML = `
-      <div style="margin-bottom: 12px; line-height: 1.6;">${escapeHtml(EXAM_DATA.speakingCard.sample)}</div>
-      ${EXAM_DATA.speakingCard.sampleTranslation ? `
-        <div style="margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-color); color: var(--text-secondary); font-style: normal; font-size: 0.95rem;">
-          <strong>🇻🇳 Dịch Tiếng Việt bài mẫu:</strong><br>${escapeHtml(EXAM_DATA.speakingCard.sampleTranslation)}
+    const sc = EXAM_DATA.speakingCard;
+    if (sc.sample) {
+      sampleEl.innerHTML = `
+        <div style="margin-bottom: 12px; line-height: 1.6;">${escapeHtml(sc.sample)}</div>
+        ${sc.sampleTranslation ? `
+          <div style="margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-color); color: var(--text-secondary); font-style: normal; font-size: 0.95rem;">
+            <strong>🇻🇳 Dịch Tiếng Việt bài mẫu:</strong><br>${escapeHtml(sc.sampleTranslation)}
+          </div>
+        ` : ''}
+      `;
+    } else if (Array.isArray(sc.sampleAnswers)) {
+      sampleEl.innerHTML = sc.sampleAnswers.map(ans => `
+        <div style="margin-bottom: 16px; padding: 14px; background: var(--bg-card-subtle, #f8f9fa); border-radius: 8px; border: 1px solid var(--border-color);">
+          <div style="font-weight: 700; color: var(--primary); margin-bottom: 8px;">${escapeHtml(ans.speaker || 'Bài mẫu')}:</div>
+          <div style="line-height: 1.6; margin-bottom: 8px;">${escapeHtml(ans.textEn)}</div>
+          ${ans.textVi ? `<div style="color: var(--text-secondary); font-size: 0.92rem; font-style: italic; border-top: 1px dashed var(--border-color); padding-top: 8px; margin-top: 8px;">🇻🇳 ${escapeHtml(ans.textVi)}</div>` : ''}
         </div>
-      ` : ''}
-    `;
+      `).join('');
+    }
   }
 }
 
@@ -3311,8 +3367,17 @@ async function toggleAudioRecording() {
 function renderListeningSections() {
   const partAContainer = document.getElementById('listening-part-a-container');
   const partBContainer = document.getElementById('listening-part-b-container');
+  const partBHeader = document.getElementById('listening-part-b-header');
 
-  if (partAContainer && EXAM_DATA.listeningPartA) {
+  if (partBHeader) {
+    if (EXAM_DATA && EXAM_DATA.listeningPartB && EXAM_DATA.listeningPartB.title) {
+      partBHeader.innerText = `Part 2: Điền thông tin - ${EXAM_DATA.listeningPartB.title}`;
+    } else {
+      partBHeader.innerText = 'Part 2: Điền thông tin nghe';
+    }
+  }
+
+  if (partAContainer && EXAM_DATA && EXAM_DATA.listeningPartA) {
     partAContainer.innerHTML = EXAM_DATA.listeningPartA.map(q => {
       const qId = q.id || `l${q.number}`;
       const savedAns = AppState.userAnswers[qId] || null;
@@ -3428,7 +3493,7 @@ function renderListeningSections() {
         ` : ''}
 
         <div style="display: flex; flex-direction: column; gap: 14px; margin-top: 16px;">
-          ${pb.blanks.map(b => {
+          ${Array.isArray(pb.blanks) ? pb.blanks.map(b => {
             const savedVal = AppState.userAnswers[`lb_${b.blankIndex}`] || '';
             return `
               <div style="background: var(--bg-card-subtle, #f8f9fa); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
@@ -3443,7 +3508,16 @@ function renderListeningSections() {
                 <div id="lfeedback-${b.blankIndex}" style="margin-top: 8px; font-size: 0.9rem; display: none;"></div>
               </div>
             `;
-          }).join('')}
+          }).join('') : (Array.isArray(pb.items) ? pb.items.map(it => `
+            <div style="background: var(--bg-card-subtle, #f8f9fa); padding: 14px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+              <div style="font-weight: 600; font-size: 0.95rem; margin-bottom: 8px; color: var(--text-primary);">
+                Gap ${it.gap}: ${escapeHtml(it.text)}
+              </div>
+              <div style="margin-top: 6px; font-size: 0.9rem; color: var(--success); font-weight: 600;">
+                Đáp án: ${escapeHtml(it.answer)}
+              </div>
+            </div>
+          `).join('') : '<div style="color: var(--text-muted); font-style: italic;">Đang cập nhật câu hỏi...</div>')}
         </div>
 
         ${(pb.transcript || pb.vietnameseTranscript) ? `
@@ -3617,8 +3691,16 @@ function updateWordCount() {
 function toggleSampleLetter() {
   const box = document.getElementById('sample-letter-box');
   const content = document.getElementById('sample-letter-content');
-  if (box && content) {
-    content.innerText = EXAM_DATA.letterWriting.sample;
+  if (box && content && EXAM_DATA && EXAM_DATA.letterWriting) {
+    const lw = EXAM_DATA.letterWriting;
+    if (lw.sample) {
+      content.innerText = lw.sample;
+    } else if (lw.sample1 || lw.sample2) {
+      let t = '';
+      if (lw.sample1) t += `=== ${lw.sample1.title} ===\n\n${lw.sample1.content}\n\n`;
+      if (lw.sample2) t += `=== ${lw.sample2.title} ===\n\n${lw.sample2.content}`;
+      content.innerText = t;
+    }
     box.classList.toggle('show');
   }
 }

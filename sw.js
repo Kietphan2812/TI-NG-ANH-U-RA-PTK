@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tieng-anh-dau-ra-v26';
+const CACHE_NAME = 'tieng-anh-dau-ra-v27';
 const ASSETS = [
   '/',
   '/index.html',
@@ -122,10 +122,37 @@ self.addEventListener('fetch', function (e) {
     return;
   }
 
-  // Tài nguyên tĩnh khác: Cache-first
+  // Scripts (.js) và styles (.css): Network-first để lập tức nhận cập nhật dữ liệu và code mới nhất
+  var reqUrl = new URL(e.request.url);
+  if (reqUrl.pathname.endsWith('.js') || reqUrl.pathname.endsWith('.css')) {
+    e.respondWith(
+      fetch(e.request).then(function (res) {
+        if (res && res.status === 200) {
+          var resClone = res.clone();
+          caches.open(CACHE_NAME).then(function (cache) {
+            cache.put(e.request, resClone);
+          });
+        }
+        return res;
+      }).catch(function () {
+        return caches.match(e.request, { ignoreSearch: true });
+      })
+    );
+    return;
+  }
+
+  // Tài nguyên tĩnh khác (hình ảnh, icon...): Cache-first với fallback fetch
   e.respondWith(
-    caches.match(e.request).then(function (cached) {
-      return cached || fetch(e.request).catch(function () { });
+    caches.match(e.request, { ignoreSearch: true }).then(function (cached) {
+      return cached || fetch(e.request).then(function (res) {
+        if (res && res.status === 200) {
+          var resClone = res.clone();
+          caches.open(CACHE_NAME).then(function (cache) {
+            cache.put(e.request, resClone);
+          });
+        }
+        return res;
+      }).catch(function () { });
     })
   );
 });

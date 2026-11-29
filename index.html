@@ -71,7 +71,8 @@
 
         <!-- Nút Tải App -->
         <button class="btn-icon" id="btn-install-app" onclick="showInstallModal()" title="Tải / Cài đặt App"
-          style="display:inline-flex;background:linear-gradient(135deg,#7c3aed,#a855f7);color:#fff;border:none;border-radius:8px;padding:6px 12px;font-size:0.78rem;font-weight:700;cursor:pointer;white-space:nowrap;gap:4px;align-items:center;">⬇ Tải App</button>
+          style="display:inline-flex;background:linear-gradient(135deg,#7c3aed,#a855f7);color:#fff;border:none;border-radius:8px;padding:6px 12px;font-size:0.78rem;font-weight:700;cursor:pointer;white-space:nowrap;gap:4px;align-items:center;">⬇
+          Tải App</button>
       </div>
     </div>
   </header>
@@ -95,12 +96,14 @@
         <span>✍️</span> V. Tự luận (Writing) <span class="tab-badge">5 câu + Thư</span>
       </button>
       <button class="tab-link" onclick="switchTab('tab-listening')">
-        <span>🎧</span> IV. Luyện nghe (Listening)
+        <span>🎧</span> IV. Luyện nghe (Listening) <span class="tab-badge"
+          style="background:var(--primary);color:#fff;">7 câu + Điền từ</span>
       </button>
       <button class="tab-link" onclick="switchTab('tab-speaking')">
         <span>🗣️</span> III. Luyện nói (Speaking)
       </button>
-      <a href="self-intro.html" class="tab-link" style="text-decoration:none;background:linear-gradient(135deg,rgba(124,58,237,0.25),rgba(168,85,247,0.15));border:1px solid rgba(168,85,247,0.4);white-space:nowrap;">
+      <a href="self-intro.html" class="tab-link"
+        style="text-decoration:none;background:linear-gradient(135deg,rgba(124,58,237,0.25),rgba(168,85,247,0.15));border:1px solid rgba(168,85,247,0.4);white-space:nowrap;">
         <span>👤</span> Giới Thiệu Bản Thân
       </a>
     </div>
@@ -114,7 +117,8 @@
       <!-- Topic Banner -->
       <div class="topic-banner">
         <h2 id="banner-topic-title">TOPIC 1: DESCRIBE PEOPLE</h2>
-        <p id="banner-topic-desc">Hệ thống ôn thi toàn diện gồm: 53 từ vựng miêu tả ngoại hình & tính cách, 10 câu trắc nghiệm từ vựng, 20 câu
+        <p id="banner-topic-desc">Hệ thống ôn thi toàn diện gồm: 53 từ vựng miêu tả ngoại hình & tính cách, 10 câu trắc
+          nghiệm từ vựng, 20 câu
           đọc hiểu (biển báo, đoạn văn Tony, điền từ Anna), 5 câu viết lại tương đương và bài viết thư 120 từ.</p>
         <div class="banner-stats">
           <span class="stat-chip">✨ 35 câu hỏi trắc nghiệm & tự luận</span>
@@ -286,9 +290,9 @@
             <span class="section-tag">Part 1 & Part 2</span>
           </div>
           <div class="listening-notice-banner">
-            ℹ️ <strong>Lưu ý:</strong> Theo tài liệu Word, phần nghe câu 1-7 và bài điền thông tin Plymouth Sea Life
-            Centre phụ thuộc vào băng audio của đề thi. Hệ thống cung cấp bảng câu hỏi mô tả hình ảnh và ô nhập dữ liệu
-            tương tác để bạn luyện tập trước kỹ năng nhận diện đề thi!
+            ℹ️ <strong>Phần Luyện Nghe (Listening Practice):</strong> Trọn bộ câu hỏi hình ảnh chuẩn đề thi đã được cập
+            nhật đầy đủ, kèm bản dịch song ngữ, phiên âm quốc tế, gợi ý, ô nhập đáp án tương tác và giải thích chi tiết
+            cho từng câu!
           </div>
 
           <!-- Part A -->
@@ -296,7 +300,7 @@
           <div id="listening-part-a-container"></div>
 
           <!-- Part B -->
-          <h4 style="margin: 24px 0 10px; color: var(--primary);">Part 2: Điền thông tin Plymouth Sea Life Centre</h4>
+          <h4 id="listening-part-b-header" style="margin: 24px 0 10px; color: var(--primary);">Part 2: Điền thông tin</h4>
           <div id="listening-part-b-container"></div>
         </div>
       </div>
@@ -305,11 +309,13 @@
       <div id="tab-speaking" class="tab-content">
         <div class="section-card">
           <div class="section-card-header">
-            <h3 class="section-card-title" id="speaking-card-header-title">🗣️ Phần III: Luyện nói (Speaking Card – No.1)</h3>
+            <h3 class="section-card-title" id="speaking-card-header-title">🗣️ Phần III: Luyện nói (Speaking Card –
+              No.1)</h3>
             <span class="section-tag">Nói & Phát âm</span>
           </div>
 
-          <div class="prompt-guidelines" id="speaking-prompt-box" style="background: var(--primary-light); border-color: #c7d2fe;">
+          <div class="prompt-guidelines" id="speaking-prompt-box"
+            style="background: var(--primary-light); border-color: #c7d2fe;">
             <h4 style="color: var(--primary);">SPEAKING CARD – No.1: Talk about your best friend</h4>
             <ul>
               <li>What is his / her name?</li>
@@ -544,10 +550,14 @@
   </div>
 
   <!-- ── INSTALL MODAL ── -->
-  <div id="install-modal-overlay" onclick="closeInstallModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:9999;justify-content:center;align-items:center;">
-    <div onclick="event.stopPropagation()" style="background:#1a1a2e;border:1px solid rgba(124,58,237,0.5);border-radius:18px;padding:28px 24px;max-width:380px;width:90%;box-shadow:0 20px 60px rgba(0,0,0,0.6);">
+  <div id="install-modal-overlay" onclick="closeInstallModal()"
+    style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:9999;justify-content:center;align-items:center;">
+    <div onclick="event.stopPropagation()"
+      style="background:#1a1a2e;border:1px solid rgba(124,58,237,0.5);border-radius:18px;padding:28px 24px;max-width:380px;width:90%;box-shadow:0 20px 60px rgba(0,0,0,0.6);">
       <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
-        <div style="width:52px;height:52px;background:linear-gradient(135deg,#7c3aed,#a855f7);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">🎓</div>
+        <div
+          style="width:52px;height:52px;background:linear-gradient(135deg,#7c3aed,#a855f7);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.6rem;">
+          🎓</div>
         <div>
           <div style="font-size:1rem;font-weight:800;color:#fff;">Tiếng Anh Đầu Ra</div>
           <div style="font-size:0.75rem;color:#94a3b8;">Dùng mượt như App riêng trên PC, Android &amp; iPhone</div>
@@ -556,19 +566,33 @@
 
       <!-- Tab chọn platform -->
       <div style="display:flex;gap:6px;margin-bottom:16px;background:#0f0f1a;border-radius:10px;padding:4px;">
-        <button onclick="switchInstallTab('pc')" id="itab-pc" style="flex:1;padding:8px 4px;border:none;border-radius:8px;background:linear-gradient(135deg,#7c3aed,#a855f7);color:#fff;font-size:0.78rem;font-weight:700;cursor:pointer;">💻 Máy tính</button>
-        <button onclick="switchInstallTab('android')" id="itab-android" style="flex:1;padding:8px 4px;border:none;border-radius:8px;background:transparent;color:#94a3b8;font-size:0.78rem;font-weight:600;cursor:pointer;">🤖 Android</button>
-        <button onclick="switchInstallTab('ios')" id="itab-ios" style="flex:1;padding:8px 4px;border:none;border-radius:8px;background:transparent;color:#94a3b8;font-size:0.78rem;font-weight:600;cursor:pointer;">🍎 iPhone (iOS)</button>
+        <button onclick="switchInstallTab('pc')" id="itab-pc"
+          style="flex:1;padding:8px 4px;border:none;border-radius:8px;background:linear-gradient(135deg,#7c3aed,#a855f7);color:#fff;font-size:0.78rem;font-weight:700;cursor:pointer;">💻
+          Máy tính</button>
+        <button onclick="switchInstallTab('android')" id="itab-android"
+          style="flex:1;padding:8px 4px;border:none;border-radius:8px;background:transparent;color:#94a3b8;font-size:0.78rem;font-weight:600;cursor:pointer;">🤖
+          Android</button>
+        <button onclick="switchInstallTab('ios')" id="itab-ios"
+          style="flex:1;padding:8px 4px;border:none;border-radius:8px;background:transparent;color:#94a3b8;font-size:0.78rem;font-weight:600;cursor:pointer;">🍎
+          iPhone (iOS)</button>
       </div>
 
       <!-- PC Panel -->
       <div id="ipanel-pc">
-        <div style="background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);border-radius:8px;padding:8px 12px;font-size:0.72rem;color:#86efac;margin-bottom:12px;">Cách 1 &nbsp;Bấm cài trực tiếp:</div>
-        <button id="btn-pwa-install" onclick="triggerPWAInstall()" style="width:100%;padding:13px;background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;border:none;border-radius:10px;font-size:0.92rem;font-weight:700;cursor:pointer;margin-bottom:14px;">⬇ Bấm để Cài đặt ngay lên Máy tính</button>
-        <div style="background:rgba(255,255,255,0.05);border-radius:8px;padding:12px;font-size:0.78rem;color:#94a3b8;line-height:1.7;">
-          <div style="color:#e2e8f0;font-weight:600;margin-bottom:6px;">Cách 2 &nbsp;Cài qua thanh địa chỉ trình duyệt:</div>
-          <div>• Trên Chrome / Edge / Cốc Cốc: Nhìn sang cuối thanh địa chỉ URL, bấm vào biểu tượng <b>⬇ Cài đặt ứng dụng</b>.</div>
-          <div style="margin-top:6px;">• Hoặc bấm dấu 3 chấm ⋮ ở góc phải trên cùng → Lưu và chia sẻ → Cài đặt trang web này dưới dạng ứng dụng.</div>
+        <div
+          style="background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);border-radius:8px;padding:8px 12px;font-size:0.72rem;color:#86efac;margin-bottom:12px;">
+          Cách 1 &nbsp;Bấm cài trực tiếp:</div>
+        <button id="btn-pwa-install" onclick="triggerPWAInstall()"
+          style="width:100%;padding:13px;background:linear-gradient(135deg,#16a34a,#22c55e);color:#fff;border:none;border-radius:10px;font-size:0.92rem;font-weight:700;cursor:pointer;margin-bottom:14px;">⬇
+          Bấm để Cài đặt ngay lên Máy tính</button>
+        <div
+          style="background:rgba(255,255,255,0.05);border-radius:8px;padding:12px;font-size:0.78rem;color:#94a3b8;line-height:1.7;">
+          <div style="color:#e2e8f0;font-weight:600;margin-bottom:6px;">Cách 2 &nbsp;Cài qua thanh địa chỉ trình duyệt:
+          </div>
+          <div>• Trên Chrome / Edge / Cốc Cốc: Nhìn sang cuối thanh địa chỉ URL, bấm vào biểu tượng <b>⬇ Cài đặt ứng
+              dụng</b>.</div>
+          <div style="margin-top:6px;">• Hoặc bấm dấu 3 chấm ⋮ ở góc phải trên cùng → Lưu và chia sẻ → Cài đặt trang web
+            này dưới dạng ứng dụng.</div>
         </div>
       </div>
 
@@ -591,30 +615,33 @@
           2. Bấm nút <b>Chia sẻ 📤</b> ở dưới màn hình<br>
           3. Cuộn xuống, chọn <b>"Thêm vào Màn hình chính"</b><br>
           4. Bấm <b>Thêm</b> → Xong!
-          <div style="margin-top:10px;padding:8px;background:rgba(245,158,11,0.1);border-radius:8px;color:#fbbf24;font-size:0.74rem;">⚠ iOS chỉ hỗ trợ cài qua Safari, không hỗ trợ Chrome iOS.</div>
+          <div
+            style="margin-top:10px;padding:8px;background:rgba(245,158,11,0.1);border-radius:8px;color:#fbbf24;font-size:0.74rem;">
+            ⚠ iOS chỉ hỗ trợ cài qua Safari, không hỗ trợ Chrome iOS.</div>
         </div>
       </div>
 
-      <button onclick="closeInstallModal()" style="margin-top:18px;width:100%;padding:10px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:#94a3b8;border-radius:10px;font-size:0.85rem;cursor:pointer;">Đóng</button>
+      <button onclick="closeInstallModal()"
+        style="margin-top:18px;width:100%;padding:10px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);color:#94a3b8;border-radius:10px;font-size:0.85rem;cursor:pointer;">Đóng</button>
     </div>
   </div>
 
-  <script src="data.js?v=20261129_10"></script>
-  <script src="data_topic2.js?v=20261129_10"></script>
-  <script src="data_topic3.js?v=20261129_10"></script>
-  <script src="data_topic4.js?v=20261129_10"></script>
-  <script src="data_topic5.js?v=20261129_10"></script>
-  <script src="data_topic6.js?v=20261129_10"></script>
-  <script src="data_topic7.js?v=20261129_10"></script>
-  <script src="data_topic8.js?v=20261129_10"></script>
-  <script src="data_topic9.js?v=20261129_10"></script>
-  <script src="data_topic10.js?v=20261129_10"></script>
-  <script src="data_topic11.js?v=20261129_10"></script>
-  <script src="data_topic12.js?v=20261129_10"></script>
-  <script src="data_thacsi1.js?v=20261129_10"></script>
-  <script src="data_thacsi2.js?v=20261129_10"></script>
-  <script src="pronunciation.js?v=20261129_10"></script>
-  <script src="app.js?v=20261129_10"></script>
+  <script src="data.js?v=20261129_11"></script>
+  <script src="data_topic2.js?v=20261129_11"></script>
+  <script src="data_topic3.js?v=20261129_11"></script>
+  <script src="data_topic4.js?v=20261129_11"></script>
+  <script src="data_topic5.js?v=20261129_11"></script>
+  <script src="data_topic6.js?v=20261129_11"></script>
+  <script src="data_topic7.js?v=20261129_11"></script>
+  <script src="data_topic8.js?v=20261129_11"></script>
+  <script src="data_topic9.js?v=20261129_11"></script>
+  <script src="data_topic10.js?v=20261129_11"></script>
+  <script src="data_topic11.js?v=20261129_11"></script>
+  <script src="data_topic12.js?v=20261129_11"></script>
+  <script src="data_thacsi1.js?v=20261129_11"></script>
+  <script src="data_thacsi2.js?v=20261129_11"></script>
+  <script src="pronunciation.js?v=20261129_11"></script>
+  <script src="app.js?v=20261129_11"></script>
 
   <script>
   // ── PWA INSTALL LOGIC ──
@@ -647,7 +674,7 @@
 
   function switchInstallTab(tab) {
     currentInstallTab = tab;
-    ['pc','android','ios'].forEach(function(t) {
+    ['pc', 'android', 'ios'].forEach(function(t) {
       var panel = document.getElementById('ipanel-' + t);
       var btn = document.getElementById('itab-' + t);
       if (panel) panel.style.display = t === tab ? 'block' : 'none';
@@ -672,11 +699,20 @@
     }
   }
 
-  // Register Service Worker
+  // Register Service Worker with cache busting & auto-update
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function() {
-      navigator.serviceWorker.register('/sw.js').catch(function(e) {
+      navigator.serviceWorker.register('/sw.js?v=20261129_11').then(function(reg) {
+        reg.update();
+      }).catch(function(e) {
         console.warn('SW register failed:', e);
+      });
+      var refreshing = false;
+      navigator.serviceWorker.addEventListener('controllerchange', function() {
+        if (!refreshing) {
+          refreshing = true;
+          window.location.reload();
+        }
       });
     });
   }
