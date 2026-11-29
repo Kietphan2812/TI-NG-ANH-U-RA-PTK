@@ -1223,114 +1223,279 @@ const EXAM_DATA_TOPIC12 = {
   },
   "listeningPartA": [
     {
-      "number": 1,
-      "question": "Which of Miranda's things will Lucy be able to use?",
-      "options": [
-        "A: Tennis racket",
-        "B: Box of tennis balls",
-        "C: Trainers"
-      ],
-      "answer": "A",
-      "note": "Phán đoán đồ vật của Miranda mà Lucy mượn dùng"
+        "id": "t12_l1",
+        "number": 1,
+        "question": "Which of Miranda's things will Lucy be able to use?",
+        "vietnameseTranslation": "Lucy có thể sử dụng món đồ nào của Miranda?",
+        "image": "images/listening_topic12/q1.jpg",
+        "options": [
+            {
+                "key": "A",
+                "text": "Tennis racket",
+                "vietnameseSub": "Cây vợt tennis"
+            },
+            {
+                "key": "B",
+                "text": "Box of tennis balls",
+                "vietnameseSub": "Hộp bóng tennis"
+            },
+            {
+                "key": "C",
+                "text": "Pair of running shoes / trainers",
+                "vietnameseSub": "Đôi giày thể thao chạy bộ"
+            }
+        ],
+        "correctAnswer": "B",
+        "suggestedAnswer": "B",
+        "transcript": "Woman: Lucy's joining the tennis club, so that'll be more equipment I have to buy.\nMan: Oh well, don't waste too much money. We bought Miranda everything, but then she only went once because she didn't like the teacher. Actually, I think we've still got some of it somewhere. There's a box of balls in the cupboard certainly, but she gave her cousin the racket, and she wears the shoes for other things. But I could look in the cupboard and give you what's there.\nWoman: Oh thanks, that'd be great. That would be really helpful.",
+        "vietnameseTranscript": "Người phụ nữ: Lucy sắp tham gia câu lạc bộ quần vợt, nên tôi lại phải mua thêm nhiều dụng cụ nữa đây.\nNgười đàn ông: Ồ, đừng lãng phí quá nhiều tiền. Chúng tôi đã từng mua đủ thứ cho Miranda, nhưng rồi con bé chỉ đi đúng một lần vì không thích thầy giáo. Thật ra, tôi nghĩ chúng tôi vẫn còn giữ lại vài thứ ở đâu đó. Chắc chắn có một hộp bóng trong tủ chén đĩa, nhưng con bé đã cho người em họ chiếc vợt rồi, và nó vẫn đi đôi giày đó cho những dịp khác. Nhưng tôi có thể tìm trong tủ và đưa cho bạn những gì còn ở đó.\nNgười phụ nữ: Ồ cảm ơn bạn, tuyệt quá. Điều đó sẽ rất hữu ích đấy.",
+        "explanation": "Người đàn ông cho biết: chiếc vợt đã cho người em họ ('she gave her cousin the racket'), đôi giày vẫn được Miranda dùng vào việc khác ('she wears the shoes for other things'). Chỉ có hộp bóng tennis trong tủ ('box of balls in the cupboard') là có thể lấy cho Lucy dùng. Do đó đáp án đúng là B."
     },
     {
-      "number": 2,
-      "question": "What can't the woman find?",
-      "options": [
-        "A: Scissors",
-        "B: Paintbrush",
-        "C: Hammer"
-      ],
-      "answer": "A",
-      "note": "Phán đoán dụng cụ người phụ nữ không tìm thấy"
+        "id": "t12_l2",
+        "number": 2,
+        "question": "What can't the woman find?",
+        "vietnameseTranslation": "Người phụ nữ không thể tìm thấy đồ vật nào?",
+        "image": "images/listening_topic12/q2.jpg",
+        "options": [
+            {
+                "key": "A",
+                "text": "Pair of scissors",
+                "vietnameseSub": "Cây kéo cắt"
+            },
+            {
+                "key": "B",
+                "text": "Paintbrush",
+                "vietnameseSub": "Cây cọ quét sơn"
+            },
+            {
+                "key": "C",
+                "text": "Hammer",
+                "vietnameseSub": "Cái búa"
+            }
+        ],
+        "correctAnswer": "C",
+        "suggestedAnswer": "C",
+        "transcript": "Woman: I'm going to mend and paint the shelves in your bedroom today.\nMan: Great, Mum. Anything I can do to help?\nWoman: Yes, can you go to the shop and get me a new paintbrush – this one's too old. But before you do that, ask your father what he's done with the hammer – I've looked everywhere for it. There was nothing in the toolbox except this pair of scissors which I lost months ago!",
+        "vietnameseTranscript": "Người phụ nữ: Hôm nay mẹ sẽ sửa và sơn lại mấy cái kệ trong phòng ngủ của con.\nNgười đàn ông: Tuyệt quá mẹ ơi. Con có thể giúp được gì không ạ?\nNgười phụ nữ: Có đấy, con có thể ra cửa hàng mua cho mẹ một cây cọ quét sơn mới không – cái cọ này cũ quá rồi. Nhưng trước khi đi, hãy hỏi bố xem bố đã để cái búa ở đâu – mẹ đã tìm khắp nơi rồi mà không thấy. Trong hộp dụng cụ chẳng có gì ngoài cây kéo mà mẹ đã làm mất cách đây vài tháng!",
+        "explanation": "Người phụ nữ nhờ con trai đi mua cây cọ mới (loại B), tìm thấy cây kéo thất lạc trong hộp dụng cụ (loại A), và nói rằng mẹ đã tìm khắp nơi mà không thấy cái búa ('ask your father what he's done with the hammer – I've looked everywhere for it'). Do đó đồ vật không tìm thấy là cái búa (C)."
     },
     {
-      "number": 3,
-      "question": "Which ring has the woman lost?",
-      "options": [
-        "A: Ring with a large stone and two small stones",
-        "B: Square stone with small stones around",
-        "C: Ring with three square stones"
-      ],
-      "answer": "A",
-      "note": "Phán đoán chiếc nhẫn người phụ nữ đánh rơi"
+        "id": "t12_l3",
+        "number": 3,
+        "question": "Which ring has the woman lost?",
+        "vietnameseTranslation": "Người phụ nữ đã đánh rơi chiếc nhẫn nào?",
+        "image": "images/listening_topic12/q3.jpg",
+        "options": [
+            {
+                "key": "A",
+                "text": "Ring with one large round stone and two smaller round stones",
+                "vietnameseSub": "Nhẫn có 1 viên đá tròn lớn ở giữa và 2 viên đá tròn nhỏ hai bên"
+            },
+            {
+                "key": "B",
+                "text": "Ring with a square stone surrounded by smaller stones",
+                "vietnameseSub": "Nhẫn có 1 viên đá vuông lớn và nhiều viên đá nhỏ viền xung quanh"
+            },
+            {
+                "key": "C",
+                "text": "Ring with three square stones in a row",
+                "vietnameseSub": "Nhẫn đính hàng ngang 3 viên đá hình vuông"
+            }
+        ],
+        "correctAnswer": "B",
+        "suggestedAnswer": "B",
+        "transcript": "Woman: I wonder if you can help me? I ate here in this restaurant last night, and I think I left my ring in the bathroom when I washed my hands. Have you seen it? It's got a square bluey-green stone with lots of smaller stones round it. It's quite valuable but that's not the point – it was my grandmother's and I'd hate to lose it.",
+        "vietnameseTranscript": "Người phụ nữ: Tôi tự hỏi liệu bạn có thể giúp tôi được không? Tối qua tôi đã ăn tối tại nhà hàng này, và tôi nghĩ mình đã để quên chiếc nhẫn trong nhà vệ sinh lúc rửa tay. Bạn có thấy nó không? Nó có một viên đá màu xanh lam ngả xanh lá hình vuông với rất nhiều viên đá nhỏ hơn viền xung quanh. Nó khá có giá trị nhưng đó không phải là vấn đề chính – đó là kỷ vật của bà tôi và tôi rất tiếc nếu làm mất nó.",
+        "explanation": "Người phụ nữ miêu tả chiếc nhẫn: 'It's got a square bluey-green stone with lots of smaller stones round it' (mặt đá vuông với nhiều viên đá nhỏ viền xung quanh). Hình B thể hiện chính xác mặt đá vuông có vòng đá nhỏ viền quanh. Do đó đáp án đúng là B."
     },
     {
-      "number": 4,
-      "question": "What time did the girl arrive?",
-      "options": [
-        "A: 07:15",
-        "B: 07:45",
-        "C: 08:15"
-      ],
-      "answer": "B",
-      "note": "Phán đoán thời gian bạn nữ đến nơi"
+        "id": "t12_l4",
+        "number": 4,
+        "question": "What time did the girl arrive?",
+        "vietnameseTranslation": "Cô gái đã đến lúc mấy giờ?",
+        "image": "images/listening_topic12/q4.jpg",
+        "options": [
+            {
+                "key": "A",
+                "text": "06:05 (Five past six)",
+                "vietnameseSub": "6 giờ 5 phút"
+            },
+            {
+                "key": "B",
+                "text": "06:45 (Quarter to seven)",
+                "vietnameseSub": "6 giờ 45 phút (7 giờ kém 15)"
+            },
+            {
+                "key": "C",
+                "text": "07:00 (Seven o'clock)",
+                "vietnameseSub": "7 giờ đúng"
+            }
+        ],
+        "correctAnswer": "B",
+        "suggestedAnswer": "B",
+        "transcript": "Man: Sorry I'm late – have you been here long?\nWoman: Well... not really, about five or ten minutes perhaps. I left home at five past six and got here at exactly quarter to seven.\nMan: Well... if we hurry, we'll still make it for the beginning of the film at seven.",
+        "vietnameseTranscript": "Người đàn ông: Xin lỗi tớ đến muộn – cậu chờ ở đây lâu chưa?\nCô gái: À... cũng không hẳn, chắc khoảng 5 hay 10 phút gì đó. Tớ rời nhà lúc 6 giờ 5 phút và đến đây lúc đúng 7 giờ kém 15 (6:45).\nNgười đàn ông: Vậy thì... nếu chúng mình nhanh chân, chúng mình vẫn kịp lúc bộ phim bắt đầu vào 7 giờ.",
+        "explanation": "Cô gái nói rõ: 'I left home at five past six (6:05 - giờ xuất phát) and got here at exactly quarter to seven' (đến nơi vào đúng 6 giờ 45 phút). Do đó thời điểm cô gái đến là 6:45 (B)."
     },
     {
-      "number": 5,
-      "question": "What will be on television at 10 o'clock this evening?",
-      "options": [
-        "A: Football match",
-        "B: Fish / dolphin documentary film",
-        "C: Live music concert"
-      ],
-      "answer": "B",
-      "note": "Phán đoán chương trình phát sóng lúc 10 giờ tối"
+        "id": "t12_l5",
+        "number": 5,
+        "question": "What will be on television at 10 o'clock this evening?",
+        "vietnameseTranslation": "Chương trình nào sẽ phát sóng trên truyền hình lúc 10 giờ tối nay?",
+        "image": "images/listening_topic12/q5.jpg",
+        "options": [
+            {
+                "key": "A",
+                "text": "Football match",
+                "vietnameseSub": "Trận đấu bóng đá trực tiếp"
+            },
+            {
+                "key": "B",
+                "text": "The Blue World nature documentary",
+                "vietnameseSub": "Phim tài liệu đại dương The Blue World"
+            },
+            {
+                "key": "C",
+                "text": "Open-air rock concert",
+                "vietnameseSub": "Buổi hòa nhạc rock ngoài trời"
+            }
+        ],
+        "correctAnswer": "A",
+        "suggestedAnswer": "A",
+        "transcript": "Announcer: Here is an announcement about a change to our advertised programmes this evening. The football match between Spain and Hungary is now going to finish later than expected. When the match ends at 10.30, our programmes will continue as planned with a visit to an open air rock concert. But 'The Blue World' programme about life under the sea, which was due to begin at 10.00 o'clock this evening, will now be shown next week instead.",
+        "vietnameseTranscript": "Phát thanh viên: Sau đây là thông báo về sự thay đổi lịch phát sóng các chương trình tối nay. Trận đấu bóng đá giữa Tây Ban Nha và Hungary sẽ kết thúc muộn hơn dự kiến. Khi trận đấu kết thúc vào lúc 10 giờ 30, chương trình của chúng tôi sẽ tiếp tục như kế hoạch với một buổi biểu diễn ca nhạc rock ngoài trời. Tuy nhiên, chương trình 'The Blue World' về đời sống dưới đáy biển vốn dự kiến phát sóng lúc 10 giờ tối nay, nay sẽ được chuyển sang tuần sau.",
+        "explanation": "Bẫy nghe: Chương trình thế giới đại dương vốn phát lúc 10:00 đã bị hoãn sang tuần sau. Buổi hòa nhạc rock phát lúc 10:30 sau khi trận bóng đá kết thúc. Do trận bóng đá kết thúc muộn vào 10:30 nên vào lúc 10:00 truyền hình vẫn đang tiếp tục phát trận bóng đá (A)."
     },
     {
-      "number": 6,
-      "question": "Where will the party be?",
-      "options": [
-        "A: Inside a dance hall",
-        "B: Outdoor stage in park",
-        "C: Family living room"
-      ],
-      "answer": "A",
-      "note": "Phán đoán địa điểm tổ chức bữa tiệc"
+        "id": "t12_l6",
+        "number": 6,
+        "question": "Where will the party be?",
+        "vietnameseTranslation": "Bữa tiệc sẽ được tổ chức ở đâu?",
+        "image": "images/listening_topic12/q6.jpg",
+        "options": [
+            {
+                "key": "A",
+                "text": "Nightclub / Dance hall",
+                "vietnameseSub": "Hộp đêm / Sàn khiêu vũ"
+            },
+            {
+                "key": "B",
+                "text": "Outdoor concert in the park",
+                "vietnameseSub": "Buổi hòa nhạc ngoài trời ở công viên"
+            },
+            {
+                "key": "C",
+                "text": "Maria's flat / Living room",
+                "vietnameseSub": "Căn hộ của Maria / Phòng khách tại gia"
+            }
+        ],
+        "correctAnswer": "C",
+        "suggestedAnswer": "C",
+        "transcript": "Man: What time are we leaving for Maria's party tonight?\nWoman: Not too early. It'll only take ten minutes to get to the nightclub.\nMan: Oh, I thought we were all meeting at the outdoor concert?\nWoman: There's been a change of plan. The two of us are meeting Maria at the club. We've told her the party's there. But the other guests will go to her flat and prepare everything while we keep Maria busy. We'll take her back there after about an hour – she will be surprised!",
+        "vietnameseTranscript": "Người đàn ông: Mấy giờ thì chúng mình đi dự tiệc của Maria tối nay thế?\nNgười phụ nữ: Không cần sớm quá đâu. Chỉ mất mười phút là đến câu lạc bộ thôi.\nNgười đàn ông: Ồ, tớ cứ tưởng tất cả chúng mình sẽ gặp nhau ở buổi hòa nhạc ngoài trời chứ?\nNgười phụ nữ: Đã có thay đổi kế hoạch rồi. Hai đứa mình sẽ gặp Maria tại câu lạc bộ. Bọn mình nói với cô ấy là tiệc ở đó để đánh lạc hướng. Nhưng các vị khách khác sẽ đến thẳng căn hộ của cô ấy và chuẩn bị mọi thứ trong khi chúng mình giữ chân Maria. Bọn mình sẽ đưa cô ấy về lại căn hộ sau khoảng một tiếng – cô ấy sẽ vô cùng bất ngờ đấy!",
+        "explanation": "Người phụ nữ giải thích: việc hẹn Maria ở câu lạc bộ chỉ là cái cớ để giữ chân cô ấy ('keep Maria busy'). Các khách mời khác đang tập trung tại căn hộ của Maria để chuẩn bị tiệc sinh nhật bất ngờ ('other guests will go to her flat and prepare everything... take her back there'). Do đó địa điểm tổ chức tiệc là căn hộ của Maria (C)."
     },
     {
-      "number": 7,
-      "question": "What did the man buy?",
-      "options": [
-        "A: Fresh grapes and carton of juice",
-        "B: Grapes and box of strawberries",
-        "C: Strawberries and bottle of juice"
-      ],
-      "answer": "A",
-      "note": "Phán đoán món đồ người đàn ông đã mua"
+        "id": "t12_l7",
+        "number": 7,
+        "question": "What did the man buy?",
+        "vietnameseTranslation": "Người đàn ông đã mua món đồ nào?",
+        "image": "images/listening_topic12/q7.jpg",
+        "options": [
+            {
+                "key": "A",
+                "text": "Fresh grapes and carton of juice",
+                "vietnameseSub": "Nho tươi và hộp nước ép"
+            },
+            {
+                "key": "B",
+                "text": "Fresh grapes and box of strawberries",
+                "vietnameseSub": "Nho tươi và hộp dâu tây"
+            },
+            {
+                "key": "C",
+                "text": "Box of strawberries and bottle/carton of juice",
+                "vietnameseSub": "Hộp dâu tây và chai/hộp nước ép cam"
+            }
+        ],
+        "correctAnswer": "C",
+        "suggestedAnswer": "C",
+        "transcript": "Woman: Did you get everything on the shopping list?\nMan: Almost everything. You asked for some grapes and a bottle of juice, but the grapes at the supermarket looked really bad and they were very expensive. So I picked up some fresh strawberries instead, and I got the carton of orange juice you wanted.\nWoman: Oh, that's fine. The children love strawberries anyway!",
+        "vietnameseTranscript": "Người phụ nữ: Anh có mua được đủ mọi thứ trong danh sách mua sắm không?\nNgười đàn ông: Gần như đủ hết em à. Em dặn mua nho và một chai nước ép, nhưng nho ở siêu thị trông xấu lắm mà giá lại đắt nữa. Vì thế anh đã chọn mua một hộp dâu tây tươi thay thế, và mua đúng hộp nước cam ép mà em dặn.\nNgười phụ nữ: Ồ, thế thì tốt rồi. Dù sao thì lũ trẻ cũng rất thích ăn dâu tây!",
+        "explanation": "Người đàn ông không mua nho vì đắt và không ngon. Anh ấy đã mua dâu tây thay thế ('picked up some fresh strawberries instead') cùng hộp nước cam ép ('carton of orange juice you wanted'). Do đó món đồ đã mua là dâu tây và nước cam ép (C)."
     }
-  ],
+],
   "listeningPartB": {
-    "title": "HOLIDAYS IN NORTHUMBERLAND (Listen and fill in the missing information)",
-    "items": [
-      {
-        "gap": 1,
-        "text": "Useful information – Read Peter Green's book called \"(1) ______ around Northumberland\"",
-        "answer": "Cycling"
-      },
-      {
-        "gap": 2,
-        "text": "Lots of things to see, for example (2) ______",
-        "answer": "castles"
-      },
-      {
-        "gap": 3,
-        "text": "Accommodation in flats, hotels... Best time to go is (3) ______",
-        "answer": "May"
-      },
-      {
-        "gap": 4,
-        "text": "Bike Hire – One week: £35; Two weeks: (4) £ ______",
-        "answer": "60"
-      },
-      {
-        "gap": 5,
-        "text": "Local Event – June: Food Festival; August: International festival of (5) ______",
-        "answer": "music"
-      }
-    ],
-    "note": "Lưu ý: Các câu hỏi điền từ vào chỗ trống dựa trên bài giới thiệu cẩm nang kỳ nghỉ tại Northumberland."
-  }
+    "title": "HOLIDAYS IN NORTHUMBERLAND",
+    "intro": "Listen to a radio talk giving useful information about holidays in Northumberland and fill in the missing information.",
+    "vietnameseTranslation": "Nghe bài phát thanh chia sẻ thông tin cẩm nang du lịch và kỳ nghỉ tại Northumberland và điền thông tin còn thiếu vào 5 chỗ trống.",
+    "image": "images/listening_topic12/part_b.jpg",
+    "transcript": "Welcome to this week's travel programme! Today we're looking at holiday ideas in Northumberland in the northeast of England.\nIf you're thinking of visiting, a great place to start is with Peter Green's guide book called 'Cycling around Northumberland'. It's full of excellent routes and maps whether you're an experienced cyclist or just want a gentle day out.\nNorthumberland has an amazing history and there are lots of wonderful things to see, especially its famous historic castles. There are more castles here than in any other county in England!\nWhen it comes to accommodation, there's plenty of choice from flats and bed and breakfasts to luxury hotels and countryside cottages. The summer months get very busy, so the best time to go is definitely May or early spring when places are quieter and the countryside looks lovely.\nIf you don't want to bring your own bike, hiring one is easy and inexpensive. It costs £35 for one week, or if you're staying for two weeks, it's just £60.\nThere are also fantastic local events throughout the summer. In June there is the popular Food Festival showcasing regional cuisine, and in August you can enjoy the International Festival of Music, which attracts performers from all over the world. Have a wonderful holiday!",
+    "vietnameseTranscript": "Chào mừng quý thính giả đến với chương trình du lịch tuần này! Hôm nay chúng tôi sẽ giới thiệu các ý tưởng kỳ nghỉ tại Northumberland ở vùng đông bắc nước Anh.\nNếu bạn dự định đến thăm nơi đây, một điểm khởi đầu tuyệt vời là cuốn sách hướng dẫn của Peter Green mang tên 'Cycling around Northumberland' (Đạp xe quanh Northumberland). Cuốn sách chứa đầy các lộ trình và bản đồ xuất sắc dù bạn là một tay đua xe đạp dày dạn kinh nghiệm hay chỉ muốn có một chuyến dạo chơi thư thái trong ngày.\nNorthumberland có bề dày lịch sử đáng kinh ngạc và có rất nhiều cảnh đẹp kỳ vĩ để khám phá, đặc biệt là các tòa lâu đài lịch sử nổi tiếng. Nơi đây sở hữu nhiều lâu đài hơn bất kỳ hạt nào khác tại nước Anh!\nVề nơi lưu trú, du khách có rất nhiều sự lựa chọn từ căn hộ, phòng trọ bữa sáng cho đến khách sạn cao cấp và nhà tranh đồng quê. Các tháng mùa hè thường rất đông đúc, vì vậy thời điểm tốt nhất để đi chắc chắn là vào tháng Năm hoặc đầu mùa xuân khi mọi nơi yên tĩnh hơn và khung cảnh thiên nhiên tươi đẹp nhất.\nNếu không muốn mang theo xe đạp riêng, việc thuê xe rất dễ dàng và tiết kiệm. Giá thuê là 35 bảng Anh cho một tuần, hoặc nếu bạn ở lại hai tuần thì chỉ mất 60 bảng.\nNơi đây còn có những sự kiện địa phương tuyệt vời trong suốt mùa hè. Vào tháng 6 có Lễ hội Ẩm thực nổi tiếng giới thiệu các món ăn đặc sản vùng miền, và vào tháng 8 bạn có thể thưởng thức Lễ hội Âm nhạc Quốc tế quy tụ các nghệ sĩ biểu diễn từ khắp nơi trên thế giới. Chúc bạn có một kỳ nghỉ thật tuyệt vời!",
+    "blanks": [
+        {
+            "blankIndex": 1,
+            "label": "Read Peter Green's book called \"(1) __________ around Northumberland\"",
+            "promptText": "book called",
+            "acceptableAnswers": [
+                "Cycling",
+                "cycling"
+            ],
+            "hint": "Loại hình thể thao/di chuyển bằng xe hai bánh",
+            "explanation": "Băng nói: 'Peter Green's guide book called Cycling around Northumberland'."
+        },
+        {
+            "blankIndex": 2,
+            "label": "Lots of things to see, for example (2) __________",
+            "promptText": "for example",
+            "acceptableAnswers": [
+                "castles",
+                "castle",
+                "historic castles"
+            ],
+            "hint": "Công trình thành quách kiến trúc lịch sử",
+            "explanation": "Băng nói: 'lots of wonderful things to see, especially its famous historic castles'."
+        },
+        {
+            "blankIndex": 3,
+            "label": "Accommodation in flats, hotels... Best time to go is (3) __________",
+            "promptText": "Best time to go is",
+            "acceptableAnswers": [
+                "May",
+                "may",
+                "spring",
+                "early spring"
+            ],
+            "hint": "Tên tháng thứ 5 trong năm hoặc mùa xuân",
+            "explanation": "Băng nói: 'the best time to go is definitely May or early spring'."
+        },
+        {
+            "blankIndex": 4,
+            "label": "Bike Hire – One week: £35; Two weeks: (4) £__________",
+            "promptText": "Two weeks: £",
+            "acceptableAnswers": [
+                "60",
+                "£60",
+                "60 pounds",
+                "sixty"
+            ],
+            "hint": "Mức giá thuê xe đạp trong 2 tuần (con số)",
+            "explanation": "Băng nói: 'It costs £35 for one week, or if you're staying for two weeks, it's just £60'."
+        },
+        {
+            "blankIndex": 5,
+            "label": "Local Events – August: International festival of (5) __________",
+            "promptText": "International festival of",
+            "acceptableAnswers": [
+                "Music",
+                "music"
+            ],
+            "hint": "Lĩnh vực nghệ thuật biểu diễn âm thanh/giai điệu",
+            "explanation": "Băng nói: 'in August you can enjoy the International Festival of Music'."
+        }
+    ]
+}
 };
 
 if (typeof window !== 'undefined') {
