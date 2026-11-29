@@ -1221,250 +1221,273 @@ var EXAM_DATA_TOPIC2 = {
     {
       "id": "t2_l1",
       "number": 1,
-      "question": "Where will the friends meet?",
-      "vietnameseTranslation": "Những người bạn sẽ hẹn gặp nhau ở đâu?",
+      "question": "Where are the dictionaries?",
+      "vietnameseTranslation": "Những cuốn từ điển nằm ở vị trí nào trong thư viện?",
+      "image": "images/listening_topic2/q1.jpg",
       "options": [
         {
           "key": "A",
-          "text": "A (Café with tables and lamps)",
-          "vietnameseSub": "Tại quán cà phê có bàn và đèn"
+          "text": "At the desks by the window between the bookshelves",
+          "vietnameseSub": "Tại các bàn học cạnh cửa sổ ở giữa các kệ sách"
         },
         {
           "key": "B",
-          "text": "B (In front of building entrance)",
-          "vietnameseSub": "Trước lối vào tòa nhà"
+          "text": "Over there on the shelves behind the computers",
+          "vietnameseSub": "Phía trên các kệ sách nằm đằng sau dãy máy tính"
         },
         {
           "key": "C",
-          "text": "C (People waiting at bus/train)",
-          "vietnameseSub": "Tại điểm chờ xe buýt / tàu lửa"
+          "text": "In the armchairs area near the corner bookshelves",
+          "vietnameseSub": "Tại khu vực ghế bành gần kệ sách trong góc"
         }
       ],
-      "note": "Phần Nghe thực tế phụ thuộc băng đĩa kỳ thi. Bạn có thể chọn đáp án phán đoán và luyện tập kỹ năng nhận diện từ khóa.",
-      "suggestedAnswer": "A"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Man: As this is your first visit to the library, I\'ll show you round. As you can see, shelves are clearly labelled according to subject. Most books you may take home with you, but some, such as foreign language dictionaries, must stay in the library. These can be found over there behind the computers and it\'s best if you take them to the desks by the window and study them there. Or you can use these armchairs if you prefer to sit somewhere more comfortable.",
+      "vietnameseTranscript": "Người đàn ông: Vì đây là lần đầu tiên bạn đến thư viện, tôi sẽ dẫn bạn đi một vòng tham quan. Như bạn thấy, các kệ sách đều được dán nhãn rõ ràng theo từng chủ đề. Hầu hết các sách bạn đều có thể mượn về nhà, nhưng một số loại, chẳng hạn như từ điển ngoại ngữ, bắt buộc phải đọc tại thư viện. Bạn có thể tìm thấy chúng ở đằng kia, ngay phía sau dãy máy vi tính, và tốt nhất là bạn nên mang chúng ra các bàn học cạnh cửa sổ để tra cứu và học tập. Hoặc bạn cũng có thể ngồi ở những chiếc ghế bành này nếu thích một chỗ ngồi êm ái hơn.",
+      "explanation": "Đáp án đúng là B (phía sau dãy máy tính - behind the computers). Trong bài nghe, người hướng dẫn nói rõ: \'These can be found over there behind the computers\'. Các bàn bên cửa sổ (A) và ghế bành (C) chỉ là chỗ ngồi học."
     },
     {
       "id": "t2_l2",
       "number": 2,
-      "question": "What has the girl forgotten to bring?",
-      "vietnameseTranslation": "Cô gái đã quên mang theo món đồ gì?",
+      "question": "Which evening dress does the woman decide to wear?",
+      "vietnameseTranslation": "Người phụ nữ quyết định mặc chiếc váy dạ hội nào?",
+      "image": "images/listening_topic2/q2.jpg",
       "options": [
         {
           "key": "A",
-          "text": "A (Pen)",
-          "vietnameseSub": "Cây bút"
+          "text": "Long evening dress with short sleeves",
+          "vietnameseSub": "Váy dạ hội dài tay ngắn có thắt lưng"
         },
         {
           "key": "B",
-          "text": "B (Keys)",
-          "vietnameseSub": "Chùm chìa khóa"
+          "text": "Plain black long evening dress with long sleeves",
+          "vietnameseSub": "Chiếc váy dạ hội dài màu đen trơn có tay dài"
         },
         {
           "key": "C",
-          "text": "C (Papers/documents)",
-          "vietnameseSub": "Tài liệu, giấy tờ"
+          "text": "Long evening dress with floral / patterned short sleeves",
+          "vietnameseSub": "Váy dạ hội dài có tay áo ngắn phồng hoa văn"
         }
       ],
-      "suggestedAnswer": "B"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Woman: Why can\'t I ever find anything to wear? Have you seen my black evening dress?\nMan: The one with the long sleeves? It\'s hanging in the wardrobe.\nWoman: Oh, I\'d rather wear the one Angela borrowed, but she hasn\'t returned it. And the one with short sleeves doesn\'t really suit me.\nMan: You look great in the one with the long sleeves!\nWoman: Okay, you\'re right. I\'ll wear that one then.",
+      "vietnameseTranscript": "Người phụ nữ: Sao lúc nào em cũng không tìm được đồ gì để mặc thế này? Anh có thấy chiếc váy dạ hội đen của em đâu không?\nNgười đàn ông: Cái chiếc có tay áo dài ấy à? Nó đang treo trong tủ quần áo kìa.\nNgười phụ nữ: Ôi, em muốn mặc chiếc mà Angela đã mượn hơn, nhưng cô ấy vẫn chưa trả. Còn chiếc tay ngắn thì lại không thực sự hợp với em lắm.\nNgười đàn ông: Em mặc chiếc có tay áo dài trông rất đẹp mà!\nNgười phụ nữ: Vâng, anh nói đúng. Vậy em sẽ mặc chiếc đó nhé.",
+      "explanation": "Đáp án đúng là B (chiếc váy đen tay dài - long sleeves). Chiếc váy Angela mượn chưa trả, chiếc tay ngắn (hình A/C) cô ấy thấy không hợp, và người đàn ông khen chiếc váy tay dài (hình B) rất đẹp nên cô quyết định mặc chiếc đó."
     },
     {
       "id": "t2_l3",
       "number": 3,
-      "question": "Which TV programme is on at 9 o'clock tonight?",
-      "vietnameseTranslation": "Chương trình truyền hình nào sẽ được phát sóng lúc 9 giờ tối nay?",
+      "question": "What is the man\'s job now?",
+      "vietnameseTranslation": "Hiện tại công việc của người đàn ông là gì?",
+      "image": "images/listening_topic2/q3.jpg",
       "options": [
         {
           "key": "A",
-          "text": "A (Ski jumping)",
-          "vietnameseSub": "Trượt tuyết nhảy xa"
+          "text": "Cameraman / Photographer in a TV studio",
+          "vietnameseSub": "Quay phim / Nhiếp ảnh gia tại phim trường truyền hình"
         },
         {
           "key": "B",
-          "text": "B (Dolphins/underwater)",
-          "vietnameseSub": "Cá heo / Thế giới đại dương"
+          "text": "Art teacher in a classroom with students",
+          "vietnameseSub": "Giáo viên dạy mỹ thuật trong lớp học cùng học sinh"
         },
         {
           "key": "C",
-          "text": "C (Cooking, wok)",
-          "vietnameseSub": "Chương trình nấu ăn"
+          "text": "Artist / Painter in an art studio",
+          "vietnameseSub": "Họa sĩ vẽ tranh hoa tại phòng tranh"
         }
       ],
-      "suggestedAnswer": "B"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Woman: You used to be a photographer for TV programmes, didn\'t you?\nMan: Yes, and after that I spent some time painting pictures of flowers and landscapes, but I couldn\'t make a living from that. So now I teach art to secondary school students, and I really enjoy sharing my skills with young people.",
+      "vietnameseTranscript": "Người phụ nữ: Trước đây anh từng là nhiếp ảnh gia/quay phim cho các chương trình truyền hình phải không?\nNgười đàn ông: Đúng vậy, và sau đó tôi đã dành một thời gian để vẽ tranh hoa và phong cảnh, nhưng tôi không thể kiếm sống bằng nghề đó được. Vì vậy hiện tại tôi dạy môn mỹ thuật cho học sinh trung học, và tôi thực sự rất thích chia sẻ kỹ năng của mình với các bạn trẻ.",
+      "explanation": "Đáp án đúng là B (giáo viên dạy mỹ thuật - teacher). Trước đây anh ấy từng làm quay phim truyền hình (hình A), sau đó vẽ tranh hoa kiếm sống (hình C), và hiện tại công việc của anh ấy là giáo viên mỹ thuật (hình B, có chú thích viết tay \'teacher\' trong đề thi)."
     },
     {
       "id": "t2_l4",
       "number": 4,
-      "question": "How will the man book tickets for the show?",
-      "vietnameseTranslation": "Người đàn ông sẽ đặt vé cho buổi biểu diễn bằng phương thức nào?",
+      "question": "Which calendar will the boy buy?",
+      "vietnameseTranslation": "Cậu bé sẽ mua cuốn lịch nào cho mẹ?",
       "options": [
         {
           "key": "A",
-          "text": "A (Magazine/booklet)",
-          "vietnameseSub": "Qua tạp chí / sách hướng dẫn"
+          "text": "Calendar with pictures of mountains",
+          "vietnameseSub": "Cuốn lịch có tranh phong cảnh đồi núi"
         },
         {
           "key": "B",
-          "text": "B (Mobile phone)",
-          "vietnameseSub": "Gọi điện thoại di động"
+          "text": "Calendar with pictures of wild animals",
+          "vietnameseSub": "Cuốn lịch có hình các loài động vật hoang dã"
         },
         {
           "key": "C",
-          "text": "C (Computer/Internet)",
-          "vietnameseSub": "Đặt qua máy tính / mạng Internet"
+          "text": "Calendar with pictures of boats and sailing",
+          "vietnameseSub": "Cuốn lịch có hình thuyền buồm và đi thuyền"
         }
       ],
-      "suggestedAnswer": "C"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Boy: Mum asked me to buy her a calendar. Shall I get this one with pictures of mountains, or this one with boats on it?\nGirl: She loves sailing, so get that one. I like that one with wild animals, but I don\'t suppose Mum would. And you can\'t get the one with mountains because she had that last year.\nBoy: Yes, I know. I\'ll get the one you suggested then.",
+      "vietnameseTranscript": "Cậu bé: Mẹ bảo mình mua cho mẹ một cuốn lịch. Mình nên mua cuốn có hình đồi núi này, hay cuốn có hình thuyền buồm kia nhỉ?\nCô gái: Mẹ cậu thích đi thuyền buồm lắm, nên hãy mua cuốn đó đi. Mình thích cuốn hình động vật hoang dã, nhưng mình không nghĩ mẹ cậu sẽ thích. Còn cuốn đồi núi thì không mua được vì mẹ cậu đã có cuốn đó năm ngoái rồi.\nCậu bé: Ừ, mình biết rồi. Vậy mình sẽ mua cuốn lịch thuyền buồm như cậu gợi ý nhé.",
+      "explanation": "Đáp án đúng là C (lịch thuyền buồm - sailing boats). Lịch đồi núi (A) mẹ đã có năm ngoái, lịch động vật hoang dã (B) mẹ không thích, mẹ rất thích thuyền buồm nên cậu bé chọn mua cuốn lịch thuyền buồm (C)."
     },
     {
       "id": "t2_l5",
       "number": 5,
-      "question": "What will the man do this winter?",
-      "vietnameseTranslation": "Người đàn ông sẽ làm gì vào mùa đông năm nay?",
+      "question": "What time will the writer arrive at the bookshop?",
+      "vietnameseTranslation": "Nhà văn sẽ đến hiệu sách vào lúc mấy giờ?",
       "options": [
         {
           "key": "A",
-          "text": "A (Gardening)",
-          "vietnameseSub": "Làm vườn"
+          "text": "1:45 (A quarter to two)",
+          "vietnameseSub": "1 giờ 45 phút (khi người hâm mộ bắt đầu xếp hàng)"
         },
         {
           "key": "B",
-          "text": "B (Shopping/supermarket)",
-          "vietnameseSub": "Đi siêu thị mua sắm"
+          "text": "2:15 (A quarter past two)",
+          "vietnameseSub": "2 giờ 15 phút (giờ nhà văn đến theo lịch hẹn)"
         },
         {
           "key": "C",
-          "text": "C (Bricklaying outdoors)",
-          "vietnameseSub": "Xây tường gạch ngoài trời"
+          "text": "3:30 (Half past three)",
+          "vietnameseSub": "3 giờ 30 phút (giờ nhà văn phải rời đi)"
         }
       ],
-      "suggestedAnswer": "A"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Man: All fans of Peter Robbins should go to the South Street book store tomorrow afternoon, where Peter will sign copies of his book Love of Life and answer questions. He is expected at a quarter past two and promises to stay until half past three, when he has to leave for another appointment. Get there as soon as you can because, if it\'s anything like Peter\'s last visit, queues will start to form at a quarter to two or even earlier.",
+      "vietnameseTranscript": "Người đàn ông: Tất cả người hâm mộ của Peter Robbins nên đến hiệu sách South Street vào chiều mai, nơi Peter sẽ ký tặng cuốn sách Love of Life và trả lời các câu hỏi. Ông dự kiến sẽ đến vào lúc 2 giờ 15 phút (quarter past two) và hứa sẽ ở lại cho đến 3 giờ 30 phút, khi ông phải rời đi vì cuộc hẹn khác. Hãy đến sớm vì dòng người xếp hàng sẽ bắt đầu hình thành từ 1 giờ 45 phút.",
+      "explanation": "Đáp án đúng là B (2:15 - a quarter past two). Trong đoạn băng: \'He is expected at a quarter past two\'. Giờ 1:45 là lúc bắt đầu xếp hàng và 3:30 là giờ ông rời đi."
     },
     {
       "id": "t2_l6",
       "number": 6,
-      "question": "How does the man want the woman to help him?",
-      "vietnameseTranslation": "Người đàn ông muốn người phụ nữ giúp đỡ mình việc gì?",
+      "question": "What did the woman leave in the restaurant?",
+      "vietnameseTranslation": "Người phụ nữ đã để quên món đồ gì ở nhà hàng?",
       "options": [
         {
           "key": "A",
-          "text": "A (Painting a window/ladder)",
-          "vietnameseSub": "Sơn cửa sổ trên thang"
+          "text": "Her purse / wallet",
+          "vietnameseSub": "Ví tiền của cô ấy"
         },
         {
           "key": "B",
-          "text": "B (Car with roof rack/ladder)",
-          "vietnameseSub": "Chở thang trên nóc ô tô"
+          "text": "Her keys",
+          "vietnameseSub": "Chùm chìa khóa"
         },
         {
           "key": "C",
-          "text": "C (Two people carrying a ladder)",
-          "vietnameseSub": "Cùng nhau khiêng chiếc thang"
+          "text": "Her handbag",
+          "vietnameseSub": "Chiếc túi xách"
         }
       ],
-      "suggestedAnswer": "C"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Man: Hello... back again. Did you leave something behind?\nWoman: Yes. I don\'t know if you remember, but when I wanted to pay the bill I couldn\'t find my purse, so I emptied everything out of my bag to look for it, and that\'s when I took my keys out. When I got back to the car, I realized they weren\'t in my bag.\nMan: Which table were you sitting at?",
+      "vietnameseTranscript": "Người đàn ông: Xin chào... bạn lại quay lại à. Bạn có để quên thứ gì sao?\nNgười phụ nữ: Vâng. Không biết anh có nhớ không, lúc em muốn thanh toán hóa đơn thì em không tìm thấy ví tiền, nên em đã dốc hết đồ trong túi xách ra để tìm, và lúc đó em đã bỏ chùm chìa khóa ra ngoài bàn. Khi em quay trở lại xe ô tô, em mới nhận ra chùm chìa khóa không còn trong túi xách nữa.\nNgười đàn ông: Bạn đã ngồi ở bàn nào vậy?",
+      "explanation": "Đáp án đúng là B (chùm chìa khóa - keys). Người phụ nữ dốc đồ tìm ví tiền và đã để quên chùm chìa khóa trên bàn ăn."
     },
     {
       "id": "t2_l7",
       "number": 7,
-      "question": "Which house did the woman stay in?",
-      "vietnameseTranslation": "Người phụ nữ đã ở trong ngôi nhà nào?",
+      "question": "Where is the bicycle?",
+      "vietnameseTranslation": "Chiếc xe đạp đang ở đâu?",
       "options": [
         {
           "key": "A",
-          "text": "A (House with tree in front, no pool)",
-          "vietnameseSub": "Nhà có cây phía trước, không hồ bơi"
+          "text": "By the tree on the pavement",
+          "vietnameseSub": "Bên cạnh cái cây trên vỉa hè"
         },
         {
           "key": "B",
-          "text": "B (House with pool)",
-          "vietnameseSub": "Nhà có hồ bơi"
+          "text": "On the other side of the road, by the street light",
+          "vietnameseSub": "Ở phía bên kia đường, cạnh cột đèn đường"
         },
         {
           "key": "C",
-          "text": "C (House with pool, different angle)",
-          "vietnameseSub": "Nhà có hồ bơi nhìn từ góc khác"
+          "text": "In the garage / parking area",
+          "vietnameseSub": "Trong gara để xe ô tô"
         }
       ],
-      "suggestedAnswer": "B"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Boy: I think someone\'s stolen my bicycle. I left it by that tree on the pavement, but it\'s not there any more.\nGirl: Perhaps it got in my father\'s way when he was parking his car.\nBoy: Oh yeah, I think you\'re right. It\'s on the other side of the road, by that street light. He probably moved it. I\'ll remember to leave it well away from the tree in future!\nGirl: Yes, and lock it next time as well.",
+      "vietnameseTranscript": "Cậu bé: Mình nghĩ có ai đó đã lấy trộm chiếc xe đạp của mình rồi. Mình để nó cạnh cái cây trên vỉa hè, nhưng bây giờ không còn ở đó nữa.\nCô gái: Có lẽ nó đã vướng đường của bố mình khi ông ấy đỗ xe ô tô đấy.\nCậu bé: À đúng rồi, mình thấy rồi! Nó đang ở phía bên kia đường, cạnh cái cột đèn đường kìa. Chắc là bố cậu đã dắt nó sang đó. Lần sau mình sẽ nhớ để xe tránh xa cái cây đó ra!\nCô gái: Ừ, và lần tới nhớ khóa xe lại nữa nhé.",
+      "explanation": "Đáp án đúng là B (cạnh cột đèn đường phía bên kia đường - by that street light). Bố bạn nữ đã dắt chiếc xe đạp sang phía đối diện cạnh cột đèn đường."
     }
   ],
   "listeningPartB": {
-    "title": "ANSWERPHONE MESSAGES",
+    "title": "THESE MESSAGES WERE ON THE ANSWERPHONE",
     "intro": "Listen to a talking or conversation and fill in the missing information.",
-    "vietnameseTranslation": "Tin nhắn trên máy trả lời tự động: Nghe đoạn băng và điền thông tin còn thiếu vào 5 chỗ trống.",
+    "vietnameseTranslation": "Các tin nhắn trên máy trả lời tự động: Nghe đoạn hội thoại và điền thông tin còn thiếu vào 5 chỗ trống.",
+    "image": "images/listening_topic2/part_b.jpg",
+    "transcript": "Hello, this is the message service. You have five new messages.\nMessage 1: Sarah Smith rang to say she left her glasses behind yesterday when she visited. Could you check if they are on the coffee table?\nMessage 2: Alex called. He arrives about 6.00 tomorrow evening. Please collect him from the station when he rings. He says to tell you he will have lots of luggage with him!\nMessage 3: Helen phoned to invite you to have lunch on Saturday at that new bistro in town.\nMessage 4: Helen also mentioned that she has friends visiting from America, and she would love you to meet them.\nMessage 5: Mary called urgently. There is a problem at the Australian office with the new shipment. Please call her at once. She is at home after 7.00.",
+    "vietnameseTranscript": "Xin chào, đây là dịch vụ hộp thư thoại. Bạn có 5 tin nhắn mới.\nTin nhắn 1: Sarah Smith đã gọi điện nhắn rằng cô ấy đã để quên chiếc kính mắt (glasses) của mình ngày hôm qua khi đến thăm. Bạn có thể kiểm tra xem kính có trên bàn uống nước không?\nTin nhắn 2: Alex đã gọi. Cậu ấy sẽ đến vào khoảng 6h00 tối mai. Vui lòng đón cậu ấy tại nhà ga khi cậu ấy gọi điện. Cậu ấy dặn nói với bạn là cậu ấy sẽ mang theo rất nhiều hành lý (luggage)!\nTin nhắn 3: Helen đã gọi điện mời bạn đi ăn trưa (lunch) vào thứ Bảy tại quán ăn nhỏ mới mở trong thị trấn.\nTin nhắn 4: Helen cũng nhắc rằng cô ấy có những người bạn từ Mỹ (America) sang chơi, và cô ấy rất muốn bạn đến gặp họ.\nTin nhắn 5: Mary đã gọi điện khẩn cấp. Có một vấn đề phát sinh tại văn phòng chi nhánh Úc (Australian office) với lô hàng mới. Vui lòng gọi lại cho cô ấy ngay. Cô ấy sẽ có mặt ở nhà sau 7h00 tối.",
     "blanks": [
       {
         "blankIndex": 1,
-        "label": "Sarah Smith rang to say she left her (1) __________ behind yesterday.",
+        "label": "Sarah Smith rang to say she left her (1) ______________ behind yesterday.",
         "promptText": "left her",
         "acceptableAnswers": [
-          "bag",
-          "handbag",
-          "keys",
-          "umbrella",
-          "purse",
-          "jacket",
-          "book",
-          "coat"
+          "glasses",
+          "pair of glasses",
+          "her glasses",
+          "reading glasses"
         ],
-        "hint": "Đồ vật để quên (ví dụ: bag / keys / umbrella)"
+        "hint": "Đồ vật để quên (ví dụ: glasses)",
+        "explanation": "Đồ vật Sarah để quên là chiếc kính mắt: \'Sarah Smith rang to say she left her glasses behind yesterday\'."
       },
       {
         "blankIndex": 2,
-        "label": "Alex arrives about 6.00 tomorrow evening. Please collect him from station when he rings. Have lots of (2) __________ !",
-        "promptText": "Have lots of",
+        "label": "Alex arrives about 6.00 tomorrow evening. Please collect him from station when he rings. Have lots of (2) ______________ !",
+        "promptText": "lots of",
         "acceptableAnswers": [
-          "fun",
-          "energy",
-          "news",
-          "stories",
-          "food"
+          "luggage",
+          "bags",
+          "bag",
+          "lots of luggage"
         ],
-        "hint": "Lời chúc vui vẻ (ví dụ: fun)"
+        "hint": "Hành lý mang theo (ví dụ: luggage)",
+        "explanation": "Alex mang theo rất nhiều hành lý: \'Have lots of luggage!\'."
       },
       {
         "blankIndex": 3,
-        "label": "Helen phoned to invite you to have (3) __________ on Saturday.",
+        "label": "Helen phoned to invite you to have (3) ______________ on Saturday.",
         "promptText": "to have",
         "acceptableAnswers": [
-          "dinner",
           "lunch",
-          "coffee",
-          "tea",
-          "a meal",
-          "a barbecue",
-          "barbecue"
+          "have lunch"
         ],
-        "hint": "Bữa ăn / hoạt động được mời (ví dụ: dinner / lunch / barbecue)"
+        "hint": "Bữa ăn được mời (ví dụ: lunch)",
+        "explanation": "Helen mời đi ăn trưa vào thứ Bảy: \'Helen phoned to invite you to have lunch on Saturday\'."
       },
       {
         "blankIndex": 4,
-        "label": "Has friends visiting from (4) __________.",
-        "promptText": "visiting from",
+        "label": "Has friends visiting from (4) ______________ .",
+        "promptText": "from",
         "acceptableAnswers": [
           "America",
-          "Canada",
-          "Australia",
-          "London",
-          "France",
-          "Spain",
-          "England"
+          "the USA",
+          "the US",
+          "USA",
+          "United States"
         ],
-        "hint": "Quốc gia hoặc thành phố bạn đến thăm (ví dụ: America / London)"
+        "hint": "Quốc gia (ví dụ: America)",
+        "explanation": "Bạn bè đến từ nước Mỹ: \'Has friends visiting from America\'."
       },
       {
         "blankIndex": 5,
-        "label": "Mary called. Problem at Australian (5) __________. Call at once. She's at home after 7.00.",
+        "label": "Mary called. Problem at Australian (5) ______________ . Call at once. She\'s at home after 7.00.",
         "promptText": "Australian",
         "acceptableAnswers": [
-          "embassy",
           "office",
-          "hotel",
-          "airport",
-          "school",
-          "restaurant"
+          "branch",
+          "Australian office"
         ],
-        "hint": "Cơ quan / địa điểm xảy ra sự cố (ví dụ: embassy / office / airport)"
+        "hint": "Nơi làm việc có vấn đề (ví dụ: office)",
+        "explanation": "Vấn đề xảy ra tại văn phòng chi nhánh ở Úc: \'Problem at Australian office\'."
       }
     ]
   },

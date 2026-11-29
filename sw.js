@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tieng-anh-dau-ra-v17';
+const CACHE_NAME = 'tieng-anh-dau-ra-v18';
 const ASSETS = [
   '/',
   '/index.html',
@@ -29,7 +29,11 @@ const ASSETS = [
   '/images/listening_topic1/q5.jpg',
   '/images/listening_topic1/q6.jpg',
   '/images/listening_topic1/q7.jpg',
-  '/images/listening_topic1/part_b.jpg'
+  '/images/listening_topic1/part_b.jpg',
+  '/images/listening_topic2/q1.jpg',
+  '/images/listening_topic2/q2.jpg',
+  '/images/listening_topic2/q3.jpg',
+  '/images/listening_topic2/part_b.jpg'
 ];
 
 self.addEventListener('install', function (e) {
