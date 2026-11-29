@@ -1251,118 +1251,182 @@ const EXAM_DATA_TOPIC9 = {
   },
   "listeningPartA": [
     {
+      "id": "t9_l1",
       "number": 1,
       "question": "What was damaged in the storm?",
+      "vietnameseTranslation": "Cái gì đã bị hư hại trong cơn bão?",
+      "image": "images/listening_topic9/q1.jpg",
       "options": [
-        "A: Roof of the house",
-        "B: Fallen tree",
-        "C: Garden fence"
+        { "key": "A", "text": "Car", "vietnameseSub": "Chiếc xe ô tô" },
+        { "key": "B", "text": "An upstairs window", "vietnameseSub": "Cửa sổ tầng trên" },
+        { "key": "C", "text": "Roof of the house", "vietnameseSub": "Mái nhà" }
       ],
-      "answer": "A",
-      "note": "Phán đoán hư hại sau cơn bão"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Man: Was the roof of your house all right after the storm, Anna? I saw a workman there with a ladder today.\nWoman: I'd had the roof repaired recently so that wasn't a problem. The workman was putting some new glass in an upstairs window. I think a branch from a tree broke it when it fell off in the wind. I was quite lucky – it didn't damage my car which was parked right under the tree.",
+      "vietnameseTranscript": "Người đàn ông: Mái nhà của bạn có sao không sau cơn bão vậy Anna? Hôm nay tôi thấy một người thợ ở đó với chiếc thang.\nNgười phụ nữ: Tôi vừa sửa mái nhà gần đây nên nó không có vấn đề gì cả. Người thợ đang lắp kính mới cho một chiếc cửa sổ ở tầng trên. Tôi nghĩ một cành cây đã làm vỡ nó khi rơi xuống trong gió lớn. Tôi khá may mắn – nó không làm hỏng chiếc xe ô tô đỗ ngay dưới gốc cây.",
+      "explanation": "Đáp án đúng là B (an upstairs window). Mái nhà (C) vừa được sửa nên không sao, còn xe ô tô (A) may mắn không bị cành cây rơi trúng. Người thợ đến để thay kính cho cửa sổ tầng trên bị vỡ."
     },
     {
+      "id": "t9_l2",
       "number": 2,
       "question": "What present does the man decide to take?",
+      "vietnameseTranslation": "Người đàn ông quyết định mang theo món quà gì?",
+      "image": "images/listening_topic9/q2.jpg",
       "options": [
-        "A: Bunch of flowers",
-        "B: Box of chocolates",
-        "C: Bottle of wine"
+        { "key": "A", "text": "A bunch of flowers", "vietnameseSub": "Một bó hoa" },
+        { "key": "B", "text": "A box of chocolates", "vietnameseSub": "Một hộp sô-cô-la" },
+        { "key": "C", "text": "A potted plant", "vietnameseSub": "Một chậu cây cảnh" }
       ],
-      "answer": "B",
-      "note": "Phán đoán món quà người đàn ông mang theo"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Man: My boss has invited me to dinner at his house tomorrow, but I don't know what to take.\nWoman: Why not take some flowers? Or chocolates? People always take chocolates, though – that's really boring. How about a nice plant for their living room?\nMan: Well, I don't know much about plants. I think I'd be happier with the boring chocolates than with a plant actually. So I'll go for those.",
+      "vietnameseTranscript": "Người đàn ông: Sếp vừa mời tôi đến ăn tối tại nhà ông ấy vào ngày mai, nhưng tôi không biết nên mang theo món quà gì.\nNgười phụ nữ: Sao anh không mang hoa? Hoặc sô-cô-la? Nhưng mọi người lúc nào cũng mang sô-cô-la – điều đó nhàm chán lắm. Hay là một chậu cây đẹp cho phòng khách của họ nhé?\nNgười đàn ông: À, tôi không rành về cây cối lắm. Tôi nghĩ tôi sẽ yên tâm với món quà sô-cô-la nhàm chán hơn là một chậu cây. Nên tôi sẽ chọn mua sô-cô-la vậy.",
+      "explanation": "Đáp án đúng là B (a box of chocolates). Người phụ nữ gợi ý hoa (A), sô-cô-la (B) hoặc chậu cây cảnh (C). Người đàn ông cảm thấy không rành về cây cảnh nên quyết định chọn mua hộp sô-cô-la ('I think I'd be happier with the boring chocolates than with a plant')."
     },
     {
+      "id": "t9_l3",
       "number": 3,
       "question": "Which is the woman's jacket?",
+      "vietnameseTranslation": "Đâu là chiếc áo khoác của người phụ nữ?",
+      "image": "images/listening_topic9/q3.jpg",
       "options": [
-        "A: Short light jacket",
-        "B: Long coat",
-        "C: Patterned jacket"
+        { "key": "A", "text": "Jacket with two buttons and no pockets", "vietnameseSub": "Áo khoác 2 cúc, không có túi" },
+        { "key": "B", "text": "Open jacket with two pockets", "vietnameseSub": "Áo khoác mở cúc, có 2 túi" },
+        { "key": "C", "text": "Jacket with two buttons and two pockets", "vietnameseSub": "Áo khoác 2 cúc và có 2 túi" }
       ],
-      "answer": "A",
-      "note": "Phán đoán chiếc áo khoác của người phụ nữ"
+      "correctAnswer": "C",
+      "suggestedAnswer": "C",
+      "transcript": "Woman: Excuse me, has anyone found my jacket? I left it on the plane. It's grey, with two buttons down the front and one on each sleeve.\nMan: Anything in the pockets, madam?\nWoman: I don't think so.\nMan: Yes, I've got it here.",
+      "vietnameseTranscript": "Người phụ nữ: Xin lỗi, có ai tìm thấy chiếc áo khoác của tôi không? Tôi để quên nó trên máy bay. Nó màu xám, có hai chiếc cúc ở thân trước và một chiếc cúc ở mỗi cổ tay áo.\nNgười đàn ông: Có thứ gì trong túi áo không thưa bà?\nNgười phụ nữ: Tôi nghĩ là không có gì.\nNgười đàn ông: Vâng, tôi có giữ chiếc áo đó ở đây rồi.",
+      "explanation": "Đáp án đúng là C. Chiếc áo khoác có 2 cúc cài ở thân trước (loại trừ B vì B mở vạt, không có cúc cài) và có túi ở hai bên (loại trừ A vì A không có túi). Khi người nhân viên hỏi 'Anything in the pockets, madam?', người phụ nữ trả lời xác nhận áo có túi."
     },
     {
+      "id": "t9_l4",
       "number": 4,
       "question": "Which sport is not included in the price of the holiday?",
+      "vietnameseTranslation": "Môn thể thao nào không bao gồm trong giá của kỳ nghỉ?",
+      "image": "images/listening_topic9/q4.jpg",
       "options": [
-        "A: Water skiing",
-        "B: Tennis",
-        "C: Sailing"
+        { "key": "A", "text": "Horse riding", "vietnameseSub": "Cưỡi ngựa" },
+        { "key": "B", "text": "Windsurfing", "vietnameseSub": "Lướt ván buồm" },
+        { "key": "C", "text": "Golf", "vietnameseSub": "Chơi gôn" }
       ],
-      "answer": "A",
-      "note": "Phán đoán môn thể thao tính phí phụ thu ngoài tour"
+      "correctAnswer": "B",
+      "suggestedAnswer": "B",
+      "transcript": "Man: Hello. This is the travel agency returning your call. You left a message about the holiday you've booked, asking which sports are included in the cost. There is an extra charge for windsurfing, but if you want to play golf, that's free for all hotel guests, and horse-riding is also available at no extra charge, which is good because I think you were especially interested in that. Let me know if I can help you with any other information. Goodbye.",
+      "vietnameseTranscript": "Người đàn ông: Xin chào. Tôi là nhân viên công ty du lịch gọi lại cho bạn. Bạn đã để lại lời nhắn về kỳ nghỉ đã đặt, hỏi xem những môn thể thao nào đã bao gồm trong chi phí. Sẽ có phụ phí tính thêm cho môn lướt ván buồm (windsurfing), nhưng nếu bạn muốn chơi gôn, môn đó miễn phí cho tất cả khách khách sạn, và cưỡi ngựa cũng có sẵn mà không mất thêm phí. Hãy cho tôi biết nếu tôi có thể giúp thêm thông tin gì nhé. Tạm biệt.",
+      "explanation": "Đáp án đúng là B (windsurfing). Trong bài nói nêu rõ: 'There is an extra charge for windsurfing' (phải trả thêm tiền cho môn lướt ván buồm), trong khi chơi gôn (C) và cưỡi ngựa (A) đều miễn phí không tính thêm tiền ('at no extra charge')."
     },
     {
+      "id": "t9_l5",
       "number": 5,
       "question": "Which postcard will they send?",
+      "vietnameseTranslation": "Họ sẽ gửi tấm bưu thiếp nào?",
+      "image": "images/listening_topic9/q5.jpg",
       "options": [
-        "A: City postcard",
-        "B: Beach postcard",
-        "C: Castle postcard"
+        { "key": "A", "text": "A postcard of the town and street scene", "vietnameseSub": "Bưu thiếp phong cảnh thị trấn và đường phố" },
+        { "key": "B", "text": "A postcard of a castle on a hill", "vietnameseSub": "Bưu thiếp lâu đài trên đồi" },
+        { "key": "C", "text": "A postcard of a cottage with flowers", "vietnameseSub": "Bưu thiếp ngôi nhà thôn quê rợp hoa" }
       ],
-      "answer": "B",
-      "note": "Phán đoán bưu thiếp họ chọn gửi"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Woman: We mustn't forget to send Mum a postcard… how about this one with a picture of a castle?\nMan: Well, it's nice, but it's not where we're actually staying. What about a view of the beach and town instead? Or perhaps one of the garden pictures if you think she'd prefer it. Look at the cottage and all the flowers…\nWoman: Mmm… I think your first idea was better… we can put a cross to show where we're staying.",
+      "vietnameseTranscript": "Người phụ nữ: Chúng ta không được quên gửi bưu thiếp cho Mẹ nhé... Tấm bưu thiếp có hình lâu đài này thì sao?\nNgười đàn ông: À, nó đẹp đấy, nhưng đó không phải là nơi chúng ta đang ở. Hay là lấy bức ảnh phong cảnh bãi biển và thị trấn đi? Hoặc có lẽ là một trong những bức ảnh vườn tược nếu em nghĩ mẹ thích hơn. Nhìn ngôi nhà thôn quê và hoa này...\nNgười phụ nữ: Ừm... Em nghĩ ý kiến đầu tiên của anh hay hơn đấy... Chúng ta có thể đánh dấu chữ thập để chỉ chỗ chúng ta đang ở.",
+      "explanation": "Đáp án đúng là A (hình ảnh thị trấn/phố xá). Người phụ nữ gợi ý lâu đài (B), người đàn ông đề xuất cảnh thị trấn/phố xá (first idea) và sau đó là ngôi nhà có hoa (C - second idea). Cuối cùng người phụ nữ đồng ý chọn ý kiến đầu tiên của anh ấy ('I think your first idea was better - we can put a cross to show where we're staying') chính là tấm bưu thiếp thị trấn A."
     },
     {
+      "id": "t9_l6",
       "number": 6,
       "question": "Where do they decide to go?",
+      "vietnameseTranslation": "Họ quyết định đi đâu?",
+      "image": "images/listening_topic9/q6.jpg",
       "options": [
-        "A: Cinema",
-        "B: Restaurant",
-        "C: Park"
+        { "key": "A", "text": "Photo exhibition at the city museum", "vietnameseSub": "Triển lãm ảnh tại bảo tàng thành phố" },
+        { "key": "B", "text": "Sculpture exhibition at the art gallery", "vietnameseSub": "Triển lãm điêu khắc tượng tại phòng tranh" },
+        { "key": "C", "text": "Costume / Clothes exhibition", "vietnameseSub": "Triển lãm trang phục / quần áo lịch sử" }
       ],
-      "answer": "A",
-      "note": "Phán đoán địa điểm họ quyết định đến"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Woman: So, we've got three hours free. Shall we go to an exhibition? What do you think?\nMan: Well, there's an exhibition of photographs at the city museum, or there's a sculpture exhibition at the art gallery, which is meant to be good.\nWoman: Oh, sculpture's boring! Let's go to the museum. I like photos, and we haven't been there since last year when they had that really interesting exhibition of clothes. Do you remember?\nMan: Sure, let's head over to the photo exhibition then.",
+      "vietnameseTranscript": "Người phụ nữ: Vậy là chúng ta có 3 tiếng rảnh rỗi. Chúng mình đi xem triển lãm nhé? Anh nghĩ sao?\nNgười đàn ông: À, có một cuộc triển lãm ảnh tại bảo tàng thành phố, hoặc triển lãm điêu khắc tại phòng tranh nghệ thuật, nghe nói cũng hay lắm.\nNgười phụ nữ: Ôi, tượng điêu khắc chán lắm! Chúng mình đến bảo tàng đi. Em thích ảnh, và chúng mình chưa đến đó kể từ năm ngoái khi họ tổ chức triển lãm trang phục rất thú vị. Anh còn nhớ không?\nNgười đàn ông: Nhất trí, vậy chúng ta cùng đi xem triển lãm ảnh nhé.",
+      "explanation": "Đáp án đúng là A (triển lãm ảnh tại bảo tàng). Người phụ nữ chê tượng điêu khắc (B) là nhàm chán ('sculpture's boring') và nhắc lại triển lãm quần áo (C) đã diễn ra từ năm ngoái ('since last year'). Cả hai thống nhất đến bảo tàng xem triển lãm ảnh (A)."
     },
     {
+      "id": "t9_l7",
       "number": 7,
       "question": "What will the boy do first?",
+      "vietnameseTranslation": "Cậu bé sẽ làm việc gì đầu tiên?",
+      "image": "images/listening_topic9/q7.jpg",
       "options": [
-        "A: Finish his homework",
-        "B: Phone his friend",
-        "C: Eat lunch"
+        { "key": "A", "text": "Go to the library", "vietnameseSub": "Đến thư viện trả sách" },
+        { "key": "B", "text": "Play tennis", "vietnameseSub": "Chơi quần vợt" },
+        { "key": "C", "text": "Help repair a bicycle", "vietnameseSub": "Giúp sửa xe đạp" }
       ],
-      "answer": "A",
-      "note": "Phán đoán hành động bạn nam sẽ làm trước tiên"
+      "correctAnswer": "A",
+      "suggestedAnswer": "A",
+      "transcript": "Boy: I'm off now, Mum. I'm going to meet Ben at the youth club because he's bought a new wheel for his bike and he wants me to help him put it on... and I've got to go to the library to take my books back sometime today too.\nMum: Well, do that before you start work on the bike because it isn't open this afternoon.\nBoy: OK. And we're going to play tennis after the bike is ready, so I'll be back late.\nMum: Have a good time!",
+      "vietnameseTranscript": "Cậu bé: Con đi đây mẹ ơi. Con chuẩn bị đi gặp Ben ở câu lạc bộ thanh thiếu niên vì cậu ấy mới mua một cái bánh xe mới cho xe đạp và muốn con giúp lắp vào... và hôm nay con cũng phải đến thư viện để trả sách nữa.\nMẹ: À, con hãy làm việc đó trước khi bắt đầu sửa xe nhé vì chiều nay thư viện không mở cửa đâu.\nCậu bé: Vâng ạ. Và chúng con sẽ chơi quần vợt sau khi xe sửa xong, nên con sẽ về muộn đấy ạ.\nMẹ: Đi chơi vui vẻ nhé con!",
+      "explanation": "Đáp án đúng là A (đến thư viện). Mặc dù cậu bé định đi sửa xe đạp (C) trước, nhưng mẹ cậu nhắc rằng chiều nay thư viện đóng cửa nên dặn: 'do that before you start work on the bike' (hãy đến thư viện trước khi sửa xe). Cậu bé đồng ý làm việc này đầu tiên. Chơi quần vợt (B) là việc làm sau cùng."
     }
   ],
   "listeningPartB": {
-    "title": "HISTORIC PLACES TO VISIT (Listen and fill in the missing information)",
-    "items": [
+    "title": "HISTORIC PLACES TO VISIT",
+    "intro": "You will hear a radio programme about some historic places to visit. For each question, fill in the missing information in the numbered space.",
+    "vietnameseTranslation": "Nghe chương trình phát thanh giới thiệu về các địa danh lịch sử và điền thông tin còn thiếu vào 6 chỗ trống.",
+    "image": "images/listening_topic9/part_b.jpg",
+    "transcript": "Man: Are you interested in history? Well, I'd like to tell you about some of the historic places open to visitors in this part of the country.\nLet's start with the oldest first. Black Rock Caves have been here for over two million years. And, for half a million years, they were home to people and various animals, particularly tigers. You can explore these ancient homes and imagine what life was like for the people who lived there. The caves are open daily from April to October. A special attraction on evenings in August is a walk by candlelight. Don't take this tour if you are afraid of the dark!\nNext, I recommend a visit to Salter House. This was built by Sir Joshua Salter and dates back to 1765. The Salter family are still living there today. The house became famous in 1982 when the television series Aunt Dorothy was filmed there. The furniture and paintings are well worth seeing, but the attraction nobody wants to miss is the kitchen. This is where Aunt Dorothy cooked her enormous meals and gave advice to anyone who passed through this part of the house.\nAnd don't forget to visit The Old Port. You will need several hours to see everything there, especially if you take a trip along the riverside in an old tram as far as the fishing village. The guides there all wear traditional costume and you too get the chance to try on clothes from a hundred years ago. You can buy gifts in the old village stores and eat delicious snacks in the Tea Shop. If you visit the village factory, you can see how sweets were made a hundred years ago, and taste them, too.",
+    "vietnameseTranscript": "Người dẫn chương trình: Bạn có quan tâm đến lịch sử không? Tôi muốn giới thiệu với các bạn về một số địa danh lịch sử mở cửa đón khách tham quan tại vùng đất này.\nTrước tiên hãy bắt đầu với địa điểm cổ xưa nhất: Hang đá Đen (Black Rock Caves) đã tồn tại hơn 2 triệu năm qua. Trong suốt nửa triệu năm, nơi đây từng là nơi trú ngụ của con người và nhiều loài động vật, đặc biệt là loài hổ (tigers). Các bạn có thể khám phá những ngôi nhà cổ xưa này và hình dung cuộc sống của người tiền sử. Hang mở cửa hàng ngày từ tháng 4 đến tháng 10. Điểm hấp dẫn đặc biệt vào các buổi tối trong tháng 8 (August) là chuyến đi dạo dưới ánh nến lung linh.\nTiếp theo, tôi gợi ý chuyến tham quan Nhà Salter (Salter House). Ngôi nhà được Sir Joshua Salter xây dựng vào năm 1765. Gia đình Salter hiện vẫn sinh sống tại đây. Ngôi nhà trở nên nổi tiếng vào năm 1982 khi bộ phim truyền hình 'Dì Dorothy' được quay tại đây. Những món đồ nội thất và tranh vẽ rất đáng xem, nhưng điểm thu hút không ai muốn bỏ lỡ chính là căn bếp (kitchen). Đây là nơi Dì Dorothy nấu những bữa ăn thịnh soạn và đưa ra lời khuyên cho bất kỳ ai ghé thăm.\nVà đừng quên ghé thăm Cảng Cổ (The Old Port). Bạn sẽ cần vài tiếng để khám phá mọi thứ ở đây, đặc biệt nếu bạn đi một chuyến tàu điện cổ dọc bờ sông đến làng chài (fishing village). Các hướng dẫn viên đều mặc trang phục truyền thống và bạn cũng có cơ hội thử trang phục từ 100 năm trước. Nếu ghé thăm xưởng sản xuất của làng, bạn có thể xem cách làm kẹo (sweets) từ một thế kỷ trước và nếm thử chúng nữa đấy.",
+    "blanks": [
       {
-        "gap": 1,
-        "text": "Black Rock Caves: For half a million years, people and animals, especially (1)........, lived here",
-        "answer": "bears"
+        "blankIndex": 1,
+        "label": "Black Rock Caves: For half a million years, people and animals, especially (1) __________, lived here",
+        "promptText": "especially",
+        "acceptableAnswers": ["tigers", "tiger", "wild tigers"],
+        "hint": "Loài hổ (tigers)",
+        "explanation": "Trong bài nói: '...home to people and various animals, particularly tigers' (nơi cư ngụ của con người và động vật, đặc biệt là loài hổ)."
       },
       {
-        "gap": 2,
-        "text": "Black Rock Caves: Special evening tours during the month of (2)........",
-        "answer": "August"
+        "blankIndex": 2,
+        "label": "Black Rock Caves: Special evening tours during the month of (2) __________",
+        "promptText": "during the month of",
+        "acceptableAnswers": ["August", "august"],
+        "hint": "Tháng Tám (August)",
+        "explanation": "Trong bài nói: 'A special attraction on evenings in August is a walk by candlelight' (Điểm thu hút đặc biệt vào các buổi tối trong tháng Tám)."
       },
       {
-        "gap": 3,
-        "text": "Salter House: Built in the year (3)........",
-        "answer": "1765"
+        "blankIndex": 3,
+        "label": "Salter House: Built in the year (3) __________",
+        "promptText": "Built in the year",
+        "acceptableAnswers": ["1765"],
+        "hint": "Năm xây dựng (1765)",
+        "explanation": "Trong bài nói: 'This was built by Sir Joshua Salter and dates back to 1765' (Được xây dựng vào năm 1765)."
       },
       {
-        "gap": 4,
-        "text": "Salter House: All visitors want to see Dorothy's (4)........",
-        "answer": "bedroom"
+        "blankIndex": 4,
+        "label": "Salter House: All visitors want to see Dorothy's (4) __________",
+        "promptText": "want to see Dorothy's",
+        "acceptableAnswers": ["kitchen", "the kitchen"],
+        "hint": "Gian bếp (kitchen)",
+        "explanation": "Trong bài nói: '...the attraction nobody wants to miss is the kitchen' (Điểm thu hút mà không ai muốn bỏ lỡ chính là căn bếp của dì Dorothy)."
       },
       {
-        "gap": 5,
-        "text": "The Old Port: Have a ride on an old tram to the (5)........ village",
-        "answer": "fishing"
+        "blankIndex": 5,
+        "label": "The Old Port: Have a ride on an old tram to the (5) __________ village",
+        "promptText": "tram to the",
+        "acceptableAnswers": ["fishing", "fishing village", "the fishing"],
+        "hint": "Làng chài / Đánh cá (fishing)",
+        "explanation": "Trong bài nói: '...an old tram as far as the fishing village' (Đi tàu điện cổ đến làng chài)."
       },
       {
-        "gap": 6,
-        "text": "The Old Port: In the factory, find out how people used to make (6)........",
-        "answer": "ropes"
+        "blankIndex": 6,
+        "label": "The Old Port: In the factory, find out how people used to make (6) __________",
+        "promptText": "used to make",
+        "acceptableAnswers": ["sweets", "sweet", "candies", "candy"],
+        "hint": "Kẹo bánh (sweets)",
+        "explanation": "Trong bài nói: '...you can see how sweets were made a hundred years ago' (Xem cách người ta làm kẹo từ một trăm năm trước)."
       }
-    ],
-    "note": "Lưu ý: Các câu hỏi điền từ vào chỗ trống dựa trên chương trình giới thiệu địa danh lịch sử (Black Rock Caves, Salter House, The Old Port)."
+    ]
   }
 };
 
