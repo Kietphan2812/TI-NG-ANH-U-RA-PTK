@@ -1440,8 +1440,8 @@ const EXAM_DATA_TOPIC10 = {
       "options": [
         {
           "key": "A",
-          "text": "Wristwatch",
-          "vietnameseSub": "Đồng hồ đeo tay"
+          "text": "Mobile phone",
+          "vietnameseSub": "Điện thoại di động"
         },
         {
           "key": "B",
@@ -1450,15 +1450,15 @@ const EXAM_DATA_TOPIC10 = {
         },
         {
           "key": "C",
-          "text": "House keys",
-          "vietnameseSub": "Chùm chìa khóa nhà"
+          "text": "Pen",
+          "vietnameseSub": "Cây bút máy"
         }
       ],
       "correctAnswer": "B",
       "suggestedAnswer": "B",
-      "transcript": "Woman: Excuse me, has anyone handed in a lost item this afternoon?\nAttendant: What did you lose, madam? Someone just brought in a set of house keys and a wristwatch.\nWoman: Oh no, it's not those. I dropped my small leather purse somewhere near the café. It has my credit cards and some cash inside.\nAttendant: Ah, let me check the safe in the back office. Yes, here it is!",
-      "vietnameseTranscript": "Người phụ nữ: Xin lỗi, chiều nay có ai nhặt được đồ thất lạc giao nộp không ạ?\nNhân viên: Bà làm mất món gì thế ạ? Vừa có người mang đến một chùm chìa khóa nhà (C) và một chiếc đồng hồ đeo tay (A).\nNgười phụ nữ: Ôi không, không phải những thứ đó. Tôi đánh rơi chiếc ví da nhỏ (B) ở gần quán cà phê. Trong đó có thẻ tín dụng và ít tiền mặt.\nNhân viên: À, để tôi kiểm tra két an toàn ở văn phòng phía sau. Vâng, nó đây rồi!",
-      "explanation": "Đáp án đúng là B (chiếc ví tiền nhỏ - purse). Người khác nhặt được chìa khóa (C) và đồng hồ (A), còn người phụ nữ bị rơi ví tiền (B)."
+      "transcript": "Woman: Excuse me, has anyone handed in a lost item this afternoon?\nAttendant: What did you lose, madam? Someone just brought in a mobile phone and a pen.\nWoman: Oh no, it's not those. I dropped my small leather purse somewhere near the café. It has my credit cards and some cash inside.\nAttendant: Ah, let me check the safe in the back office. Yes, here it is!",
+      "vietnameseTranscript": "Người phụ nữ: Xin lỗi, chiều nay có ai nhặt được đồ thất lạc giao nộp không ạ?\nNhân viên: Bà làm mất món gì thế ạ? Vừa có người mang đến một chiếc điện thoại di động (A) và một cây bút máy (C).\nNgười phụ nữ: Ôi không, không phải những thứ đó. Tôi đánh rơi chiếc ví da nhỏ (B) ở gần quán cà phê. Trong đó có thẻ tín dụng và ít tiền mặt.\nNhân viên: À, để tôi kiểm tra két an toàn ở văn phòng phía sau. Vâng, nó đây rồi!",
+      "explanation": "Đáp án đúng là B (chiếc ví tiền nhỏ - purse). Người khác nhặt được điện thoại (A) và cây bút (C), còn người phụ nữ bị rơi chiếc ví tiền nhỏ (B)."
     }
   ],
   "listeningPartB": {

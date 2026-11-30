@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tieng-anh-dau-ra-v37';
+const CACHE_NAME = 'tieng-anh-dau-ra-v39';
 const ASSETS = [
   '/',
   '/index.html',
@@ -162,9 +162,9 @@ self.addEventListener('fetch', function (e) {
     return;
   }
 
-  // Scripts (.js) và styles (.css): Network-first để lập tức nhận cập nhật dữ liệu và code mới nhất
+  // Scripts (.js), styles (.css) và images: Network-first để lập tức nhận cập nhật dữ liệu và hình ảnh mới nhất
   var reqUrl = new URL(e.request.url);
-  if (reqUrl.pathname.endsWith('.js') || reqUrl.pathname.endsWith('.css')) {
+  if (reqUrl.pathname.endsWith('.js') || reqUrl.pathname.endsWith('.css') || reqUrl.pathname.startsWith('/images/')) {
     e.respondWith(
       fetch(e.request).then(function (res) {
         if (res && res.status === 200) {
@@ -181,9 +181,9 @@ self.addEventListener('fetch', function (e) {
     return;
   }
 
-  // Tài nguyên tĩnh khác (hình ảnh, icon...): Cache-first với fallback fetch
+  // Tài nguyên tĩnh khác (icon, font...): Cache-first với fallback fetch
   e.respondWith(
-    caches.match(e.request, { ignoreSearch: true }).then(function (cached) {
+    caches.match(e.request).then(function (cached) {
       return cached || fetch(e.request).then(function (res) {
         if (res && res.status === 200) {
           var resClone = res.clone();
