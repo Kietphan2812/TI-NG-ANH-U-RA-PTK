@@ -875,16 +875,38 @@ Và đừng bỏ lỡ điểm tham quan mới tuyệt vời của chúng tôi tr
     ],
     note: "Write the body of the letter only. Do NOT write your name, your address and your signature in the letter!",
     targetWordCount: 120,
-    sample: `Hello Jessica,
+    sampleTitle: "Bài viết mẫu 1 (Kể về bạn Mai - Chuẩn đề thi của bạn):",
+    sample: `Dear Lan,
+
+How are you? I want to tell you about a new friend in my English class. Her name is Mai.
+
+She is tall and slim, with long black hair and a bright smile. She is cheerful, kind and very hard-working. She is also always ready to help classmates.
+
+What impresses me most is her fluent English and her useful tips for learning vocabulary. I have improved a lot thanks to her.
+
+Write back soon!`,
+    sampleTranslation: `Chào Lan,
+
+Cậu dạo này thế nào? Mình muốn kể cho cậu nghe về một người bạn mới trong lớp học tiếng Anh của mình. Bạn ấy tên là Mai.
+
+Mai có vóc dáng cao ráo và mảnh mai, với mái tóc đen dài và nụ cười rạng rỡ. Bạn ấy rất vui vẻ, tốt bụng và chăm chỉ. Bạn ấy cũng luôn sẵn lòng giúp đỡ các bạn cùng lớp.
+
+Điều khiến mình ấn tượng nhất ở Mai chính là khả năng nói tiếng Anh lưu loát và những mẹo học từ vựng rất hữu ích của bạn ấy. Mình đã tiến bộ rất nhiều nhờ có bạn ấy.
+
+Hãy viết thư lại cho mình sớm nhé!`,
+    sample2: {
+      title: "Bài viết mẫu 2 (Kể về bạn Minh - Tham khảo mở rộng ~120 từ):",
+      content: `Hello Jessica,
 
 How are you going? I'm very glad to hear from you. You know, I met an interesting friend in my English class. He is Minh, a well-built guy. He is nearsighted, so he always wears glasses. He is very active and energetic. He can play many sports well such as football, basketball, table tennis, etc. He also takes part in many social activities. He made a big impression on me the first time we met. He is very friendly, kind and modest. He likes helping other people. I really want to introduce him to you. I'm sure he will also impress you.
 
 Love,`,
-    sampleTranslation: `Chào Jessica,
+      translation: `Chào Jessica,
 
 Dạo này bạn thế nào rồi? Mình rất vui khi nhận được tin tức từ bạn. Bạn biết không, mình vừa mới quen một người bạn rất thú vị trong lớp học tiếng Anh. Cậu ấy tên là Minh, một anh chàng có vóc dáng rất vạm vỡ. Minh bị cận thị nên cậu ấy luôn đeo kính. Cậu ấy rất năng động và tràn đầy nhiệt huyết. Cậu ấy chơi giỏi nhiều môn thể thao như bóng đá, bóng rổ, bóng bàn,... Cậu ấy cũng tích cực tham gia vào nhiều hoạt động xã hội. Cậu ấy đã để lại ấn tượng rất sâu sắc trong mình ngay từ lần đầu tiên gặp mặt. Minh rất thân thiện, tốt bụng và khiêm tốn. Cậu ấy thích giúp đỡ mọi người xung quanh. Mình rất muốn giới thiệu cậu ấy với bạn. Mình chắc chắn rằng cậu ấy cũng sẽ khiến bạn ấn tượng đấy.
 
 Thân ái,`
+    }
   },
 
   // III. SPEAKING

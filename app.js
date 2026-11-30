@@ -314,35 +314,50 @@ function updateTopicUIInfo() {
   const sampleLetterContent = document.getElementById('sample-letter-content');
   if (sampleLetterContent && EXAM_DATA.letterWriting) {
     const lw = EXAM_DATA.letterWriting;
-    if (lw.sample) {
-      sampleLetterContent.innerHTML = `
-        <div style="white-space: pre-wrap; font-family: inherit; line-height: 1.6; margin-bottom: 12px;">${escapeHtml(lw.sample)}</div>
-        ${lw.sampleTranslation ? `
-          <div style="margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border-color); color: var(--text-secondary); font-style: italic; white-space: pre-wrap;">
-            <strong>🇻🇳 Dịch Tiếng Việt tham khảo:</strong><br>${escapeHtml(lw.sampleTranslation)}
+    let html = '';
+    const s1 = lw.sample || (lw.sample1 ? lw.sample1.content : '');
+    const s1Title = lw.sampleTitle || (lw.sample1 ? lw.sample1.title : 'Bài viết mẫu (Sample):');
+    const s1Trans = lw.sampleTranslation || (lw.sample1 ? lw.sample1.translation : '');
+
+    if (s1) {
+      html += `
+        <div style="margin-bottom: 16px; padding: 14px; background: var(--bg-card-subtle, #f8f9fa); border-radius: 8px; border: 1px solid var(--border-color);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
+            <h5 style="color: var(--primary); margin: 0; font-weight: 700;">${escapeHtml(s1Title)}</h5>
+            <button class="btn-check-sentence" onclick="copySampleLetterToInput(1)" style="font-size: 0.82rem; padding: 4px 10px; cursor: pointer; border-radius: 6px;">📋 Chèn vào bài làm</button>
           </div>
-        ` : ''}
+          <div style="white-space: pre-wrap; font-family: inherit; line-height: 1.6; margin-bottom: 10px;">${escapeHtml(s1)}</div>
+          ${s1Trans ? `
+            <div style="margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-color); color: var(--text-secondary); font-style: italic; white-space: pre-wrap;">
+              <strong>🇻🇳 Dịch Tiếng Việt tham khảo:</strong><br>${escapeHtml(s1Trans)}
+            </div>
+          ` : ''}
+        </div>
       `;
-    } else if (lw.sample1 || lw.sample2) {
-      let samplesHtml = '';
-      if (lw.sample1) {
-        samplesHtml += `
-          <div style="margin-bottom: 16px; padding: 12px; background: var(--bg-card-subtle, #f8f9fa); border-radius: 8px; border: 1px solid var(--border-color);">
-            <h5 style="color: var(--primary); margin-bottom: 8px; font-weight: 700;">${escapeHtml(lw.sample1.title || 'Bài mẫu 1')}</h5>
-            <div style="white-space: pre-wrap; font-family: inherit; line-height: 1.6;">${escapeHtml(lw.sample1.content)}</div>
-          </div>
-        `;
-      }
-      if (lw.sample2) {
-        samplesHtml += `
-          <div style="padding: 12px; background: var(--bg-card-subtle, #f8f9fa); border-radius: 8px; border: 1px solid var(--border-color);">
-            <h5 style="color: var(--primary); margin-bottom: 8px; font-weight: 700;">${escapeHtml(lw.sample2.title || 'Bài mẫu 2')}</h5>
-            <div style="white-space: pre-wrap; font-family: inherit; line-height: 1.6;">${escapeHtml(lw.sample2.content)}</div>
-          </div>
-        `;
-      }
-      sampleLetterContent.innerHTML = samplesHtml;
     }
+
+    const s2 = lw.sample2 ? (typeof lw.sample2 === 'string' ? lw.sample2 : lw.sample2.content) : '';
+    const s2Title = lw.sample2 ? (typeof lw.sample2 === 'string' ? 'Bài mẫu 2:' : (lw.sample2.title || 'Bài mẫu 2:')) : '';
+    const s2Trans = lw.sample2 && typeof lw.sample2 === 'object' ? (lw.sample2.translation || lw.sample2.sampleTranslation || '') : '';
+
+    if (s2) {
+      html += `
+        <div style="padding: 14px; background: var(--bg-card-subtle, #f8f9fa); border-radius: 8px; border: 1px solid var(--border-color);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
+            <h5 style="color: var(--primary); margin: 0; font-weight: 700;">${escapeHtml(s2Title)}</h5>
+            <button class="btn-check-sentence" onclick="copySampleLetterToInput(2)" style="font-size: 0.82rem; padding: 4px 10px; cursor: pointer; border-radius: 6px;">📋 Chèn vào bài làm</button>
+          </div>
+          <div style="white-space: pre-wrap; font-family: inherit; line-height: 1.6; margin-bottom: 10px;">${escapeHtml(s2)}</div>
+          ${s2Trans ? `
+            <div style="margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-color); color: var(--text-secondary); font-style: italic; white-space: pre-wrap;">
+              <strong>🇻🇳 Dịch Tiếng Việt tham khảo:</strong><br>${escapeHtml(s2Trans)}
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    sampleLetterContent.innerHTML = html;
   }
 
   // Cập nhật phần đề bài Luyện Nói
@@ -3690,18 +3705,26 @@ function updateWordCount() {
 
 function toggleSampleLetter() {
   const box = document.getElementById('sample-letter-box');
-  const content = document.getElementById('sample-letter-content');
-  if (box && content && EXAM_DATA && EXAM_DATA.letterWriting) {
-    const lw = EXAM_DATA.letterWriting;
-    if (lw.sample) {
-      content.innerText = lw.sample;
-    } else if (lw.sample1 || lw.sample2) {
-      let t = '';
-      if (lw.sample1) t += `=== ${lw.sample1.title} ===\n\n${lw.sample1.content}\n\n`;
-      if (lw.sample2) t += `=== ${lw.sample2.title} ===\n\n${lw.sample2.content}`;
-      content.innerText = t;
-    }
+  if (box) {
     box.classList.toggle('show');
+  }
+}
+
+function copySampleLetterToInput(idx = 1) {
+  const input = document.getElementById('letter-writing-input');
+  if (!input || !EXAM_DATA || !EXAM_DATA.letterWriting) return;
+  const lw = EXAM_DATA.letterWriting;
+  let text = '';
+  if (idx === 1) {
+    text = lw.sample || (lw.sample1 ? lw.sample1.content : '');
+  } else if (idx === 2) {
+    text = lw.sample2 ? (typeof lw.sample2 === 'string' ? lw.sample2 : lw.sample2.content) : '';
+  }
+  if (text) {
+    input.value = text;
+    input.dispatchEvent(new Event('input'));
+    input.focus();
+    input.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 }
 
