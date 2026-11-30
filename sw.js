@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tieng-anh-dau-ra-v36';
+const CACHE_NAME = 'tieng-anh-dau-ra-v37';
 const ASSETS = [
   '/',
   '/index.html',

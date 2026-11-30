@@ -342,7 +342,7 @@ function updateTopicUIInfo() {
 
     if (s2) {
       html += `
-        <div style="padding: 14px; background: var(--bg-card-subtle, #f8f9fa); border-radius: 8px; border: 1px solid var(--border-color);">
+        <div style="margin-bottom: 16px; padding: 14px; background: var(--bg-card-subtle, #f8f9fa); border-radius: 8px; border: 1px solid var(--border-color);">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
             <h5 style="color: var(--primary); margin: 0; font-weight: 700;">${escapeHtml(s2Title)}</h5>
             <button class="btn-check-sentence" onclick="copySampleLetterToInput(2)" style="font-size: 0.82rem; padding: 4px 10px; cursor: pointer; border-radius: 6px;">📋 Chèn vào bài làm</button>
@@ -351,6 +351,27 @@ function updateTopicUIInfo() {
           ${s2Trans ? `
             <div style="margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-color); color: var(--text-secondary); font-style: italic; white-space: pre-wrap;">
               <strong>🇻🇳 Dịch Tiếng Việt tham khảo:</strong><br>${escapeHtml(s2Trans)}
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
+    const s3 = lw.sample3 ? (typeof lw.sample3 === 'string' ? lw.sample3 : lw.sample3.content) : '';
+    const s3Title = lw.sample3 ? (typeof lw.sample3 === 'string' ? 'Bài mẫu 3:' : (lw.sample3.title || 'Bài mẫu 3:')) : '';
+    const s3Trans = lw.sample3 && typeof lw.sample3 === 'object' ? (lw.sample3.translation || lw.sample3.sampleTranslation || '') : '';
+
+    if (s3) {
+      html += `
+        <div style="padding: 14px; background: var(--bg-card-subtle, #f8f9fa); border-radius: 8px; border: 1px solid var(--border-color);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
+            <h5 style="color: var(--primary); margin: 0; font-weight: 700;">${escapeHtml(s3Title)}</h5>
+            <button class="btn-check-sentence" onclick="copySampleLetterToInput(3)" style="font-size: 0.82rem; padding: 4px 10px; cursor: pointer; border-radius: 6px;">📋 Chèn vào bài làm</button>
+          </div>
+          <div style="white-space: pre-wrap; font-family: inherit; line-height: 1.6; margin-bottom: 10px;">${escapeHtml(s3)}</div>
+          ${s3Trans ? `
+            <div style="margin-top: 10px; padding-top: 10px; border-top: 1px dashed var(--border-color); color: var(--text-secondary); font-style: italic; white-space: pre-wrap;">
+              <strong>🇻🇳 Dịch Tiếng Việt tham khảo:</strong><br>${escapeHtml(s3Trans)}
             </div>
           ` : ''}
         </div>
@@ -3719,6 +3740,8 @@ function copySampleLetterToInput(idx = 1) {
     text = lw.sample || (lw.sample1 ? lw.sample1.content : '');
   } else if (idx === 2) {
     text = lw.sample2 ? (typeof lw.sample2 === 'string' ? lw.sample2 : lw.sample2.content) : '';
+  } else if (idx === 3) {
+    text = lw.sample3 ? (typeof lw.sample3 === 'string' ? lw.sample3 : lw.sample3.content) : '';
   }
   if (text) {
     input.value = text;
