@@ -627,22 +627,22 @@
     </div>
   </div>
 
-  <script src="data.js?v=20261130_01"></script>
-  <script src="data_topic2.js?v=20261130_01"></script>
-  <script src="data_topic3.js?v=20261130_01"></script>
-  <script src="data_topic4.js?v=20261130_01"></script>
-  <script src="data_topic5.js?v=20261130_01"></script>
-  <script src="data_topic6.js?v=20261130_01"></script>
-  <script src="data_topic7.js?v=20261130_01"></script>
-  <script src="data_topic8.js?v=20261130_01"></script>
-  <script src="data_topic9.js?v=20261130_01"></script>
-  <script src="data_topic10.js?v=20261130_01"></script>
-  <script src="data_topic11.js?v=20261130_01"></script>
-  <script src="data_topic12.js?v=20261130_01"></script>
-  <script src="data_thacsi1.js?v=20261130_01"></script>
-  <script src="data_thacsi2.js?v=20261130_01"></script>
-  <script src="pronunciation.js?v=20261130_01"></script>
-  <script src="app.js?v=20261130_01"></script>
+  <script src="data.js?v=20261130_02"></script>
+  <script src="data_topic2.js?v=20261130_02"></script>
+  <script src="data_topic3.js?v=20261130_02"></script>
+  <script src="data_topic4.js?v=20261130_02"></script>
+  <script src="data_topic5.js?v=20261130_02"></script>
+  <script src="data_topic6.js?v=20261130_02"></script>
+  <script src="data_topic7.js?v=20261130_02"></script>
+  <script src="data_topic8.js?v=20261130_02"></script>
+  <script src="data_topic9.js?v=20261130_02"></script>
+  <script src="data_topic10.js?v=20261130_02"></script>
+  <script src="data_topic11.js?v=20261130_02"></script>
+  <script src="data_topic12.js?v=20261130_02"></script>
+  <script src="data_thacsi1.js?v=20261130_02"></script>
+  <script src="data_thacsi2.js?v=20261130_02"></script>
+  <script src="pronunciation.js?v=20261130_02"></script>
+  <script src="app.js?v=20261130_02"></script>
 
   <script>
     // ── PWA INSTALL LOGIC ──
@@ -689,7 +689,7 @@
   // Register Service Worker with cache busting & auto-update
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function() {
-      navigator.serviceWorker.register('/sw.js?v=20261130_01').then(function(reg) {
+      navigator.serviceWorker.register('/sw.js?v=20261130_02').then(function(reg) {
         reg.update();
       }).catch(function(e) {
         console.warn('SW register failed:', e);
@@ -700,6 +700,9 @@
           refreshing = true;
           window.location.reload();
         }
+      });
+    });
+  }
   </script>
 </body>
 

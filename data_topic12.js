@@ -1227,7 +1227,7 @@ const EXAM_DATA_TOPIC12 = {
         "number": 1,
         "question": "Which of Miranda's things will Lucy be able to use?",
         "vietnameseTranslation": "Lucy có thể sử dụng món đồ nào của Miranda?",
-        "image": "images/listening_topic12/q1.jpg",
+        "image": "images/listening_topic12/q1.jpg?v=2",
         "options": [
             {
                 "key": "A",
@@ -1256,7 +1256,7 @@ const EXAM_DATA_TOPIC12 = {
         "number": 2,
         "question": "What can't the woman find?",
         "vietnameseTranslation": "Người phụ nữ không thể tìm thấy đồ vật nào?",
-        "image": "images/listening_topic12/q2.jpg",
+        "image": "images/listening_topic12/q2.jpg?v=2",
         "options": [
             {
                 "key": "A",
@@ -1285,7 +1285,7 @@ const EXAM_DATA_TOPIC12 = {
         "number": 3,
         "question": "Which ring has the woman lost?",
         "vietnameseTranslation": "Người phụ nữ đã đánh rơi chiếc nhẫn nào?",
-        "image": "images/listening_topic12/q3.jpg",
+        "image": "images/listening_topic12/q3.jpg?v=2",
         "options": [
             {
                 "key": "A",
@@ -1314,7 +1314,7 @@ const EXAM_DATA_TOPIC12 = {
         "number": 4,
         "question": "What time did the girl arrive?",
         "vietnameseTranslation": "Cô gái đã đến lúc mấy giờ?",
-        "image": "images/listening_topic12/q4.jpg",
+        "image": "images/listening_topic12/q4.jpg?v=2",
         "options": [
             {
                 "key": "A",
@@ -1343,7 +1343,7 @@ const EXAM_DATA_TOPIC12 = {
         "number": 5,
         "question": "What will be on television at 10 o'clock this evening?",
         "vietnameseTranslation": "Chương trình nào sẽ phát sóng trên truyền hình lúc 10 giờ tối nay?",
-        "image": "images/listening_topic12/q5.jpg",
+        "image": "images/listening_topic12/q5.jpg?v=2",
         "options": [
             {
                 "key": "A",
@@ -1372,7 +1372,7 @@ const EXAM_DATA_TOPIC12 = {
         "number": 6,
         "question": "Where will the party be?",
         "vietnameseTranslation": "Bữa tiệc sẽ được tổ chức ở đâu?",
-        "image": "images/listening_topic12/q6.jpg",
+        "image": "images/listening_topic12/q6.jpg?v=2",
         "options": [
             {
                 "key": "A",
@@ -1401,7 +1401,7 @@ const EXAM_DATA_TOPIC12 = {
         "number": 7,
         "question": "What did the man buy?",
         "vietnameseTranslation": "Người đàn ông đã mua món đồ nào?",
-        "image": "images/listening_topic12/q7.jpg",
+        "image": "images/listening_topic12/q7.jpg?v=2",
         "options": [
             {
                 "key": "A",
